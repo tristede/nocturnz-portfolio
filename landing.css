@@ -152,5 +152,13 @@
 .landing-page .product-card[data-product="review"] .screen-video{background:linear-gradient(130deg,#211b2c,#52445f 55%,#302638)}
 .landing-page .screen-row i.done{background:#bb96f5!important;border-color:#bb96f5!important}
 .landing-page .product-screenshot{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-.product-status{display:flex;align-items:center;gap:5px;margin:0 0 7px;color:#705293;font:10px/1.5 var(--mono)}
-.product-status svg{flex:none}
+.landing-page .product-name{display:flex;align-items:baseline;gap:7px;margin-bottom:7px;white-space:nowrap}
+.landing-page .product-name h3{margin:0}
+.product-status{color:#705293;font:10px/1.5 var(--mono);letter-spacing:-.03em}
+.product-lock{position:absolute;top:9px;right:9px;z-index:2;display:grid;place-items:center;width:27px;height:27px;background:#fffffff0;color:#705293;pointer-events:none}
+.product-lock svg{width:15px;height:15px}
+
+.landing-page .principles{margin-top:30px}
+@media(max-width:560px){.landing-page .principle{display:block}.landing-page .principle .eyebrow{padding-top:0}}
+.landing-page .product-rail{cursor:default}
+.landing-page .product-card{cursor:pointer}

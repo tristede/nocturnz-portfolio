@@ -107,7 +107,7 @@
   document.querySelectorAll('.pixel-art').forEach(function(canvas){
     var ctx=canvas.getContext('2d');
     if(!ctx)return;
-    var word=canvas.dataset.pixel==='word', kind=Number(canvas.dataset.pixel);
+    var word=canvas.dataset.pixel==='word';
     var mask=document.createElement('canvas'),m=mask.getContext('2d',{willReadFrequently:true});
     var w=0,h=0,maskPixels=null,visible=false,raf=0,last=0,phase=0;
     function prepare(){
@@ -126,29 +126,6 @@
       maskPixels=m.getImageData(0,0,mask.width,mask.height).data;
       canvas.parentElement.classList.add('is-rendered');
     }
-    function field(x,y){
-      // Signed distance to three original diagrams: a soft frame, an ordered
-      // signal, and independent paths around a shared centre.
-      var a=x-.5,b=y-.5,r=Math.hypot(a,b),angle=Math.atan2(b,a);
-      if(kind===1){
-        var c=Math.cos(.65),s=Math.sin(.65),u=a*c-b*s,v=a*s+b*c;
-        var qx=Math.abs(u)-.25,qy=Math.abs(v)-.31;
-        var d=Math.hypot(Math.max(qx,0),Math.max(qy,0))+Math.min(Math.max(qx,qy),0)-.055;
-        return Math.exp(-Math.pow(d/.022,2))*(.55+.45*Math.sin(angle+phase*.18));
-      }
-      if(kind===2){
-        var line=Math.round((y-.1)/.115),center=.1+line*.115;
-        var offset=Math.sin(line*3.7)*.12;
-        var lineY=Math.exp(-Math.pow((y-center)/.009,2));
-        var rhythm=.5+.5*Math.sin(x*49+line*4.3+phase*.25);
-        var edge=clamp((x-.08-offset)*8)*clamp((.9+offset-x)*8);
-        return lineY*rhythm*edge;
-      }
-      var ellipse=Math.sqrt(Math.pow(a*1.05,2)+Math.pow(b*.82,2));
-      var ring=Math.exp(-Math.pow((ellipse-.29)/.03,2));
-      var inner=Math.exp(-Math.pow((r-.13)/.024,2));
-      return (ring+inner*.65)*(.3+.7*Math.pow(.5+.5*Math.sin(angle*2+phase*.16),2));
-    }
     function draw(){
       ctx.clearRect(0,0,w,h);
       var step=word?Math.max(3,Math.min(8,w/152)):6;
@@ -159,7 +136,7 @@
           var coverage=maskPixels?maskPixels[k+3]/255:0;
           var light=.5+.5*Math.sin(x/w*13-y/h*3+phase*.85+Math.sin(y/h*4-phase*.3)*.65);
           tone=coverage*(.1+.9*Math.pow(light,.7));
-        }else tone=clamp(field(x/w,y/h));
+        }
         var size=step*(.12+Math.pow(tone,.65)*.75);
         var opacity=.1+tone*.9;
         ctx.fillStyle='rgba(112,35,241,'+opacity+')';
