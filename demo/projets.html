@@ -1,24 +1,33 @@
+<html lang="fr">
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projets — Adam</title>
-<meta name="description" content="Tous les projets d&#39;Adam, group&#233;s par entit&#233;.">
+<title>Projets — Name</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Name">
+<meta property="og:title" content="Projets — Name">
+<meta property="og:description" content="Portfolio personnel : projets, parcours et contact.">
+<meta property="og:locale" content="fr_BE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Portfolio personnel : projets, parcours et contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schoolbell&family=Homemade+Apple&family=Baloo+2:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=160783888025777">
 <link rel="stylesheet" href="ciel.css">
 
 <div class="topo-bg"></div>
 <div class="starfield" aria-hidden="true"><span></span></div>
 
 <header class="site-nav">
-  <a class="logo" href="index.html">Adam</a>
-  <nav class="links">
-    <a href="index.html#mis-en-avant">Projets</a>
+  <nav class="links" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="projets.html" aria-current="page">Projets</a>
     <a href="index.html#apropos">À propos</a>
     <a href="index.html#contact">Contact</a>
   </nav>
-  <a class="pill-btn" href="cv.pdf" download aria-label="Télécharger le CV (PDF)">
+  <a class="pill-btn" href="cv.pdf" data-cv-viewer aria-label="Voir le CV">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
     CV
   </a>
@@ -26,16 +35,89 @@
 
 <main>
   <section class="projects-section" style="border-top:none;">
-    <div class="wrap">
+    <div class="wrap projects-catalogue-header">
       <div class="section-head">
-        <span class="kicker">Travaux</span>
         <h1>Projets</h1>
-        <p>Groupes et projets — clique un groupe pour voir tout ce qui s'y rattache.</p>
       </div>
-      <!-- les filtres et la grille sont construits par script.js -->
-      <div id="js-tag-filters"></div>
     </div>
-    <div class="wrap" data-projects-page></div>
+    <div class="wrap projects-catalogue">
+      <section class="catalogue-selection" aria-labelledby="catalogue-selection-title" hidden>
+        <h2 id="catalogue-selection-title">À voir en premier</h2>
+        <div class="grid catalogue-selection-grid" id="catalogue-selection-grid" role="group" aria-labelledby="catalogue-selection-title" tabindex="0"></div>
+      </section>
+      <section class="catalogue-themes" id="catalogue-themes" aria-label="Thématiques">
+        <div class="centered-carousel-track catalogue-theme-track" id="catalogue-theme-track" role="group" aria-label="Carrousel des thématiques" tabindex="0">
+          <article class="landing-story card-deck is-current" id="theme-community">
+            <a class="card card-group in" href="projets.html?tag=graphisme#tous-les-projets" data-theme-filter="graphisme" aria-label="Filtrer les projets · Graphisme">
+              <div class="thumb has-img">
+                <img class="thumb-img" src="images/demo-09.webp" alt="" loading="lazy">
+                <h2>Graphisme</h2>
+              </div>
+            </a>
+            <span class="deck-sheet deck-sheet-1" aria-hidden="true"></span>
+            <span class="deck-sheet deck-sheet-2" aria-hidden="true"></span>
+          </article>
+
+          <article class="landing-story card-deck" id="video">
+            <a class="card card-group in" href="projets.html?tag=video#tous-les-projets" data-theme-filter="video" aria-label="Filtrer les projets · Vidéo">
+              <div class="thumb has-img">
+                <img class="thumb-img" src="images/demo-07.webp" alt="" loading="lazy">
+                <h2>Vidéo</h2>
+              </div>
+            </a>
+            <span class="deck-sheet deck-sheet-1" aria-hidden="true"></span>
+            <span class="deck-sheet deck-sheet-2" aria-hidden="true"></span>
+          </article>
+
+          <article class="landing-story card-deck" id="web">
+            <a class="card card-group in" href="projets.html?tag=photo#tous-les-projets" data-theme-filter="photo" aria-label="Filtrer les projets · Photo">
+              <div class="thumb has-img">
+                <img class="thumb-img" src="images/demo-04.webp" alt="" loading="lazy">
+                <h2>Photo</h2>
+              </div>
+            </a>
+            <span class="deck-sheet deck-sheet-1" aria-hidden="true"></span>
+            <span class="deck-sheet deck-sheet-2" aria-hidden="true"></span>
+          </article>
+        </div>
+        <div class="centered-carousel-controls" role="group" aria-label="Navigation des thématiques" hidden>
+          <button class="carousel-arrow" type="button" aria-label="Thématique précédente" aria-controls="catalogue-theme-track" data-slide-step="-1"></button>
+          <button class="carousel-arrow" type="button" aria-label="Thématique suivante" aria-controls="catalogue-theme-track" data-slide-step="1"></button>
+        </div>
+      </section>
+      <section class="catalogue-rest" id="tous-les-projets" aria-label="Tous les projets">
+        <details class="projects-catalogue-header catalogue-filters">
+          <summary>Filtres<span id="js-current-project-filter"></span></summary>
+          <div id="js-tag-filters"></div>
+        </details>
+        <section id="formats-verticaux" aria-labelledby="formats-title" hidden>
+          <div class="format-heading">
+            <div class="section-head landing-heading">
+              <h2 id="formats-title">Formats <span class="grad-text">verticaux</span></h2>
+            </div>
+            <button class="format-icon format-pause" type="button" aria-label="Mettre en pause le défilement" aria-controls="format-carousel" aria-pressed="false" data-carousel-pause>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="icon-pause" d="M4 3h2v10H4zm6 0h2v10h-2z"/><path class="icon-play" d="M5 3l8 5-8 5z"/></svg>
+            </button>
+          </div>
+
+          <div class="format-track" id="format-carousel" aria-label="Formats verticaux"><a class="format-case" href="projet.html?id=formats-courts">
+          <img class="format-art" src="images/demo-02.webp" alt="Visuel de démonstration" loading="lazy">
+          <div class="format-top"><span class="format-type">Démonstration</span></div>
+          <div class="format-copy"><h3>Format court · 1</h3><p>Un visuel d’exemple, à remplacer par votre contenu.</p></div>
+        </a><a class="format-case" href="projet.html?id=formats-courts">
+          <img class="format-art" src="images/demo-05.webp" alt="Visuel de démonstration" loading="lazy">
+          <div class="format-top"><span class="format-type">Démonstration</span></div>
+          <div class="format-copy"><h3>Format court · 2</h3><p>Un visuel d’exemple, à remplacer par votre contenu.</p></div>
+        </a><a class="format-case" href="projet.html?id=formats-courts">
+          <img class="format-art" src="images/demo-08.webp" alt="Visuel de démonstration" loading="lazy">
+          <div class="format-top"><span class="format-type">Démonstration</span></div>
+          <div class="format-copy"><h3>Format court · 3</h3><p>Un visuel d’exemple, à remplacer par votre contenu.</p></div>
+        </a>
+          </div>
+        </section>
+        <div id="catalogue-results" data-projects-page></div>
+      </section>
+    </div>
   </section>
 </main>
 
@@ -44,18 +126,21 @@
     <div class="contact-band">
       <span class="eyebrow" style="justify-content:center; display:flex;">Contact</span>
       <h2>Un projet à monter, <span class="grad-text">une image à créer ?</span></h2>
-      <a class="contact-email js-contact-email-link" href="mailto:PLACEHOLDER@email.com">PLACEHOLDER@email.com</a>
+      <div class="social-row contact-social" role="group" aria-label="Réseaux sociaux"></div>
     </div>
     <div class="foot-meta">
       <div class="foot-left">
-        <span>© <span id="year"></span> Adam</span>
-        <span>Bruxelles, Belgique</span>
+        <span>© <span id="year"></span> Name</span>
+        <span>Portfolio personnel</span>
       </div>
-      <a href="admin.html" class="admin-link" aria-label="Panneau d'édition" title="Panneau d'édition">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="7.5" cy="15.5" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M11 12l9-9M15 4l3 3M18 1l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
+      <div class="foot-right">
+        <a class="foot-credit" href="https://nocturnz.xyz/portfolio/">Site par Nocturnz</a>
+        <a href="admin.html" class="admin-link" aria-label="Panneau d'édition" title="Panneau d'édition">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="7.5" cy="15.5" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M11 12l9-9M15 4l3 3M18 1l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 </footer>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=160783888025777"></script>

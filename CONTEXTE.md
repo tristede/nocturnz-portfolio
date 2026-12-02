@@ -8,9 +8,10 @@ septembre 2026 pour avoir son propre domaine — voir plus bas.
 **Le moteur du produit (le vrai code : pages, `script.js`, `style.css`,
 `admin.html`, modèle de données, comportements, pièges connus) vit maintenant
 dans [`tristede/adam`](https://github.com/tristede/adam), documenté dans son
-propre `README.md`.** Ce dépôt-ci n'en garde qu'une copie figée dans
-`tools/` (voir "Onboarder un nouveau client" plus bas) pour fabriquer de
-nouveaux portfolios — il ne le maintient pas.
+propre `README.md`.** Une copie neutre est embarquée dans `tools/template/`.
+`tools/sync_portfolio.py --source ../adam-portfolio` la synchronise depuis la
+dernière version locale, avec le sandbox, sans modifier la source ni copier
+les projets, l’identité ou les documents personnels.
 
 ## Coordonnées techniques
 
@@ -73,10 +74,10 @@ Pas de client payant pour l'instant (produit pas encore lancé) — cette
 procédure sert surtout à vérifier que le chemin marche, et à le suivre le
 jour où quelqu'un dit oui.
 
-1. **Cloner le moteur à jour** s'il ne l'est pas déjà : `tristede/adam` doit
-   être cloné juste à côté de ce dépôt (`.../PROJETS/WEB/adam-standalone`
-   localement), `tools/nouveau-portfolio.py` va le lire par défaut (`--source`
-   pour pointer ailleurs).
+1. **Actualiser le template si le moteur a évolué** :
+   `python3 tools/sync_portfolio.py --source ../adam-portfolio`.
+   Le générateur utilise ensuite `tools/template/` ; il ne dépend plus d’un
+   clone externe. Le sandbox conserve ses contenus Name et son mode local.
 2. **Générer le portfolio vierge** :
    ```
    python3 tools/nouveau-portfolio.py ../portfolio-<client> \
@@ -97,9 +98,9 @@ jour où quelqu'un dit oui.
    du temps — si ça bloque, retirer/remettre le domaine force GitHub à
    relancer le check, voir l'historique de ce repo pour un exemple).
 7. **Vérifier avant de rendre la main** : le site charge, `/admin.html` se
-   connecte en OAuth et sauvegarde un test, les favicons `favicon.svg/.ico`
-   ne sont **pas** ceux d'Adam (le script ne les copie pas — à fournir par le
-   client ou à retirer des `<link>` dans le `<head>` de chaque page).
+   connecte et sauvegarde un test. Remplacer le favicon neutre, le CV Name de
+   démonstration (`cv.pdf`, `cv-clair.pdf`, `images/cv/`), les coordonnées
+   d’exemple et les métadonnées par celles du client.
 8. **Une fois le contenu rempli et validé par le client** : transférer la
    propriété du dépôt vers son propre compte GitHub (Settings → General →
    Danger Zone → Transfer) plutôt que le laisser en simple collaborateur sur

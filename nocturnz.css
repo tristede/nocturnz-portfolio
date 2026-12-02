@@ -1,281 +1,95 @@
-/* =============================================================
-   La vitrine a sa propre feuille.
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
-   Elle n'emprunte plus celle des portfolios : c'etait une DA sombre surchargee,
-   donc la vitrine ressemblait au site d'Adam.
+:root{color-scheme:light;--paper:#f5f5f0;--ink:#151713;--muted:#6c7068;--line:#d8dbd2;--acid:#d5fa66;--surface:#fff;--max:1180px;--gutter:clamp(22px,5vw,72px);--font:'Manrope',ui-sans-serif,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}body:has(.visual-dark){--paper:#f5f5f0}a{color:inherit}img,svg{max-width:100%}button{font:inherit}.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;background:var(--acid);color:var(--ink)}.skip:focus{top:12px}.wrap{width:min(100% - var(--gutter)*2,var(--max));margin-inline:auto}.bar{height:74px;padding-inline:var(--gutter);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:2}.mark{font-size:18px;font-weight:800;letter-spacing:-.08em;text-decoration:none}.nav{display:flex;align-items:center;gap:clamp(14px,3vw,34px);font-size:12px;color:var(--muted)}.nav a{text-decoration:none;transition:color .18s}.nav a:hover,.nav a[aria-current]{color:var(--ink)}.nav a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-color:#8b9b57}.nav .nav-cta{padding:9px 13px;background:var(--ink);color:#fff}.nav .nav-cta:hover{background:#373a32;color:#fff}
+.eyebrow{font:11px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}h1,h2,h3,p{margin-top:0}h1,h2,h3{letter-spacing:-.055em;line-height:1.08}h1{font-size:clamp(42px,6vw,76px);font-weight:600;max-width:13ch;margin:18px 0 22px}h2{font-size:clamp(30px,4vw,48px);font-weight:600;max-width:17ch;margin-bottom:20px}h3{font-size:20px;font-weight:650;margin-bottom:10px}p{color:var(--muted)}.lead{max-width:54ch;font-size:17px;line-height:1.75}.button{display:inline-flex;align-items:center;gap:18px;padding:13px 17px;background:var(--ink);color:white;text-decoration:none;font-size:13px;font-weight:650;transition:background .18s,transform .18s}.button:hover{background:#3a3d34;transform:translateY(-2px)}.button .arrow{color:var(--acid);font-size:18px}.text-link{font-size:13px;font-weight:600;text-decoration-thickness:1px;text-underline-offset:5px}.text-link:hover{text-decoration-color:#819143}.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:27px}
+.home-hero{padding:clamp(82px,13vw,160px) 20px clamp(90px,12vw,142px);text-align:center}.home-hero .eyebrow{display:flex;align-items:center;justify-content:center;gap:10px}.home-hero .eyebrow:before{content:'';width:5px;height:5px;border-radius:50%;background:#a9c74d}.home-hero h1{max-width:18ch;margin:23px auto 16px;font-size:clamp(34px,5.1vw,62px);font-weight:550;letter-spacing:-.065em}.home-hero p{max-width:52ch;margin:0 auto;color:var(--muted);font-size:15px}.home-hero .button{margin-top:27px}
+.section{padding:clamp(68px,9vw,108px) 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-head h2{margin-bottom:0}.section-head p{max-width:36ch;margin-bottom:3px;font-size:13px}.products-section{overflow:hidden;padding-inline:0}.products-wrap{padding-left:max(var(--gutter),calc((100vw - var(--max))/2))}.product-rail{display:flex;gap:24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0 max(var(--gutter),calc((100vw - var(--max))/2)) 22px 0;scrollbar-width:thin;scrollbar-color:#aab094 transparent}.product-card{flex:0 0 min(78vw,790px);scroll-snap-align:start}.product-shot{position:relative;min-height:clamp(250px,40vw,480px);overflow:hidden;background:#e8e9e1;display:grid;place-items:center}.product-shot img{width:100%;height:100%;object-fit:cover}.product-shot .screen{width:86%;height:76%;border:1px solid #c9ccc2;background:#f8f8f5;box-shadow:0 26px 65px #2427191c;display:flex;overflow:hidden;color:#222;font-size:10px}.screen-side{width:22%;padding:20px 14px;border-right:1px solid #e1e3dc;background:#f1f2eb}.screen-brand{font-size:11px;font-weight:800;letter-spacing:-.06em;margin-bottom:24px}.screen-nav{display:grid;gap:11px;color:#818579;font-size:9px}.screen-nav span:first-child{color:#222;font-weight:700}.screen-main{flex:1;padding:20px 24px;min-width:0}.screen-top{display:flex;justify-content:space-between;align-items:center;font-size:9px;color:#6b6f66;border-bottom:1px solid #e3e5de;padding-bottom:12px}.screen-title{margin:18px 0 14px;font-size:18px;letter-spacing:-.05em;font-weight:700}.screen-row{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #e7e8e2;font-size:9px}.screen-row i{width:13px;height:13px;border:1px solid #c9cdc0;display:block}.screen-row .done{background:#d9f57a;border-color:#d9f57a}.screen-meta{margin-left:auto;color:#8a8e83}.screen-video{height:57%;background:linear-gradient(130deg,#171918,#464c45 55%,#252a25);position:relative;display:grid;place-items:center;color:#fff}.screen-video:after{content:'▶';display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ffffff30}.screen-comment{position:absolute;right:5%;top:20%;width:26%;padding:10px;background:#fff;color:#20221e;font-size:8px;box-shadow:0 5px 16px #0003}.screen-comment b{display:block;margin-bottom:5px}.screen-editor{background:#20211f;color:#f5f5ef}.screen-editor .screen-side{background:#191a18;border-color:#353633}.screen-editor .screen-nav{color:#aaa}.screen-editor .screen-top{color:#aaa;border-color:#3a3b37}.screen-editor .screen-title{color:#f5f5ef}.screen-editor .screen-row{border-color:#3a3b37;color:#d0d1cb}.screen-editor .screen-row i{border-color:#72776a}.screen-profile{display:grid;grid-template-columns:1fr 1fr;gap:12px}.screen-profile div{padding:12px;background:#fff;border:1px solid #e1e3dc}.screen-profile b{display:block;margin-bottom:8px;font-size:9px}.screen-profile span{font-size:8px;color:#767a70}.product-copy{display:grid;grid-template-columns:1fr auto;gap:18px;padding:20px 2px 0;align-items:end}.product-copy h3{margin:0 0 5px;font-size:24px}.product-copy p{margin:0;max-width:55ch;font-size:13px}.product-copy .text-link{white-space:nowrap}.rail-nav{display:flex;gap:7px}.rail-nav button{width:38px;height:38px;border:1px solid var(--line);background:transparent;cursor:pointer}.rail-nav button:hover{background:var(--acid)}
+.manifesto{display:grid;grid-template-columns:.75fr 1.25fr;gap:12vw;align-items:start}.manifesto h2{max-width:10ch}.manifesto-copy{max-width:58ch}.manifesto-copy p{font-size:16px}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:38px}.principle{border-top:1px solid var(--ink);padding-top:14px}.principle .eyebrow{margin-bottom:13px}.principle p{margin:0;font-size:13px}.closing{display:flex;align-items:end;justify-content:space-between;gap:32px}.closing p{max-width:42ch;margin:0}.footer{border-top:1px solid var(--line);padding:24px 0 34px;font-size:11px;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer a{text-decoration:none}.footer a:hover{color:var(--ink)}.footer-links{display:flex;gap:18px;flex-wrap:wrap}
+.product-hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,8vw,112px);align-items:center;padding:clamp(74px,10vw,128px) 0 clamp(80px,11vw,136px)}.product-hero h1{font-size:clamp(44px,6vw,72px);max-width:11ch}.product-hero .lead{font-size:15px}.product-visual{min-height:350px;background:#e6e8df;display:grid;place-items:center;overflow:hidden}.product-visual .screen{width:91%;height:270px}.product-visual .screen-main{padding:19px}.product-visual .screen-title{font-size:16px}.product-visual-label{align-self:end;justify-self:start;margin:0 0 18px 18px;color:#74796e;font:10px var(--mono)}.product-content{padding:0 0 clamp(64px,9vw,110px)}.problem-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:12vw}.problem-grid h2{max-width:10ch}.problem-grid .lead{font-size:18px;color:var(--ink)}.detail-list{margin-top:36px;border-top:1px solid var(--line)}.detail-row{display:grid;grid-template-columns:72px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.detail-row .eyebrow{padding-top:4px}.detail-row h3{font-size:18px}.detail-row p{max-width:64ch;margin:0;font-size:13px}.feature-band{padding:clamp(55px,8vw,95px) 0;background:#e9ebe3}.feature-layout{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}.feature-layout:nth-child(even) .feature-text{order:2}.feature-layout+.feature-layout{margin-top:80px}.feature-image{min-height:340px;display:grid;place-items:center;overflow:hidden;background:#dfe2d7}.feature-image .screen{height:260px;width:90%}.feature-text h2{font-size:clamp(28px,3.8vw,42px);max-width:13ch}.feature-text p{max-width:48ch;font-size:14px}.feature-text .eyebrow{margin-bottom:15px}.workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:44px}.workflow-step{border-top:1px solid var(--ink);padding-top:14px}.workflow-step .eyebrow{margin-bottom:25px}.workflow-step h3{font-size:18px}.workflow-step p{font-size:13px}.resource-row{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}.resource-row:last-child{border-bottom:1px solid var(--line)}.resource-row p{margin:0;font-size:13px}.resource-row a{font-size:13px;font-weight:700;text-decoration-thickness:1px;text-underline-offset:4px}.notice{font:11px/1.7 var(--mono);color:var(--muted);margin-top:22px}
+@media(max-width:760px){.bar{height:auto;min-height:66px;align-items:flex-start;padding-top:19px;padding-bottom:13px;gap:15px}.nav{gap:13px;flex-wrap:wrap;justify-content:flex-end;font-size:11px}.nav .nav-cta{padding:6px 9px}.home-hero{padding-inline:var(--gutter)}.home-hero h1{font-size:clamp(34px,8vw,52px)}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.products-wrap{padding-left:var(--gutter)}.product-rail{padding-right:var(--gutter);gap:16px}.product-card{flex-basis:88vw}.product-shot{min-height:270px}.product-shot .screen{width:94%;height:78%}.screen-side{width:24%;padding:14px 9px}.screen-main{padding:15px}.manifesto,.problem-grid{grid-template-columns:1fr;gap:28px}.manifesto h2,.problem-grid h2{max-width:15ch}.principles,.workflow{grid-template-columns:1fr;gap:22px}.closing{align-items:flex-start;flex-direction:column}.product-hero{grid-template-columns:1fr;gap:35px;padding-top:68px}.product-hero h1{font-size:clamp(42px,10vw,64px)}.product-visual{min-height:300px}.feature-layout{grid-template-columns:1fr;gap:28px}.feature-layout:nth-child(even) .feature-text{order:0}.feature-layout+.feature-layout{margin-top:56px}.feature-image{min-height:275px}.feature-image .screen{height:220px}.detail-row{grid-template-columns:42px 1fr;gap:13px}.product-copy{grid-template-columns:1fr;gap:9px}.product-copy h3{font-size:22px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}}
+@media(max-width:420px){:root{--gutter:18px}.bar{flex-wrap:wrap}.mark{width:100%}.nav{justify-content:flex-start}.product-shot{min-height:230px}.product-shot .screen{width:100%;height:82%}.screen-side{width:27%;padding:10px 6px}.screen-nav{font-size:8px}.screen-main{padding:12px}.screen-title{font-size:15px}.screen-row{font-size:8px}.screen-comment{width:35%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.product-visual .screen{border:1px solid #c9ccc2;background:#f8f8f5;box-shadow:0 26px 65px #2427191c;display:flex;overflow:hidden;color:#222;font-size:10px}
+.products-wrap{padding-left:max(var(--gutter),calc((100vw - var(--max))/2))}
+.product-card>a:first-child{display:block;text-decoration:none;color:inherit}
 
-   Ce qui a change apres critique : le violet #7c3aed etait violet-600 de
-   Tailwind, la couleur par defaut du framework par defaut ; les mots en degrade
-   sont le tic le plus reconnaissable des pages generees ; et six arguments egaux se
-   neutralisaient. Le ciel, lui, n'etait pas le probleme — il etait le seul geste
-   dans un lit generique. Il reste, et le reste a ete refait autour.
-   ============================================================= */
-
-:root{
-  /* Sans ca, certains navigateurs appliquent leurs propres heuristiques de
-     theme (mode sombre force, ajustement auto des couleurs) avant de peindre
-     la page une premiere fois — d'ou le flash gris/desature puis colore au
-     chargement. Le site d'Adam l'a deja ; il ne presente pas ce souci. */
-  color-scheme: dark;
-  --fond:       #0a0713;
-  --fond-haut:  #1a1030;
-  --fond-bas:   #060409;
-  --halo:       rgba(110, 80, 220, 0.26);
-  --texte:      #efe7f5;
-  --texte-doux: #a99fb8;
-  --texte-faible:#7d7389;
-  /* Mauve nocturne, plus profond/froid que l'orchidee d'origine : la teinte
-     garde assez de magenta pour ne pas retomber dans le violet-600 generique. */
-  --vif:        #8659c9;
-  --vif-fonce:  #5f3a94;
-  --clair:      #cbb3ec;
-  --trait:      rgba(210,180,240,0.15);
-  --trait-fort: rgba(210,180,240,0.34);
-  /* Le mot manuscrit est du vrai papier scotche, pas une carte d'interface :
-     son encre est donc sombre. */
-  --papier:     #f6f1e8;
-  --sur-papier: #17140f;
-
-  --police: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --main:   "Schoolbell", cursive;   /* les annotations, rien d'autre */
-  --large:  1180px;
-
-  /* le ciel vient de ciel.css : ici on l'allume et on le teinte */
-  --star-rgb: 226, 214, 255;
-  --stars-opacity: 1;
-}
-
-*{ box-sizing: border-box; }
-html{ scroll-behavior: smooth; }
-body{
-  margin:0; background: var(--fond); color: var(--texte);
-  font-family: var(--police); font-size:17px; line-height:1.55;
-  -webkit-font-smoothing: antialiased;
-}
-.fond{
-  position: fixed; inset:0; z-index:0; pointer-events:none;
-  background-image:
-    radial-gradient(ellipse 105% 62% at 50% -8%, var(--halo), rgba(0,0,0,0) 62%),
-    linear-gradient(166deg, var(--fond-haut) 0%, var(--fond) 52%, var(--fond-bas) 100%);
-}
-.wrap{ max-width: var(--large); margin:0 auto; padding:0 28px; position:relative; z-index:1; }
-
-h1,h2,h3{ margin:0; font-weight:700; letter-spacing:-0.035em; line-height:0.95; }
-p{ margin:0 0 14px; }
-a{ color: inherit; }
-
-/* ---------- Barre ---------- */
-/* Pas de pilule de verre flottante : c'est le chrome du portfolio d'Adam, et
-   c'est aussi le composant de nav le plus vu du web. Une ligne, un nom. */
-.bar{
-  position: relative; z-index:2;
-  display:flex; align-items:baseline; justify-content:space-between;
-  gap:20px; max-width: var(--large); margin:0 auto; padding:26px 28px 0;
-}
-/* Le nom vient de config.json avec sa capitale — c'est celui des mails et du
-   titre de l'onglet. Sa mise en bas de casse est une affaire de composition, pas
-   de donnee : elle vit donc ici, et le pied de page suit, un meme nom ne se
-   composant pas de deux facons sur une meme page. */
-.mark, #js-nom-pied{ text-transform: lowercase; }
-.mark{
-  font-weight:700; font-size:19px; letter-spacing:-0.02em;
-  text-decoration:none; color: var(--vif);
-}
-
-/* ---------- Ouverture ---------- */
-.ouverture{ padding: 46px 0 88px; }
-/* Le titre traverse la page entiere : enferme dans une colonne de 530 px, un
-   corps de 92 px cassait en six lignes et n'etait plus un titre. */
-h1{ font-size: clamp(40px, 6.6vw, 92px); margin-bottom: 42px; }
-h1 .vif{ color: var(--vif); }
-.ouverture-grille{
-  display:grid; grid-template-columns: minmax(0,1fr) minmax(0,0.86fr);
-  gap: 40px; align-items:start;
-}
-/* L'adresse en grand. C'est l'objet le plus concret de l'offre, et il tenait
-   jusqu'ici dans une sous-ligne d'etape. */
-.adresse{ padding-top:4px; will-change: transform; }
-.url{
-  margin:0; font-weight:700; letter-spacing:-0.04em; line-height:1.05;
-  font-size: clamp(22px, 3.1vw, 38px);
-  /* Le <wbr> du balisage est le seul endroit ou l'adresse a le droit de casser :
-     entre le pseudo et le domaine, et seulement si elle ne tient pas. Chaque
-     moitie reste insecable, ce qui garde aussi le curseur colle au domaine —
-     boite a lui, il tombait seul a la ligne suivante. */
-  max-width: 100%;
-}
-.url .pseudo{ color: var(--vif); white-space: nowrap; }
-.url .fin{ white-space: nowrap; }
-.url .tld{ color: var(--texte); }
-.curseur{
-  display:inline-block; width:0.06em; height:0.92em; margin-left:0.06em;
-  vertical-align:-0.1em; background: var(--clair);
-  animation: bat 1.15s steps(1) infinite;
-}
-@keyframes bat{ 0%,50%{ opacity:1 } 50.01%,100%{ opacity:0 } }
-.glose{
-  font-family: var(--main); font-size:17px; color: var(--texte-doux);
-  margin:18px 0 0;
-}
-
-/* L'ecart d'echelle fait le ton : 92 px contre 19, pas 42 contre 17. */
-.sous{
-  font-size: clamp(17px, 1.5vw, 20px); color: var(--texte-doux);
-  max-width: 30ch; margin: 4px 0 30px;
-}
-.bouton{
-  display:inline-block; background: var(--vif); color: #150a1c;
-  font-weight:700; font-size:16px; letter-spacing:-0.01em;
-  text-decoration:none; padding:15px 26px; border:0; cursor:pointer;
-  font-family: var(--police);
-  transition: background .14s ease, box-shadow .14s ease, transform .14s ease;
-}
-.bouton:hover{ background: var(--clair); box-shadow: 0 0 34px -6px var(--vif-fonce); }
-.bouton:active{ transform: translateY(1px); }
-/* Un lien de texte, pas un second bouton : la paire plein/fantome est
-   l'element le plus interchangeable d'une page produit. */
-.agir{ display:flex; align-items:center; gap:22px; flex-wrap:wrap; margin:0; }
-.essai{
-  font-size:15px; color: var(--texte-doux); text-decoration:none;
-  border-bottom:1px solid var(--trait-fort); padding-bottom:2px;
-}
-.essai:hover{ color: var(--clair); border-color: var(--vif); }
-
-/* ---------- Sections ---------- */
-.section{ padding: 76px 0; border-top:1px solid var(--trait); }
-h2{ font-size: clamp(30px, 4.2vw, 52px); max-width: 20ch; }
-
-/* ---------- Les etapes ---------- */
-/* Des chiffres composes en grand remplacent les surtitres « 01 — ». Ils font le
-   meme travail de reperage, mais typographiquement, et ils ne ressemblent pas
-   au gabarit de toutes les pages produit. */
-.etapes{ list-style:none; margin:44px 0 0; padding:0; }
-.etapes li{
-  display:grid; grid-template-columns: minmax(84px, 1fr) minmax(0, 7fr);
-  gap: 8px 34px; align-items:start;
-  padding: 30px 0; border-top:1px solid var(--trait);
-}
-.etapes li:first-child{ border-top:0; }
-.chiffre{
-  font-size: clamp(52px, 7vw, 104px); font-weight:700; line-height:.78;
-  letter-spacing:-0.05em; color: var(--vif);
-}
-.etapes h3{ font-size: clamp(21px, 2.3vw, 27px); margin-bottom:9px; }
-.etapes p{ color: var(--texte-doux); max-width: 56ch; margin:0; }
-
-/* ---------- Les arguments ---------- */
-/* Trois, pas six : six promesses egales se neutralisent. Et de longueurs
-   volontairement inegales — l'ecriture reguliere au caractere pres est ce qui
-   trahit le plus un texte fabrique. */
-.arguments{ display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:38px; margin-top:44px; }
-.argument{ border-top:2px solid var(--clair); padding-top:16px; }
-.argument h3{ font-size:21px; margin-bottom:10px; }
-.argument p{ color: var(--texte-doux); margin:0; font-size:16.5px; }
-
-/* ---------- Le formulaire ---------- */
-.demande{ display:grid; grid-template-columns: minmax(0,1.15fr) minmax(0,0.85fr); gap:56px; align-items:start; }
-form{ margin-top:34px; max-width:520px; }
-label{ display:block; font-size:14px; font-weight:500; color: var(--texte-doux); margin:22px 0 4px; }
-input, textarea{
-  width:100%; font-family: var(--police); font-size:17px; color: var(--texte);
-  background: transparent; border:0; border-bottom:1.5px solid var(--trait-fort);
-  padding:8px 2px; border-radius:0;
-}
-input:focus, textarea:focus{ outline:none; border-bottom-color: var(--vif); }
-textarea{ min-height:110px; resize:vertical; }
-::placeholder{ color: var(--texte-faible); }
-.envoi{ margin-top:30px; }
-.statut{ margin-top:14px; font-size:15px; min-height:1.4em; }
-.statut.ok{ color: var(--clair); font-weight:500; }
-.statut.err{ color: var(--vif); font-weight:500; }
-.note{ margin-top:18px; font-size:14px; color: var(--texte-faible); max-width:44ch; }
-
-/* Le mot manuscrit, scotche a cote du formulaire : c'est une personne qui
-   repond, et rien ne le dit mieux qu'une ecriture a la main. Papier, comme les
-   affiches — c'est le meme mur. */
-.mot{
-  position:relative; background: var(--papier); color: var(--sur-papier);
-  padding:30px 28px 26px; transform: rotate(1.6deg); margin-top:56px;
-  box-shadow: 0 26px 48px -28px rgba(0,0,0,.85);
-  font-family: var(--main); font-size:19.5px; line-height:1.5;
-}
-.mot::before{
-  content:""; position:absolute; top:-16px; left:34%;
-  width:86px; height:32px;
-  background: url('demo/images/tape/tape-2.webp') center/100% 100% no-repeat;
-  transform: rotate(-4deg); opacity:.9;
-}
-.mot .signature{ display:block; margin-top:16px; font-size:23px; color: var(--vif-fonce); }
-
-/* ---------- Pied ---------- */
-footer{
-  border-top:1px solid var(--trait); margin-top:20px;
-  padding:30px 0 46px; font-size:14.5px; color: var(--texte-doux);
-}
-footer .wrap{ display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; }
-footer a{ text-decoration:none; border-bottom:1px solid var(--trait-fort); }
-footer a:hover{ color: var(--clair); border-color: var(--vif); }
-
-/* ---------- La suite d'outils ---------- */
-/* Une navigation compacte : le nom d'un outil est son adresse. */
-.bar{ flex-wrap:wrap; }
-.nav{ display:flex; gap:26px; font-size:15.5px; }
-.nav a{
-  color: var(--texte-doux); text-decoration:none;
-  border-bottom:1px solid transparent; padding-bottom:3px;
-}
-.nav a:hover{ color: var(--clair); }
-.nav a[aria-current]{ color: var(--texte); border-bottom-color: var(--vif); }
-
-/* Les outils s'alignent comme les etapes de la vitrine : un grand chiffre, un
-   titre, une phrase — et l'etat a droite, en toutes lettres plutot qu'en badge. */
-.outils{ list-style:none; margin:44px 0 0; padding:0; }
-.outil{
-  display:grid; grid-template-columns: minmax(84px,1fr) minmax(0,6fr) minmax(130px,1.6fr);
-  gap:8px 34px; align-items:start; padding:34px 0;
-  border-top:1px solid var(--trait); text-decoration:none; color:inherit;
-}
-.outils li:first-child .outil{ border-top:0; }
-.outil h3{ font-size: clamp(26px, 3.2vw, 40px); margin-bottom:10px; transition: color .14s ease; }
-.outil p{ color: var(--texte-doux); max-width:50ch; margin:0; }
-.outil:hover h3{ color: var(--clair); }
-.etat{
-  justify-self:end; text-align:right; padding-top:8px;
-  font-size:13px; font-weight:500; letter-spacing:.16em; text-transform:uppercase;
-  color: var(--texte-faible); white-space:nowrap;
-}
-.etat.ok{ color: var(--clair); }
-.etat .fleche{ display:inline-block; margin-left:10px; transition: transform .14s ease; }
-.outil:hover .fleche{ transform: translateX(5px); }
-
-/* Page d'un outil : l'etat, dit sans detour. */
-.etat-ligne{ margin:0 0 22px; font-size:13px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color: var(--clair); }
-/* La maquette n'est pas une capture : un trace simplifie de ce que fait l'outil. */
-.maquette{ padding-top:6px; }
-.maquette svg{ display:block; width:100%; height:auto; border:1px solid var(--trait-fort); }
-.maquette .legende{ font-family: var(--main); font-size:17px; color: var(--texte-doux); margin:14px 0 0; }
-
-/* ---------- Ecrans etroits ---------- */
-@media (max-width: 900px){
-  .ouverture-grille, .demande{ grid-template-columns: 1fr; gap:32px; }
-  .etapes li{ grid-template-columns:1fr; gap:6px; }
-  .mot{ margin-top:34px; }
-  .outil{ grid-template-columns:1fr; gap:6px; padding:28px 0; }
-  .etat{ justify-self:start; text-align:left; padding-top:6px; }
-  .nav{ gap:20px; }
-}
-@media (prefers-reduced-motion: reduce){
-  html{ scroll-behavior:auto; }
-  .bouton{ transition:none; }
-  .curseur{ animation:none; }
-}
-
-/* Accueil : chaque outil donne accès à son app (« Ouvrir ») et à sa présentation (« Découvrir »). */
-.outil h3 a{ color: inherit; text-decoration: none; }
-.outil h3 a:hover{ color: var(--clair); }
-.outil-liens{ display:flex; flex-wrap:wrap; gap:8px 22px; margin:16px 0 0 !important; }
-.outil-liens a{ color: var(--texte-doux); text-decoration: none; font-weight:500; }
-.outil-liens a:hover{ color: var(--clair); }
-.outil-liens a.ouvrir{ color: var(--clair); }
-.outil-liens .fleche{ display:inline-block; margin-left:8px; transition: transform .14s ease; }
-.outil-liens a.ouvrir:hover .fleche{ transform: translateX(4px); }
+.product-shot{aspect-ratio:4/3;min-height:0}
+.product-shot .screen{height:76%}
+#product-rail.is-looping{scroll-snap-type:none;scroll-behavior:auto}
+#product-rail.is-dragging{cursor:grabbing;user-select:none;scroll-snap-type:none}
+#product-rail.is-dragging a{cursor:grabbing}
+.rail-nav button[data-carousel-pause]{width:auto;min-width:38px;padding-inline:10px;font:13px var(--mono)}
+.product-card[data-product="portfolio"] .product-shot{background:#e8ddcf}
+.product-card[data-product="portfolio"] .screen-main{background:#fbf8f2}
+.product-card[data-product="review"] .product-shot{background:#211c2b}
+.product-card[data-product="review"] .screen{background:#27222f;color:#f5f2fa;border-color:#51485b}
+.product-card[data-product="review"] .screen-side{background:#201c27;border-color:#494250}
+.product-card[data-product="review"] .screen-nav{color:#aaa2b5}
+.product-card[data-product="review"] .screen-top{color:#c6bed0;border-color:#494250}
+.product-card[data-product="review"] .screen-row{color:#eee8f5;border-color:#494250}
+.product-card[data-product="todo"] .product-shot{background:#e0e9ce}
+.product-card[data-product="todo"] .screen-side{background:#edf1e4}
+.product-card[data-product="todo"] .screen-row i.done{background:#93b66d;border-color:#93b66d}
+.product-card[data-product="edit"] .product-shot{background:#27282c}
+.product-page{--product-accent:#777;--product-surface:#e6e8df}
+.portfolio-page{--product-accent:#a44c34;--product-surface:#e8ddcf}
+.review-page{--product-accent:#9a73e9;--product-surface:#211c2b}
+.todo-page{--product-accent:#56864d;--product-surface:#e0e9ce}
+.edit-page{--product-accent:#ed9847;--product-surface:#27282c}
+.product-page .eyebrow{color:var(--product-accent)}
+.product-page .product-visual{background:var(--product-surface)}
+.product-page .product-visual-label{color:var(--product-accent)}
+.portfolio-page .feature-band,.portfolio-page .feature-image{background:#eee5dc}
+.review-page .feature-band,.review-page .feature-image{background:#ece8f0}
+.todo-page .feature-band,.todo-page .feature-image{background:#e7eddf}
+.edit-page .feature-band{background:#dedfe0}
+.edit-page .feature-image{background:#292a2e}
+.review-page .product-visual .screen{background:#27222f;color:#f5f2fa;border-color:#51485b}
+.review-page .product-visual .screen-side{background:#201c27;border-color:#494250}
+.review-page .product-visual .screen-nav{color:#aaa2b5}
+.review-page .product-visual .screen-top{color:#c6bed0;border-color:#494250}
+.review-page .product-visual .screen-row{color:#eee8f5;border-color:#494250}
+@media(max-width:760px){.product-shot{min-height:unset}}
+@media(max-width:420px){.product-shot{min-height:unset}}
+.product-card{flex-basis:min(52vw,600px)}
+.product-page .product-hero h1{color:var(--ink)}
+.portfolio-page{--paper:#05071f;--ink:#f4f6ff;--muted:#adb5d2;--line:rgba(140,160,255,.18);--product-accent:#91d8e6;--product-surface:#080d37}
+.portfolio-page .bar,.portfolio-page .footer{border-color:var(--line)}
+.portfolio-page .nav,.portfolio-page .footer{color:#adb5d2}
+.portfolio-page .nav a:hover,.portfolio-page .nav a[aria-current],.portfolio-page .footer a:hover{color:#f4f6ff}
+.portfolio-page .button{background:#91d8e6;color:#071025}
+.portfolio-page .button:hover{background:#c9f3f5;color:#071025}
+.portfolio-page .button .arrow,.portfolio-page .text-link{color:#91d8e6}
+.portfolio-page .product-visual{background:radial-gradient(ellipse at 72% 24%,rgba(35,119,150,.25),transparent 62%),#05071f}
+.portfolio-page .product-visual-label{color:#91d8e6}
+.portfolio-page .feature-band,.portfolio-page .feature-image{background:#080d37}
+.portfolio-page .feature-text h2{color:#f4f6ff}
+.portfolio-page .feature-text p{color:#adb5d2}
+.portfolio-page .product-visual .screen,.product-card[data-product="portfolio"] .screen{background:#080d37;color:#f4f6ff;border-color:#303967}
+.portfolio-page .screen-side,.product-card[data-product="portfolio"] .screen-side{background:#060a29;border-color:#27315f}
+.portfolio-page .screen-nav,.product-card[data-product="portfolio"] .screen-nav{color:#aab5d5}
+.portfolio-page .screen-top,.product-card[data-product="portfolio"] .screen-top{color:#bfc8e3;border-color:#27315f}
+.portfolio-page .screen-row,.product-card[data-product="portfolio"] .screen-row{color:#edf0fb;border-color:#27315f}
+.portfolio-page .screen-profile>div{background:#0d1642;border-color:#303967}
+.portfolio-page .screen-profile span{color:#aab5d5}
+.product-card[data-product="portfolio"] .product-shot{background:#05071f}
+.product-card[data-product="portfolio"] .screen-main{background:#080d37}
+.product-card[data-product="portfolio"] .screen-main>div[style*="linear-gradient"]{background:linear-gradient(130deg,#28637d,#358da0 55%,#94d4d7)!important}
+.product-card[data-product="review"] .product-shot,.product-card[data-product="todo"] .product-shot{background:#e8e9e1}
+.product-card[data-product="review"] .screen{background:#f8f8f5;color:#222;border-color:#c9ccc2}
+.product-card[data-product="review"] .screen-side,.product-card[data-product="todo"] .screen-side{background:#f1f2eb;border-color:#e1e3dc}
+.product-card[data-product="review"] .screen-nav{color:#818579}
+.product-card[data-product="review"] .screen-top{color:#6b6f66;border-color:#e3e5de}
+.product-card[data-product="review"] .screen-row{color:#222;border-color:#e7e8e2}
+.product-card[data-product="todo"] .screen-row i.done{background:#d9f57a;border-color:#d9f57a}
+@media(max-width:760px){.product-card{flex-basis:min(70vw,520px)}}
+@media(max-width:420px){.product-card{flex-basis:70vw}}
+.review-page,.todo-page{--product-accent:#74786f;--product-surface:#e6e8df}
+.review-page .feature-band,.todo-page .feature-band{background:#e9ebe3}
+.review-page .feature-image,.todo-page .feature-image{background:#dfe2d7}
+.review-page .product-visual .screen{background:#f8f8f5;color:#222;border-color:#c9ccc2}
+.review-page .product-visual .screen-side,.todo-page .product-visual .screen-side{background:#f1f2eb;border-color:#e1e3dc}
+.review-page .product-visual .screen-nav{color:#818579}
+.review-page .product-visual .screen-top{color:#6b6f66;border-color:#e3e5de}
+.review-page .product-visual .screen-row{color:#222;border-color:#e7e8e2}

@@ -40,22 +40,100 @@
         "desc": "Les travaux réalisés en formation."
       }
     ],
-    "groups": [],
+    "groups": [
+      {
+        "id": "atelier-graphique",
+        "title": "Atelier graphique",
+        "kicker": "Collection",
+        "desc": "Exemples de recherches et de supports graphiques.",
+        "pageDesc": "Un groupe de démonstration. Ajoutez vos propres projets, puis modifiez son titre et sa présentation depuis l’éditeur.",
+        "thumb": "images/demo-01.webp"
+      },
+      {
+        "id": "explorations",
+        "title": "Explorations",
+        "kicker": "Collection",
+        "desc": "Photo, vidéo et audio : plusieurs formats à explorer.",
+        "pageDesc": "Une deuxième collection pour essayer les groupes et la navigation entre projets.",
+        "thumb": "images/demo-04.webp"
+      }
+    ],
     "theme": {
-      "bg": "#0d1024",
-      "bgSoft": "#1a1f44",
-      "bgDeep": "#070914",
-      "accent": "#5b7cfa",
-      "accentStrong": "#7f99fb",
-      "accentSky": "#9fd0ff",
-      "halo": "rgba(90,120,255,0.20)",
+      "bg": "#05071f",
+      "bgSoft": "#080d37",
+      "bgDeep": "#030514",
+      "accent": "#4650ff",
+      "accentStrong": "#5b63ff",
+      "accentSky": "#a3aeff",
+      "halo": "rgba(90,100,255,0.16)",
       "bgImage": "images/bg-hor.webp",
       "bgImageVertical": "images/bg-vert.webp",
-      "bgImageOpacity": 0.4,
-      "starRgb": "214, 226, 255",
-      "starsOpacity": 0.75
+      "bgImageOpacity": 0.55
     },
-    "kicker": "Portfolio de démonstration"
+    "kicker": "Portfolio de démonstration",
+    "socialLinks": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "email"
+      }
+    ],
+    "featuredTitle": "Projets mis en avant",
+    "aboutTitle": "Un peu de vous",
+    "parcoursSub": "Les étapes de votre parcours, à compléter depuis l’éditeur.",
+    "stageCta": {
+      "enabled": true,
+      "title": "Votre prochaine étape",
+      "text": "Un encart à personnaliser selon votre recherche."
+    },
+    "skills": [
+      {
+        "group": "Hard skills",
+        "name": "Graphisme",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Hard skills",
+        "name": "Photo",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Hard skills",
+        "name": "Vidéo",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Hard skills",
+        "name": "Audio",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Soft skills",
+        "name": "Créativité",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Soft skills",
+        "name": "Curiosité",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Soft skills",
+        "name": "Autonomie",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      },
+      {
+        "group": "Soft skills",
+        "name": "Organisation",
+        "detail": "Exemple de compétence : remplacez ce texte par votre pratique."
+      }
+    ]
   },
   "projects": [
     {
@@ -69,7 +147,7 @@
         "Identité"
       ],
       "featured": true,
-      "desc": "Un exemple de projet. Le titre, le texte et les visuels se modifient depuis le panneau.",
+      "desc": "Couleurs · formes · déclinaisons",
       "thumb": "images/demo-01.webp",
       "assets": [
         {
@@ -88,7 +166,9 @@
           "url": "images/demo-03.webp",
           "hidden": false
         }
-      ]
+      ],
+      "longDesc": "Un exemple de projet. Le titre, le texte et les visuels se modifient depuis le panneau.",
+      "group": "atelier-graphique"
     },
     {
       "id": "serie-photo",
@@ -99,8 +179,8 @@
       "tags": [
         "Photo"
       ],
-      "featured": false,
-      "desc": "Deuxième exemple. Les images se placent où vous les déposez, sans grille imposée.",
+      "featured": true,
+      "desc": "Cadrage · lumière · composition",
       "thumb": "images/demo-04.webp",
       "assets": [
         {
@@ -119,7 +199,9 @@
           "url": "images/demo-06.webp",
           "hidden": false
         }
-      ]
+      ],
+      "longDesc": "Deuxième exemple. Les images se placent où vous les déposez, sans grille imposée.",
+      "group": "explorations"
     },
     {
       "id": "clip-musical",
@@ -130,8 +212,8 @@
       "tags": [
         "Vidéo"
       ],
-      "featured": false,
-      "desc": "Un projet vidéo. Les liens YouTube, Vimeo et TikTok s'affichent directement dans la page.",
+      "featured": true,
+      "desc": "Rythme · montage · ambiance",
       "thumb": "images/demo-07.webp",
       "assets": [
         {
@@ -145,7 +227,9 @@
           "hidden": false,
           "size": "lg"
         }
-      ]
+      ],
+      "longDesc": "Un projet vidéo. Les liens YouTube, Vimeo et TikTok s'affichent directement dans la page.",
+      "group": "explorations"
     },
     {
       "id": "affiches-festival",
@@ -158,7 +242,7 @@
         "Print"
       ],
       "featured": false,
-      "desc": "Un projet académique. Les PDF se feuillettent dans la page, sans quitter le portfolio.",
+      "desc": "Composition · typographie · impression",
       "thumb": "images/demo-09.webp",
       "assets": [
         {
@@ -171,7 +255,9 @@
           "url": "images/demo-10.webp",
           "hidden": false
         }
-      ]
+      ],
+      "longDesc": "Un projet académique. Les PDF se feuillettent dans la page, sans quitter le portfolio.",
+      "group": "atelier-graphique"
     },
     {
       "id": "podcast",
@@ -183,12 +269,50 @@
         "Audio"
       ],
       "featured": false,
-      "desc": "Un projet audio. Un lien SoundCloud ou Spotify suffit.",
+      "desc": "Prise de son · montage · mixage",
       "thumb": "images/demo-03.webp",
       "assets": [
         {
           "type": "image",
           "url": "images/demo-03.webp",
+          "hidden": false
+        }
+      ],
+      "longDesc": "Un projet audio. Un lien SoundCloud ou Spotify suffit.",
+      "group": "explorations"
+    },
+    {
+      "id": "formats-courts",
+      "title": "Formats courts",
+      "year": 2026,
+      "ctx": "perso",
+      "medium": "social",
+      "tags": [
+        "Réseaux",
+        "Vidéo"
+      ],
+      "group": "explorations",
+      "featured": false,
+      "desc": "Vertical · cadrage · rythme",
+      "longDesc": "Fiche de démonstration : les images servent uniquement à essayer la mise en page. Remplacez-les par vos propres contenus, ou ajoutez vos liens vidéo depuis le panneau.",
+      "thumb": "images/demo-02.webp",
+      "assets": [
+        {
+          "type": "image",
+          "url": "images/demo-02.webp",
+          "caption": "Visuel de démonstration, à remplacer.",
+          "hidden": false
+        },
+        {
+          "type": "image",
+          "url": "images/demo-05.webp",
+          "caption": "Visuel de démonstration, à remplacer.",
+          "hidden": false
+        },
+        {
+          "type": "image",
+          "url": "images/demo-08.webp",
+          "caption": "Visuel de démonstration, à remplacer.",
           "hidden": false
         }
       ]

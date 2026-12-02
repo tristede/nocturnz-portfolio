@@ -1,0 +1,68 @@
+{
+  "site": {
+    "owner": "Name",
+    "kicker": "",
+    "roleMain": "",
+    "roleAccent": "",
+    "bio": "",
+    "aboutParagraphs": [
+      "",
+      ""
+    ],
+    "contactEmail": "bonjour@example.com",
+    "socialLinks": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "email"
+      }
+    ],
+    "favoriProjectId": "",
+    "favoriGroupId": "",
+    "timeline": [],
+    "groups": [],
+    "skills": [],
+    "theme": {
+      "bg": "#05071f",
+      "bgSoft": "#080d37",
+      "bgDeep": "#030514",
+      "accent": "#4650ff",
+      "accentStrong": "#5b63ff",
+      "accentSky": "#a3aeff",
+      "halo": "rgba(90,100,255,0.16)",
+      "bgImage": "images/bg-hor.webp",
+      "bgImageVertical": "images/bg-vert.webp",
+      "bgImageOpacity": 0.55
+    },
+    "stageCta": {
+      "enabled": false,
+      "title": "",
+      "text": ""
+    },
+    "featuredTitle": "Projets mis en avant",
+    "aboutTitle": "Un peu de vous",
+    "sections": [
+      {
+        "id": "perso",
+        "page": "perso",
+        "title": "Projets perso",
+        "kicker": "01 — Perso",
+        "desc": ""
+      },
+      {
+        "id": "academique",
+        "page": "academique",
+        "title": "Projets académiques",
+        "kicker": "02 — Académique",
+        "desc": ""
+      }
+    ]
+  },
+  "projects": []
+}

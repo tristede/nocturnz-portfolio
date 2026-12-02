@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Admin — Portfolio Adam</title>
+<title>Admin</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -32,7 +33,7 @@
 body{
   margin:0; min-height:100vh;
   background:
-    radial-gradient(ellipse 100% 50% at 50% -10%, rgba(110,80,220,0.24), rgba(0,0,0,0) 60%),
+    radial-gradient(ellipse 100% 50% at 50% -10%, rgba(70,80,255,0.24), rgba(0,0,0,0) 60%),
     linear-gradient(160deg, var(--bg-soft) 0%, var(--bg) 60%, #030514 100%);
   color: var(--text); font-family: var(--font); font-size:15px; line-height:1.5;
   -webkit-font-smoothing:antialiased;
@@ -51,7 +52,7 @@ label{ display:block; font-size:12.5px; font-weight:600; color: var(--text-dim);
 label:first-child{ margin-top:0; }
 input[type="text"], input[type="email"], input[type="url"], input[type="number"], input[type="password"], textarea, select{
   width:100%; padding: 9px 12px; border-radius: 0; border: 1px solid var(--line);
-  background: rgba(20,12,35,0.5); color: var(--text); font-family: var(--font); font-size:14px;
+  background: rgba(8,13,55,0.5); color: var(--text); font-family: var(--font); font-size:14px;
 }
 textarea{ min-height: 70px; resize: vertical; line-height:1.45; }
 input:focus, textarea:focus, select:focus{ outline: 2px solid var(--accent-sky); outline-offset:1px; }
@@ -70,7 +71,7 @@ button:hover{ filter: brightness(1.15); }
 button:active{ transform: scale(0.98); }
 button.primary{
   background: linear-gradient(180deg, var(--accent-strong), var(--accent));
-  border-color: rgba(190,150,225,0.5); box-shadow: 0 8px 20px -10px rgba(134,89,201,0.6);
+  border-color: rgba(140,160,255,0.5); box-shadow: 0 8px 20px -10px rgba(70,80,255,0.6);
 }
 button.danger{ border-color: rgba(255,107,107,0.4); color: var(--danger); background: rgba(255,107,107,0.08); }
 button.ghost{ background: transparent; }
@@ -86,14 +87,14 @@ button:disabled{ opacity:0.5; cursor:not-allowed; }
 .project-item{
   display:flex; justify-content:space-between; align-items:center; gap:12px;
   padding: 12px 14px; border: 1px solid var(--line); border-radius: 0; margin-bottom:8px;
-  background: rgba(20,12,35,0.35);
+  background: rgba(8,13,55,0.35);
 }
 .project-item .meta{ font-size:12.5px; color: var(--text-faint); margin-top:2px; }
 .project-item .title{ font-weight:600; }
 .project-item .tags-inline{ display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
 .project-item .tags-inline span{
-  font-size:11px; color: var(--accent-sky); background: rgba(60,35,95,0.6);
-  border:1px solid rgba(203,179,236,0.35); padding:1px 8px; border-radius: 0;
+  font-size:11px; color: var(--accent-sky); background: rgba(22,28,92,0.6);
+  border:1px solid rgba(163,174,255,0.35); padding:1px 8px; border-radius: 0;
 }
 .project-item .btns{ display:flex; gap:8px; flex-shrink:0; }
 .star{ color: #ffd479; margin-right:6px; }
@@ -131,7 +132,7 @@ button{ display:inline-flex; align-items:center; justify-content:center; gap:7px
 .asset-badge svg{ width:18px; height:18px; }
 .asset-badge{
   width:64px; height:44px; flex:none; border-radius: 0; border:1px solid var(--line);
-  background: rgba(20,12,35,0.6); color: var(--accent-sky);
+  background: rgba(8,13,55,0.6); color: var(--accent-sky);
   display:flex; align-items:center; justify-content:center; font-size:17px;
 }
 .asset-url{
@@ -150,7 +151,7 @@ button{ display:inline-flex; align-items:center; justify-content:center; gap:7px
 }
 .carousel-cell-btns{
   position:absolute; inset:0; display:flex; align-items:center; justify-content:center; gap:2px;
-  background:rgba(20,10,35,0.72); opacity:0; transition:opacity .15s ease;
+  background:rgba(5,7,31,0.72); opacity:0; transition:opacity .15s ease;
 }
 .carousel-cell:hover .carousel-cell-btns{ opacity:1; }
 .carousel-cell-btns button{ padding:2px; width:16px; height:16px; border-radius: 0; }
@@ -181,7 +182,7 @@ button{ display:inline-flex; align-items:center; justify-content:center; gap:7px
 /* ---------- Visual (WYSIWYG) editing view ---------- */
 .view-switch{
   display:inline-flex; padding:3px; border-radius: 0;
-  border:1px solid var(--line); background: rgba(20,12,35,0.5);
+  border:1px solid var(--line); background: rgba(8,13,55,0.5);
 }
 .view-tab{
   border:none; background:transparent; border-radius: 0;
@@ -189,7 +190,7 @@ button{ display:inline-flex; align-items:center; justify-content:center; gap:7px
 }
 .view-tab.is-active{
   background: linear-gradient(180deg, var(--accent-strong), var(--accent));
-  box-shadow: 0 6px 16px -8px rgba(134,89,201,0.7);
+  box-shadow: 0 6px 16px -8px rgba(70,80,255,0.7);
 }
 .visual-bar{
   display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;
@@ -223,7 +224,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
 
   <div id="login-screen" class="panel">
     <h1>Panneau d'édition</h1>
-    <p class="subtitle">Portfolio d'Adam — modifie les textes, le projet favori, les projets mis en avant, et ajoute/supprime des projets, sans toucher au code.</p>
+    <p class="subtitle">Votre portfolio — modifie les textes, le projet favori, les projets mis en avant, et ajoute/supprime des projets, sans toucher au code.</p>
 
     <button class="primary" id="oauth-login-btn" type="button" style="width:100%; padding:13px; font-size:15px;">
       Se connecter avec GitHub
@@ -248,7 +249,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
           <button class="view-tab is-active" id="view-visual-btn" type="button">Vue visuelle</button>
           <button class="view-tab" id="view-form-btn" type="button">Liste</button>
         </div>
-        <a href="https://nocturnz.xyz/" target="_blank" rel="noopener"><button class="ghost" type="button">Voir le site <svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16L18 6M9.5 6H18v8.5"/></svg></button></a>
+        <a href="./" target="_blank" rel="noopener"><button class="ghost" type="button">Voir le site <svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16L18 6M9.5 6H18v8.5"/></svg></button></a>
         <button class="ghost" id="reload-btn" type="button">Recharger depuis GitHub</button>
         <button class="ghost" id="logout-btn" type="button">Se déconnecter</button>
       </div>
@@ -274,6 +275,16 @@ body.visual-mode .wrap{ max-width: 1400px; }
       <h2>Textes du site</h2>
       <div class="row">
         <div>
+          <label for="f-owner">Prénom affiché</label>
+          <input type="text" id="f-owner">
+        </div>
+        <div>
+          <label for="f-kicker">Sous-titre (au-dessus du prénom)</label>
+          <input type="text" id="f-kicker">
+        </div>
+      </div>
+      <div class="row">
+        <div>
           <label for="f-role-main">Accroche — partie principale</label>
           <input type="text" id="f-role-main">
         </div>
@@ -286,6 +297,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
       <textarea id="f-bio"></textarea>
       <p class="small" style="margin:4px 0 0;">Un retour à la ligne dans le texte devient un vrai saut de ligne affiché.</p>
 
+      <label for="f-about-kicker" style="margin-top:14px;">À propos — kicker</label>
+      <input type="text" id="f-about-kicker">
+      <label for="f-about-title">À propos — titre</label>
+      <input type="text" id="f-about-title">
       <label for="f-about-0">À propos — 1er paragraphe</label>
       <textarea id="f-about-0"></textarea>
       <label for="f-about-1">À propos — 2e paragraphe</label>
@@ -296,15 +311,79 @@ body.visual-mode .wrap{ max-width: 1400px; }
           <label for="f-email">Email de contact</label>
           <input type="email" id="f-email">
         </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin:18px 0 4px;">
+        <label style="margin:0;">Réseaux sociaux <span class="small" id="social-links-count"></span></label>
+        <button class="primary" id="add-social-btn" type="button">+ Ajouter un lien</button>
+      </div>
+      <p class="small" style="margin:0 0 10px;">Icônes affichées sous la bio (page d'accueil), dans cet ordre, avant l'icône email.</p>
+      <div id="social-links-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Section « Projets mis en avant » (accueil)</h2>
+      <div class="row">
         <div>
-          <label for="f-linkedin">Lien LinkedIn</label>
-          <input type="url" id="f-linkedin">
+          <label for="f-featured-kicker">Kicker</label>
+          <input type="text" id="f-featured-kicker">
         </div>
         <div>
-          <label for="f-instagram">Lien Instagram</label>
-          <input type="url" id="f-instagram">
+          <label for="f-featured-title">Titre</label>
+          <input type="text" id="f-featured-title">
         </div>
       </div>
+      <label for="f-featured-sub">Sous-texte</label>
+      <textarea id="f-featured-sub"></textarea>
+    </div>
+
+    <div class="panel">
+      <h2>Pages « Projets perso » / « Projets académiques »</h2>
+      <p class="small" style="margin-top:-6px;">Ce texte alimente aussi les 2 cartes de l'accueil qui mènent à ces pages.</p>
+      <div class="row">
+        <div>
+          <label for="f-section-perso-kicker">Perso — kicker</label>
+          <input type="text" id="f-section-perso-kicker">
+        </div>
+        <div>
+          <label for="f-section-perso-title">Perso — titre</label>
+          <input type="text" id="f-section-perso-title">
+        </div>
+      </div>
+      <label for="f-section-perso-desc">Perso — description</label>
+      <textarea id="f-section-perso-desc"></textarea>
+      <div class="row" style="margin-top:10px;">
+        <div>
+          <label for="f-section-academique-kicker">Académique — kicker</label>
+          <input type="text" id="f-section-academique-kicker">
+        </div>
+        <div>
+          <label for="f-section-academique-title">Académique — titre</label>
+          <input type="text" id="f-section-academique-title">
+        </div>
+      </div>
+      <label for="f-section-academique-desc">Académique — description</label>
+      <textarea id="f-section-academique-desc"></textarea>
+    </div>
+
+    <div class="panel">
+      <h2>Encart « Stage recherché » (sous le parcours)</h2>
+      <label class="row" style="align-items:center; gap:8px; display:flex;">
+        <input type="checkbox" id="f-stagecta-enabled" style="width:auto;">
+        Afficher cet encart sur le site
+      </label>
+      <div class="row">
+        <div>
+          <label for="f-stagecta-kicker">Kicker</label>
+          <input type="text" id="f-stagecta-kicker">
+        </div>
+        <div>
+          <label for="f-stagecta-title">Titre</label>
+          <input type="text" id="f-stagecta-title">
+        </div>
+      </div>
+      <label for="f-stagecta-text">Texte</label>
+      <textarea id="f-stagecta-text"></textarea>
     </div>
 
     <!-- Apparence : les couleurs et la texture vivent dans les données, pas dans
@@ -329,6 +408,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
         <div>
           <label for="th-accentSky">Couleur claire (liens, titres)</label>
           <input type="color" id="th-accentSky" class="color-field">
+        </div>
+        <div>
+          <label for="th-text">Couleur du texte</label>
+          <input type="color" id="th-text" class="color-field">
         </div>
       </div>
 
@@ -360,7 +443,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
 
     <div class="panel">
       <h2>Projet favori</h2>
-      <label for="f-favori">Projet mis en avant en haut de la page d'accueil</label>
+      <label for="f-favori">Favori (projet ou groupe) en haut de la page d'accueil</label>
       <select id="f-favori"></select>
     </div>
 
@@ -369,7 +452,19 @@ body.visual-mode .wrap{ max-width: 1400px; }
         <h2 style="margin:0;">Parcours <span class="small" id="timeline-count"></span></h2>
         <button class="primary" id="add-timeline-btn" type="button">+ Ajouter une étape</button>
       </div>
-      <p class="small" style="margin:0 0 14px;">Affiché dans l'ordre ci-dessous, du plus ancien au plus récent. Une seule étape "en cours" à la fois (affichée avec un point plus vif sur la ligne du temps).</p>
+      <div class="row">
+        <div>
+          <label for="f-parcours-kicker">Kicker</label>
+          <input type="text" id="f-parcours-kicker">
+        </div>
+        <div>
+          <label for="f-parcours-title">Titre</label>
+          <input type="text" id="f-parcours-title">
+        </div>
+      </div>
+      <label for="f-parcours-sub">Sous-texte</label>
+      <textarea id="f-parcours-sub"></textarea>
+      <p class="small" style="margin:14px 0 14px;">Affiché dans l'ordre ci-dessous, du plus ancien au plus récent. Une seule étape "en cours" à la fois (affichée avec un point plus vif sur la ligne du temps).</p>
       <div id="timeline-list"></div>
 
       <div class="form-box hidden" id="timeline-form-box">
@@ -413,7 +508,6 @@ body.visual-mode .wrap{ max-width: 1400px; }
             <option value="">Toutes</option>
             <option value="perso">Perso</option>
             <option value="academique">Académique</option>
-            <option value="stage">Stage</option>
           </select>
         </div>
         <div style="max-width:180px;">
@@ -427,6 +521,17 @@ body.visual-mode .wrap{ max-width: 1400px; }
             <option value="social">Réseaux sociaux</option>
             <option value="event">Événementiel</option>
             <option value="ecrit">Écrit</option>
+            <option value="journalisme">Journalisme</option>
+            <option value="jeu">Jeu</option>
+          </select>
+        </div>
+        <div style="max-width:180px;">
+          <label for="filter-status" style="margin-top:0;">Statut</label>
+          <select id="filter-status">
+            <option value="">Tous</option>
+            <option value="visible">Visibles</option>
+            <option value="secondary">Secondaires</option>
+            <option value="hidden">Masqués</option>
           </select>
         </div>
         <div style="flex:0;">
@@ -443,9 +548,19 @@ body.visual-mode .wrap{ max-width: 1400px; }
             <label for="pf-title">Titre</label>
             <input type="text" id="pf-title">
           </div>
+        </div>
+        <div class="row">
           <div>
-            <label for="pf-year">Année</label>
+            <label for="pf-year">Année de début</label>
             <input type="number" id="pf-year" value="2025">
+          </div>
+          <div>
+            <label for="pf-year-end">Année de fin (période, optionnel)</label>
+            <input type="number" id="pf-year-end" placeholder="vide = un an seul">
+          </div>
+          <div class="check-row" style="margin-top:26px;">
+            <input type="checkbox" id="pf-current">
+            <label for="pf-current">Toujours en cours</label>
           </div>
         </div>
         <div class="row">
@@ -454,7 +569,6 @@ body.visual-mode .wrap{ max-width: 1400px; }
             <select id="pf-ctx">
               <option value="perso">Projets perso</option>
               <option value="academique">Projets académiques</option>
-              <option value="stage">Stage (sous-section académique)</option>
             </select>
           </div>
           <div>
@@ -467,13 +581,27 @@ body.visual-mode .wrap{ max-width: 1400px; }
               <option value="social">Réseaux sociaux</option>
               <option value="event">Événementiel</option>
               <option value="ecrit">Écrit</option>
+            <option value="journalisme">Journalisme</option>
+            <option value="jeu">Jeu</option>
             </select>
           </div>
         </div>
+        <div class="row">
+          <div>
+            <label for="pf-group">Groupe (optionnel)</label>
+            <select id="pf-group"></select>
+          </div>
+          <div style="display:flex; align-items:flex-end;">
+            <button class="ghost" id="pf-new-group-btn" type="button">+ Nouveau groupe</button>
+          </div>
+        </div>
+        <p class="small" style="margin:0 0 12px;">Un club, une agence — plusieurs projets rassemblés sous une seule carte (comme « Atelier graphique »), avec leur propre page.</p>
         <label for="pf-tags">Tags (séparés par des virgules)</label>
         <input type="text" id="pf-tags" placeholder="Graphisme, Affiche">
         <label for="pf-desc">Description courte (affichée sur la vignette)</label>
         <textarea id="pf-desc"></textarea>
+        <label for="pf-preview">Aperçu animé au survol (optionnel : .gif, .webp animé, .mp4 ou .webm)</label>
+        <input type="text" id="pf-preview" placeholder="images/previews/mon-projet.webp">
         <div class="check-row">
           <input type="checkbox" id="pf-featured">
           <label for="pf-featured">Mis en avant sur l'accueil</label>
@@ -481,6 +609,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
         <div class="check-row">
           <input type="checkbox" id="pf-hidden">
           <label for="pf-hidden">Masquer ce projet (invisible sur le site, conservé ici)</label>
+        </div>
+        <div class="check-row">
+          <input type="checkbox" id="pf-secondary">
+          <label for="pf-secondary">Secondaire (absent de l'accueil et des groupes, visible seulement dans un filtre : Web, Vidéo…)</label>
         </div>
 
         <p class="small" style="margin:18px 0 4px;">Ce qui suit est optionnel — affiché uniquement sur la page détail du projet (accessible en cliquant sur sa vignette).</p>
@@ -499,6 +631,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
               <button class="ghost" id="pf-add-doc-btn" type="button">+ Document</button>
               <button class="ghost" id="pf-add-doclink-btn" type="button">+ Doc en ligne</button>
               <button class="ghost" id="pf-add-carousel-btn" type="button">+ Carrousel</button>
+              <button class="ghost" id="pf-add-beforeafter-btn" type="button">+ Avant / après</button>
               <button class="ghost" id="pf-add-text-btn" type="button">+ Texte</button>
             </div>
           </div>
@@ -518,8 +651,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
         <div id="pf-thumb-preview" style="margin-top:10px;"></div>
         <p class="small" style="margin:6px 0 0;">La miniature peut être une image dédiée, qui n'apparaît pas dans les contenus ci-dessus.</p>
 
-        <label for="pf-link">Lien externe (site web à visiter — affiché aussi en aperçu intégré sur la page détail)</label>
+        <label for="pf-link">Lien externe (bouton "Visiter le site" sur la page détail)</label>
         <input type="url" id="pf-link" placeholder="https://...">
+        <div class="check-row">
+          <input type="checkbox" id="pf-embed">
+          <label for="pf-embed">Afficher aussi un aperçu intégré (iframe) de ce lien — seulement si le site visé l'autorise (beaucoup de réseaux sociaux le bloquent)</label>
+        </div>
 
         <div class="form-box">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
@@ -547,6 +684,8 @@ body.visual-mode .wrap{ max-width: 1400px; }
                   <option value="social">Réseaux sociaux</option>
                   <option value="event">Événementiel</option>
                   <option value="ecrit">Écrit</option>
+            <option value="journalisme">Journalisme</option>
+            <option value="jeu">Jeu</option>
                 </select>
               </div>
             </div>
@@ -562,6 +701,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
                 <button class="ghost" id="spf-add-doc-btn" type="button">+ Document</button>
                 <button class="ghost" id="spf-add-doclink-btn" type="button">+ Doc en ligne</button>
               <button class="ghost" id="spf-add-carousel-btn" type="button">+ Carrousel</button>
+              <button class="ghost" id="spf-add-beforeafter-btn" type="button">+ Avant / après</button>
               <button class="ghost" id="spf-add-text-btn" type="button">+ Texte</button>
               </div>
             </div>
@@ -610,17 +750,19 @@ body.visual-mode .wrap{ max-width: 1400px; }
   // fichier — le moteur ne connait plus personne en particulier. Les valeurs
   // ci-dessous ne servent que de repli si config.json manque ou n'est pas encore
   // arrive, pour qu'une copie incomplete ne laisse pas un panneau muet.
-  var REPO_OWNER = 'tristede';
-  var REPO_NAME = 'portfolio';
+  var REPO_OWNER = '';
+  var REPO_NAME = '';
   var BRANCH = 'main';
-  var DATA_PATH = 'data.json';
-  var TOKEN_KEY = 'portfolio_admin_pat_v1';
+  // Chemin vide pour un portfolio autonome.
+  var BASE_PATH = '';
+  var DATA_PATH = BASE_PATH + 'data.json';
+  var TOKEN_KEY = 'portfolio_admin_unconfigured';
 
   // GitHub Pages sert admin.html avec max-age=600 : on peut donc travailler
   // dix minutes dans une version perimee sans que rien ne le signale — une
   // fonction annoncee comme livree parait alors simplement absente. Le panneau
   // compare donc ce qu'il execute a ce que le serveur sert, et le dit.
-  var ADMIN_BUILD = '2026-09-07-c';
+  var ADMIN_BUILD = 'nocturnz-template-160783888025777';
   (function watchAdminVersion(){
     setTimeout(function(){
       fetch('admin.html', { cache: 'no-store' })
@@ -643,7 +785,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
   // never GitHub's authorize URL directly (the worker sets a CSRF cookie on
   // /auth before redirecting to GitHub itself). Left empty until that Worker
   // exists; the manual-token login below always works as a fallback. ----
-  var OAUTH_WORKER_URL = 'https://portfolioadamxbc.tristederk.workers.dev';
+  var OAUTH_WORKER_URL = '';
 
   // ---- icon set: line SVGs on currentColor, no emoji anywhere in the UI ----
   function svg(paths, extra){
@@ -652,12 +794,14 @@ body.visual-mode .wrap{ max-width: 1400px; }
       (extra || '') + '>' + paths + '</svg>';
   }
   var ICON = {
+    dim: svg('<circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/>'),
     eye: svg('<path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/>'),
     eyeOff: svg('<path d="M10.6 6.1A9.9 9.9 0 0 1 12 5.5c6.4 0 10 6.5 10 6.5a17.7 17.7 0 0 1-3.3 4.1M6.2 7.9A17.6 17.6 0 0 0 2 12s3.6 6.5 10 6.5c1.5 0 2.8-.3 4-.9"/><path d="M3 3l18 18"/>'),
     starFilled: svg('<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/>'),
     star: svg('<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>'),
     heart: svg('<path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.6 12 20 12 20z"/>'),
     image: svg('<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M3 16l5-4 4 3.5 3-2.5 6 5"/>'),
+    crop: svg('<path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/>'),
     close: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
     up: svg('<path d="M12 19V5M6 11l6-6 6 6"/>'),
     down: svg('<path d="M12 5v14M18 13l-6 6-6-6"/>'),
@@ -722,29 +866,20 @@ body.visual-mode .wrap{ max-width: 1400px; }
 
   function loadData(){
     return ghRequest('/contents/' + DATA_PATH + '?ref=' + BRANCH).then(function(file){
+      // Retenu pour saveData() : un onglet resté ouvert (donc jamais rechargé)
+      // garde ce sha en mémoire même si data.json change sur GitHub entre-temps
+      // — c'est ce qui permet de repérer une sauvegarde partie de données perimées.
+      state.loadedSha = file.sha;
       return JSON.parse(b64ToUtf8(file.content));
     });
   }
 
-  // Le sommet de branche que CETTE session d'édition a créé. Tant qu'il est
-  // encore le sommet, l'écriture suivante le REMPLACE au lieu de s'empiler
-  // dessus : même contenu, un seul commit. C'est ce qui évite qu'une session de
-  // travail — un envoi d'image puis cinq enregistrements — produise six commits,
-  // donc six reconstructions de GitHub Pages.
-  var sessionCommitSha = null;
-  // le parent de ce commit : il sert a reconnaitre une lecture de reference en
-  // retard sur notre propre ecriture, sans jamais supposer ou est le sommet
-  var sessionCommitParent = null;
-
-  // Toutes les écritures passent par cette file. Deux envois lancés de près —
-  // une miniature pendant que des images finissent de partir, un enregistrement
-  // pendant un envoi — lisaient le MÊME sommet, et le second se faisait rejeter
-  // (« Update is not a fast forward »). Réessayer ne faisait que rejouer la
-  // course ; les mettre à la queue leu leu la supprime. Seul le commit est
-  // sérialisé : l'envoi des blobs, lui, reste parallèle.
+  // Toutes les écritures Git passent par la même file dans cet onglet.
+  // Cela évite qu'un envoi d'image et un clic sur « Enregistrer » essaient de
+  // déplacer main en même temps. Les autres onglets / terminaux restent gérés
+  // par le retry optimiste plus bas.
   var writeQueue = Promise.resolve();
   function queueWrite(run){
-    // `then(run, run)` : l'échec d'une écriture ne doit pas bloquer les suivantes
     var task = writeQueue.then(run, run);
     writeQueue = task.catch(function(){});
     return task;
@@ -754,37 +889,18 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return queueWrite(function(){ return commitEntriesNow(entries, message, 0); });
   }
 
-  // entries : [{ path, mode, type, sha }], des blobs déjà créés.
+  // Ajoute toujours un nouveau commit au sommet courant. L'ancienne version
+  // essayait de « remplacer » le dernier commit de la session avec force=true
+  // pour garder un historique compact. C'etait la source principale des
+  // non-fast-forward : le sommet pouvait bouger entre la lecture et le PATCH.
+  // Quelques commits de plus valent largement mieux qu'un bouton Enregistrer
+  // qui echoue.
   function commitEntriesNow(entries, message, attempt, lastTree){
     attempt = attempt || 0;
-    // On relit TOUJOURS la reference. Une version precedente faisait confiance
-    // a ce qu'on venait d'ecrire pour eviter une lecture en retard — mais le
-    // test « est-ce mon commit ? » comparait alors une valeur a elle-meme, donc
-    // toujours vrai : chaque enregistrement amendait, et ecrasait EN FORCE tout
-    // ce qui etait arrive entre-temps. Deux commits ont ete detruits ainsi.
-    // La lecture en retard se detecte autrement, sans jamais rien supposer :
-    // si la reference renvoie le PARENT de notre dernier commit, elle montre
-    // l'etat d'avant notre propre ecriture. Tout autre sommet appartient a
-    // quelqu'un d'autre, et on empile dessus.
     return ghRequest('/git/ref/heads/' + BRANCH)
       .then(function(ref){
         var tipSha = ref.object.sha;
-        if (sessionCommitSha && sessionCommitParent && tipSha === sessionCommitParent){
-          tipSha = sessionCommitSha;   // lecture en retard, avérée
-        }
-        return tipSha;
-      })
-      .then(function(tipSha){
-        // un commit se lit par son empreinte : immuable, donc jamais perime
         return ghRequest('/git/commits/' + tipSha).then(function(tip){
-          // On n'amende QUE notre propre commit, et seulement s'il est encore
-          // le sommet. Tout autre commit au-dessus signifie que quelqu'un a
-          // poussé entre-temps : on ne réécrit jamais le travail d'un autre.
-          var amend = (tipSha === sessionCommitSha && tip.parents && tip.parents.length === 1);
-          var parent = amend ? tip.parents[0].sha : tipSha;
-          // base_tree reste l'arbre du sommet, amendement ou non : il porte
-          // déjà les fichiers envoyés plus tôt dans la session, qui doivent
-          // survivre au remplacement du commit.
           return ghRequest('/git/trees', {
             method: 'POST',
             body: JSON.stringify({ base_tree: tip.tree.sha, tree: entries })
@@ -792,19 +908,15 @@ body.visual-mode .wrap{ max-width: 1400px; }
           .then(function(tree){
             return ghRequest('/git/commits', {
               method: 'POST',
-              body: JSON.stringify({ message: message, tree: tree.sha, parents: [parent] })
+              body: JSON.stringify({ message: message, tree: tree.sha, parents: [tipSha] })
             });
           })
           .then(function(newCommit){
             lastTree = newCommit.tree && newCommit.tree.sha;
             return ghRequest('/git/refs/heads/' + BRANCH, {
               method: 'PATCH',
-              body: JSON.stringify({ sha: newCommit.sha, force: amend })
-            }).then(function(){
-              sessionCommitSha = newCommit.sha;
-              sessionCommitParent = parent;
-              return newCommit;
-            });
+              body: JSON.stringify({ sha: newCommit.sha, force: false })
+            }).then(function(){ return newCommit; });
           });
         });
       })
@@ -812,53 +924,113 @@ body.visual-mode .wrap{ max-width: 1400px; }
         var raced = /fast forward|422|409/i.test(err.message || '');
         if (!raced) throw err;
 
-        // Avant de reessayer ou d'echouer : notre ecriture a-t-elle deja abouti ?
-        // Un rejet peut arriver APRES que la reference ait bouge comme on le
-        // voulait. Annoncer un echec pousse alors a refaire le geste, et c'est
-        // ainsi qu'une meme image se retrouve commitee deux fois.
+        // Si la requete de mise a jour a abouti mais que sa reponse s'est
+        // perdue, ne pas refaire le meme commit une seconde fois.
         return ghRequest('/git/ref/heads/' + BRANCH)
           .then(function(ref){ return ghRequest('/git/commits/' + ref.object.sha); })
           .then(function(tip){
-            if (lastTree && tip.tree && tip.tree.sha === lastTree){
-              sessionCommitSha = tip.sha;
-              sessionCommitParent = (tip.parents && tip.parents[0]) ? tip.parents[0].sha : null;
-              return tip;   // c'etait deja fait : ne pas alarmer, ne pas refaire
-            }
-            // La file ecarte les courses avec nous-memes ; reste celles avec
-            // l'exterieur — un commit pousse depuis ailleurs entre notre lecture
-            // et notre ecriture. On recommence sur le nouveau sommet ; les
-            // blobs, eux, restent valides.
-            // La fenetre a couvrir est celle d'une poussee faite ailleurs
-            // pendant qu'on ecrivait — depuis un autre onglet, ou depuis un
-            // terminal. Quelques secondes suffisent, mais il en faut vraiment
-            // quelques-unes : cinq essais rapides pouvaient encore echouer.
+            if (lastTree && tip.tree && tip.tree.sha === lastTree) return tip;
+
             if (attempt < 8){
-              sessionCommitSha = sessionCommitParent = null; // ce qui est au-dessus n'est plus a nous
-              // rappel direct, SANS repasser par la file : on y est deja, et s'y
-              // remettre attendrait la fin de la tache courante, donc soi-meme
-              var wait = Math.min(1600, 300 * (attempt + 1)) + Math.floor(Math.random() * 400);
+              setStatus($('save-status'),
+                'GitHub a bougé entre-temps — nouvel essai (' + (attempt + 1) + '/8)…', '');
+              var wait = Math.min(1600, 250 * (attempt + 1)) + Math.floor(Math.random() * 250);
               return new Promise(function(r){ setTimeout(r, wait); })
                 .then(function(){ return commitEntriesNow(entries, message, attempt + 1, lastTree); });
             }
-            throw new Error(err.message +
-              '\n\nUne autre ecriture a pris la main pendant l\'envoi. Rien n\'est perdu : reclique.');
+            throw new Error(
+              'GitHub reçoit encore des écritures concurrentes. Tes changements sont toujours dans cet onglet ; ' +
+              'attends quelques secondes puis réessaie.'
+            );
           });
       });
   }
 
+  // data.json utilise l'API Contents avec le SHA du fichier charge.
+  // GitHub fait ainsi le contrôle de concurrence de façon atomique : si un
+  // autre onglet a modifié data.json, on refuse proprement au lieu d'écraser
+  // son travail. Un commit qui ne touche qu'aux images n'empêche pas la save.
   function saveData(data, message){
     var content = utf8ToB64(JSON.stringify(data, null, 2) + '\n');
-    return ghRequest('/git/blobs', {
-      method: 'POST',
-      body: JSON.stringify({ content: content, encoding: 'base64' })
-    }).then(function(blob){
-      return commitEntries([{ path: DATA_PATH, mode: '100644', type: 'blob', sha: blob.sha }], message);
+    return queueWrite(function(){
+      if (!state.loadedSha){
+        throw new Error('Version de data.json inconnue. Recharge le panneau puis réessaie.');
+      }
+      return ghRequest('/contents/' + DATA_PATH, {
+        method: 'PUT',
+        body: JSON.stringify({
+          message: message,
+          content: content,
+          sha: state.loadedSha,
+          branch: BRANCH
+        })
+      }).then(function(result){
+        if (result && result.content && result.content.sha) state.loadedSha = result.content.sha;
+        return result;
+      }).catch(function(err){
+        if (/409|422|sha|does not match|conflict/i.test(err.message || '')){
+          throw new Error(
+            'Le contenu a changé sur GitHub depuis l’ouverture de cette page. ' +
+            'Tes modifications sont toujours ici : recharge depuis GitHub, puis réapplique-les avant d’enregistrer.'
+          );
+        }
+        throw err;
+      });
     });
   }
 
-  // ---- image upload: convert to WebP client-side (canvas), then commit the
-  // file straight to the repo via the same Contents API used for data.json —
-  // no server involved, GitHub IS the file host. ----
+  // Enregistrement quand des fichiers attendent : data.json ET les images
+  // vont dans UN SEUL commit (blobs -> arbre -> commit -> branche), donc une
+  // seule ecriture sur la branche, au moment ou l'on clique. Seuls les fichiers
+  // encore references par le contenu sont envoyes : une image ajoutee puis
+  // retiree avant d'enregistrer ne finit pas orpheline dans le depot.
+  function saveDataWithStaged(data, message){
+    var json = JSON.stringify(data, null, 2) + '\n';
+    var content = utf8ToB64(json);
+    var wanted = Object.keys(stagedFiles).filter(function(p){ return json.indexOf(p) !== -1; });
+    Object.keys(stagedFiles).forEach(function(p){ if (wanted.indexOf(p) === -1) delete stagedFiles[p]; });
+    return queueWrite(function(){
+      return ghRequest('/contents/' + DATA_PATH + '?ref=' + BRANCH).then(function(file){
+        if (state.loadedSha && file.sha !== state.loadedSha){
+          throw new Error(
+            'Le contenu a changé sur GitHub depuis l’ouverture de cette page. ' +
+            'Tes modifications sont toujours ici : recharge depuis GitHub, puis réapplique-les avant d’enregistrer.'
+          );
+        }
+        var entries = [];
+        var next = 0;
+        function worker(){
+          if (next >= wanted.length) return Promise.resolve();
+          var rel = wanted[next++];
+          return ghRequest('/git/blobs', {
+            method: 'POST',
+            body: JSON.stringify({ content: stagedFiles[rel].b64, encoding: 'base64' })
+          }).then(function(blob){
+            entries.push({ path: BASE_PATH + rel, mode: '100644', type: 'blob', sha: blob.sha });
+            return worker();
+          });
+        }
+        var lanes = [];
+        for (var k = 0; k < Math.min(4, wanted.length); k++) lanes.push(worker());
+        return Promise.all(lanes).then(function(){
+          return ghRequest('/git/blobs', {
+            method: 'POST',
+            body: JSON.stringify({ content: content, encoding: 'base64' })
+          });
+        }).then(function(blob){
+          entries.push({ path: DATA_PATH, mode: '100644', type: 'blob', sha: blob.sha });
+          return commitEntriesNow(entries, message, 0).then(function(commit){
+            state.loadedSha = blob.sha;
+            wanted.forEach(function(p){ delete stagedFiles[p]; });
+            return commit;
+          });
+        });
+      });
+    });
+  }
+
+  // ---- image upload: convert to WebP client-side (canvas) and keep it in the
+  // tab; it only reaches the repo, with data.json, when the user saves. ----
   function fileToWebpBase64(file, maxDim){
     return createImageBitmap(file).then(function(bitmap){
       var scale = Math.min(1, maxDim / Math.max(bitmap.width, bitmap.height));
@@ -889,6 +1061,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
   // repo path -> data: URL of the bytes we just uploaded, so the editor can
   // show an image before GitHub Pages has published it
   var freshUploads = {};
+  // Fichiers ajoutes depuis l'ouverture de l'onglet et pas encore sur GitHub :
+  // chemin du depot -> { b64 }. Rien ne part tant que l'on ne clique pas sur
+  // « Enregistrer » — un envoi d'image qui commitait seul, puis un
+  // enregistrement automatique par-dessus, faisait se battre deux ecritures
+  // sur la meme branche (« GitHub recoit encore des ecritures concurrentes »).
+  var stagedFiles = {};
 
   function fileToRawBase64(file){
     return new Promise(function(resolve, reject){
@@ -910,8 +1088,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     function report(step){ if (onProgress) onProgress(done, total, step); }
 
     // 1. convert + upload each file as a blob, a few at a time
-    var entries = new Array(total);
     var pendingB64 = new Array(total);
+    // Le chemin ecrit dans le depot (prefixe par BASE_PATH) et celui que les
+    // pages publiques resolvent depuis leur propre dossier (jamais prefixe)
+    // ne sont pas le meme chemin des que ce portfolio ne vit pas a la racine
+    // du depot — d'ou les deux tableaux au lieu d'un seul `path`.
+    var relPaths = new Array(total);
     var next = 0;
     function worker(){
       if (next >= total) return Promise.resolve();
@@ -924,23 +1106,20 @@ body.visual-mode .wrap{ max-width: 1400px; }
       return prep
         .then(function(b64){
           pendingB64[i] = b64;
-          return ghRequest('/git/blobs', {
-            method: 'POST',
-            body: JSON.stringify({ content: b64, encoding: 'base64' })
-          });
-        })
-        .then(function(blob){
           var raw = files[i];
           var isPreEncoded = raw && raw.b64 !== undefined;
           var ext = isPreEncoded ? (raw.ext || '.webp')
             : (isDoc ? ((raw.name.match(/\.[a-z0-9]+$/i) || ['.pdf'])[0].toLowerCase()) : '.webp');
           var dir = isPreEncoded ? (raw.dir || 'images/') : (isDoc ? 'docs/' : 'images/');
-          var path = dir + slug + '-' + stamp + '-' + i + ext;
-          entries[i] = { path: path, mode: '100644', type: 'blob', sha: blob.sha };
+          var relPath = dir + slug + '-' + stamp + '-' + i + ext;
+          relPaths[i] = relPath;
+          // Rien n'est envoye a GitHub ici : le fichier reste dans l'onglet
+          // jusqu'au clic sur « Enregistrer », qui le pousse avec data.json.
+          stagedFiles[relPath] = { b64: b64 };
           // GitHub Pages needs ~a minute to serve the new file, so keep the
           // local bytes around and show those in the editor meanwhile.
           // PDFs render reliably from a blob: URL, images from a data: URL
-          freshUploads[path] = (isDoc && !isPreEncoded)
+          freshUploads[relPath] = (isDoc && !isPreEncoded)
             ? URL.createObjectURL(raw)
             : 'data:' + (ext === '.webp' ? 'image/webp' : 'application/pdf') + ';base64,' + pendingB64[i];
           done++; report('upload');
@@ -950,22 +1129,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     var lanes = [];
     for (var k = 0; k < Math.min(4, total); k++) lanes.push(worker());
 
-    // Le commit passe par commitEntries, comme l'enregistrement : c'est ce qui
-    // permet à l'envoi et aux enregistrements qui suivent de se fondre dans un
-    // seul commit au lieu de s'empiler.
     return Promise.all(lanes)
       .then(function(){
-        report('commit');
-        return commitEntries(entries,
-          'Ajoute ' + total + ' ' + (isDoc ? 'document' : 'image') + (total > 1 ? 's' : '') + ' (' + slug + ')');
-      })
-      .then(function(){
-        // data.json now sits on a newer commit; its blob sha is unchanged, so
-        // the pending save still applies cleanly.
-        return entries.map(function(e){
+        return relPaths.map(function(p){
           // En demonstration rien n'est publie : un chemin de depot ne menerait
           // nulle part. On rend les octets, qui s'affichent partout.
-          return MODE_DEMO ? (freshUploads[e.path] || e.path) : e.path;
+          return MODE_DEMO ? (freshUploads[p] || p) : p;
         });
       });
   }
@@ -974,6 +1143,11 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return str.toLowerCase()
       .normalize('NFD').replace(/[̀-ͯ]/g, '')
       .replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') || 'projet';
+  }
+  function newUntilDate(){
+    var date = new Date();
+    date.setDate(date.getDate() + 30);
+    return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
   }
   function uniqueId(base){
     var id = base, n = 2;
@@ -984,15 +1158,19 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return id;
   }
 
-  var CTX_LABEL = { perso: 'Perso', academique: 'Académique', stage: 'Stage' };
-  var MEDIUM_LABEL = { graphisme:'Graphisme', video:'Vidéo', audio:'Audio', web:'Site web', social:'Réseaux sociaux', event:'Événementiel', ecrit:'Écrit' };
+  var CTX_LABEL = { perso: 'Perso', academique: 'Académique' };
+  var MEDIUM_LABEL = { graphisme:'Graphisme', video:'Vidéo', audio:'Audio', web:'Site web', social:'Réseaux sociaux', event:'Événementiel', ecrit:'Écrit', journalisme:'Journalisme', jeu:'Jeu' };
 
   function projectMatchesFilter(p){
     var ctx = $('filter-ctx').value;
     var medium = $('filter-medium').value;
     var q = $('filter-search').value.trim().toLowerCase();
+    var status = $('filter-status').value;
     if (ctx && p.ctx !== ctx) return false;
     if (medium && p.medium !== medium) return false;
+    if (status === 'hidden' && !p.hidden) return false;
+    if (status === 'secondary' && (!p.secondary || p.hidden)) return false;
+    if (status === 'visible' && (p.hidden || p.secondary)) return false;
     if (q){
       var haystack = (p.title + ' ' + (p.tags||[]).join(' ') + ' ' + (p.desc||'')).toLowerCase();
       if (haystack.indexOf(q) === -1) return false;
@@ -1005,19 +1183,32 @@ body.visual-mode .wrap{ max-width: 1400px; }
     var list = $('project-list');
     list.innerHTML = '';
     var visibleCount = 0;
+    // L'ordre affiché ici (et donc sur projets*.html) suit state.projects :
+    // les flèches réordonnent dans CETTE liste filtrée, via le même
+    // reordonnerArraySelonIds que le glisser-déposer de la vue visuelle —
+    // sans ça, déplacer un projet avec un filtre actif ferait un bond vers
+    // une position qui n'a de sens que dans la liste complète.
+    var visibleIds = [];
+    state.projects.forEach(function(p){
+      if (projectMatchesFilter(p)) visibleIds.push(p.id);
+    });
     state.projects.forEach(function(p, i){
       if (!projectMatchesFilter(p)) return;
       visibleCount++;
+      var pos = visibleIds.indexOf(p.id);
       var row = document.createElement('div');
       row.className = 'project-item';
       row.innerHTML =
         '<div>' +
           '<div class="title">' + (p.featured ? '<span class="star">' + ICON.starFilled + '</span>' : '') + escapeHtml(p.title) +
-            (p.hidden ? ' <span class="hidden-badge">masqué</span>' : '') + '</div>' +
+            (p.hidden ? ' <span class="hidden-badge">masqué</span>' : '') +
+            (p.secondary && !p.hidden ? ' <span class="hidden-badge">secondaire</span>' : '') + '</div>' +
           '<div class="meta">' + p.year + ' · ' + (CTX_LABEL[p.ctx]||p.ctx) + ' · ' + (MEDIUM_LABEL[p.medium]||p.medium) + '</div>' +
           '<div class="tags-inline">' + (p.tags||[]).map(function(t){ return '<span>#'+escapeHtml(t)+'</span>'; }).join('') + '</div>' +
         '</div>' +
         '<div class="btns">' +
+          '<button class="ghost" data-action="up" data-id="'+escapeHtml(p.id)+'" type="button" title="Monter" ' + (pos === 0 ? 'disabled' : '') + '>' + ICON.up + '</button>' +
+          '<button class="ghost" data-action="down" data-id="'+escapeHtml(p.id)+'" type="button" title="Descendre" ' + (pos === visibleIds.length - 1 ? 'disabled' : '') + '>' + ICON.down + '</button>' +
           '<button class="ghost" data-action="edit" data-i="'+i+'" type="button">Modifier</button>' +
           '<button class="danger" data-action="delete" data-i="'+i+'" type="button">Supprimer</button>' +
         '</div>';
@@ -1035,16 +1226,42 @@ body.visual-mode .wrap{ max-width: 1400px; }
     list.querySelectorAll('button[data-action="delete"]').forEach(function(b){
       b.addEventListener('click', function(){ deleteProject(+b.dataset.i); });
     });
+    list.querySelectorAll('button[data-action="up"]').forEach(function(b){
+      b.addEventListener('click', function(){ moveProjectInList(b.dataset.id, -1); });
+    });
+    list.querySelectorAll('button[data-action="down"]').forEach(function(b){
+      b.addEventListener('click', function(){ moveProjectInList(b.dataset.id, 1); });
+    });
     renderFavoriSelect();
+  }
+
+  // Deplace un projet d'un cran dans la liste FILTREE courante (meme logique
+  // que le glisser-depose de la vue visuelle), puis reporte ce nouvel ordre
+  // sur state.projects sans deranger les projets hors du filtre actif.
+  function moveProjectInList(id, delta){
+    var visibleIds = state.projects.filter(projectMatchesFilter).map(function(p){ return p.id; });
+    var i = visibleIds.indexOf(id);
+    var j = i + delta;
+    if (i === -1 || j < 0 || j >= visibleIds.length) return;
+    var tmp = visibleIds[i]; visibleIds[i] = visibleIds[j]; visibleIds[j] = tmp;
+    reordonnerArraySelonIds(state.projects, visibleIds);
+    renderProjectList();
   }
 
   function renderFavoriSelect(){
     var sel = $('f-favori');
-    var current = sel.value || state.site.favoriProjectId;
-    sel.innerHTML = state.projects.map(function(p){
+    var current = sel.value ||
+      (state.site.favoriGroupId ? 'group:' + state.site.favoriGroupId : state.site.favoriProjectId);
+    var groupOptions = siteGroups().map(function(g){
+      return '<option value="group:'+g.id+'">[Groupe] ' + escapeHtml(g.title) + '</option>';
+    }).join('');
+    var projectOptions = state.projects.map(function(p){
       return '<option value="'+p.id+'">' + escapeHtml(p.title) + ' (' + p.year + ')</option>';
     }).join('');
-    if (current && state.projects.some(function(p){ return p.id === current; })) sel.value = current;
+    sel.innerHTML = groupOptions + projectOptions;
+    var valide = siteGroups().map(function(g){ return 'group:'+g.id; })
+      .concat(state.projects.map(function(p){ return p.id; }));
+    if (current && valide.indexOf(current) !== -1) sel.value = current;
   }
 
   function escapeHtml(s){
@@ -1150,8 +1367,8 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return out;
   }
 
-  var ASSET_LABEL = { image: 'Image', video: 'Vidéo', audio: 'Audio', web: 'Site web', doc: 'Document', carousel: 'Carrousel', text: 'Texte' };
-  var ASSET_ICON = { video: ICON.play, audio: ICON.music, web: ICON.globe, doc: ICON.file, carousel: ICON.image, text: ICON.file };
+  var ASSET_LABEL = { image: 'Image', video: 'Vidéo', audio: 'Audio', web: 'Site web', doc: 'Document', carousel: 'Carrousel', beforeafter: 'Avant / après', text: 'Texte' };
+  var ASSET_ICON = { video: ICON.play, audio: ICON.music, web: ICON.globe, doc: ICON.file, carousel: ICON.image, beforeafter: ICON.image, text: ICON.file };
   // three preset display sizes; the button cycles S -> M -> L
   var SIZE_ORDER = ['sm', 'md', 'lg'];
   var SIZE_LABEL = { sm: 'S', md: 'M', lg: 'L' };
@@ -1159,6 +1376,11 @@ body.visual-mode .wrap{ max-width: 1400px; }
   function nextSize(cur){
     return SIZE_ORDER[(SIZE_ORDER.indexOf(cur || 'md') + 1) % SIZE_ORDER.length];
   }
+
+  function nextTextAlign(align){
+    return align === 'left' ? 'center' : align === 'right' ? 'left' : 'right';
+  }
+  function textAlignLabel(align){ return ({left:'Gauche', right:'Droite'})[align] || 'Centre'; }
 
   function renderAssetList(listId, countId, assets, afterChange){
     var list = $(listId);
@@ -1180,7 +1402,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
             '<div class="meta">' + ASSET_LABEL[a.type] +
               (a.type === 'carousel' ? ' · ' + (a.urls || []).length + ' photo' + ((a.urls || []).length > 1 ? 's' : '') : '') +
               (a.hidden ? ' · masqué' : '') + '</div>' +
-            (a.type === 'carousel'
+            (a.type === 'carousel' || a.type === 'beforeafter'
               ? '<div class="carousel-strip" data-strip-i="' + i + '"></div>'
               : a.type === 'text'
                 ? '<div class="asset-url">' + escapeHtml((a.text || '').slice(0, 60) || '(texte vide — écris-le dans la vue visuelle)') + '</div>'
@@ -1197,7 +1419,8 @@ body.visual-mode .wrap{ max-width: 1400px; }
           (a.type === 'doc' && !(a.pages && a.pages.length) && /\.pdf($|\?|#)/i.test(a.url || '')
             ? '<button class="ghost" data-act="convert" data-i="' + i + '" type="button" title="Convertir en pages">PDF</button>' : '') +
           '<button class="ghost" data-act="size" data-i="' + i + '" type="button" title="Taille : ' + (SIZE_TITLE[a.size || 'md']) + '">' + SIZE_LABEL[a.size || 'md'] + '</button>' +
-          (a.type === 'carousel' || a.type === 'text' ? '' :
+          (a.type === 'text' ? '<button class="ghost" data-act="align" data-i="' + i + '" type="button" title="Changer l’alignement du texte">' + ({left:'Gauche', right:'Droite'}[a.align] || 'Centre') + '</button>' : '') +
+          (a.type === 'carousel' || a.type === 'beforeafter' || a.type === 'text' ? '' :
             '<button class="ghost" data-act="url" data-i="' + i + '" type="button" title="Changer l\'adresse du contenu">' + ICON.link + '</button>') +
           '<button class="ghost" data-act="toggle" data-i="' + i + '" type="button" title="' + (a.hidden ? 'Afficher' : 'Masquer') + '">' + (a.hidden ? ICON.eyeOff : ICON.eye) + '</button>' +
           '<button class="danger" data-act="del" data-i="' + i + '" type="button" title="Retirer">' + ICON.close + '</button>' +
@@ -1223,6 +1446,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
           b.addEventListener('click', function(){
             var act = b.dataset.c, tmp;
             if (act === 'del'){
+              if (a.type === 'beforeafter'){ alert('Un avant / après contient deux images.'); return; }
               if (a.urls.length <= 1){ alert('Dernière photo du carrousel — retire le carrousel entier.'); return; }
               if (!confirm('Retirer la photo ' + (k + 1) + ' du carrousel ?')) return;
               a.urls.splice(k, 1);
@@ -1254,6 +1478,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
         }
         if (act === 'url'){ if (!editAssetUrl(assets[i])) return; }
         else if (act === 'size') assets[i].size = nextSize(assets[i].size);
+        else if (act === 'align') assets[i].align = nextTextAlign(assets[i].align);
         else if (act === 'toggle') assets[i].hidden = !assets[i].hidden;
         else if (act === 'del'){ if (!confirm('Retirer ce contenu du projet ?')) return; assets.splice(i, 1); }
         else if (act === 'up' && i > 0){ tmp = assets[i-1]; assets[i-1] = assets[i]; assets[i] = tmp; }
@@ -1421,6 +1646,70 @@ body.visual-mode .wrap{ max-width: 1400px; }
       : '<p class="small" style="margin:0;">Aucune image — la vignette affichera le motif généré et l\'icône du médium.</p>';
   }
 
+  // Un groupe rassemble plusieurs projets sous une seule carte (voir
+  // groupCardHTML/renderProjectsPage dans script.js) ; il vit dans
+  // state.site.groups — seul systeme de regroupement du site desormais.
+  function siteGroups(){
+    if (!Array.isArray(state.site.groups)) state.site.groups = [];
+    return state.site.groups;
+  }
+
+  function groupPath(g){
+    var titles = [], seen = {};
+    while (g && !seen[g.id]){
+      seen[g.id] = true; titles.unshift(g.title || g.id);
+      var parent = g.parent;
+      g = siteGroups().filter(function(x){ return x.id === parent; })[0];
+    }
+    return titles.join(' / ');
+  }
+
+  function canParentGroup(g, candidate){
+    var seen = {};
+    while (candidate){
+      if (candidate.id === g.id || seen[candidate.id]) return false;
+      seen[candidate.id] = true;
+      var parent = candidate.parent;
+      candidate = siteGroups().filter(function(x){ return x.id === parent; })[0];
+    }
+    return true;
+  }
+
+  function editGroupParent(g){
+    var choices = siteGroups().filter(function(x){ return canParentGroup(g, x); });
+    var value = prompt('Ranger « ' + g.title + ' » dans quel groupe ?\n0. Aucun — groupe principal\n' +
+      choices.map(function(x, i){ return (i + 1) + '. ' + groupPath(x); }).join('\n'),
+      String(g.parent ? choices.findIndex(function(x){ return x.id === g.parent; }) + 1 : 0));
+    if (value === null) return;
+    if (!/^\d+$/.test(value.trim())) return;
+    var n = Number(value);
+    if (n === 0) delete g.parent;
+    else if (choices[n - 1]) g.parent = choices[n - 1].id;
+    else return;
+    applyAndRefresh();
+  }
+
+  function refreshGroupOptions(selected){
+    var sel = $('pf-group');
+    var html = '<option value="">Aucun — projet indépendant</option>' +
+      siteGroups().map(function(g){
+        return '<option value="' + escapeHtml(g.id) + '">' + escapeHtml(groupPath(g)) + '</option>';
+      }).join('');
+    sel.innerHTML = html;
+    sel.value = selected || '';
+  }
+
+  $('pf-new-group-btn').addEventListener('click', function(){
+    var title = prompt('Titre du nouveau groupe :', '');
+    if (!title || !title.trim()) return;
+    title = title.trim();
+    var groups = siteGroups();
+    var base = slugify(title) || 'groupe', id = base, n = 2;
+    while (groups.some(function(g){ return g.id === id; })){ id = base + '-' + (n++); }
+    groups.push({ id: id, kicker: '', title: title, desc: '', thumb: '', newUntil: newUntilDate() });
+    refreshGroupOptions(id);
+  });
+
   function openProjectForm(index){
     editingIndex = index;
     var box = $('project-form-box');
@@ -1428,10 +1717,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     if (index === -1){
       $('project-form-title').textContent = 'Ajouter un projet';
       $('pf-title').value = ''; $('pf-year').value = new Date().getFullYear();
+      $('pf-year-end').value = ''; $('pf-current').checked = false;
       $('pf-ctx').value = 'perso'; $('pf-medium').value = 'graphisme';
+      refreshGroupOptions('');
       $('pf-tags').value = ''; $('pf-desc').value = ''; $('pf-featured').checked = false;
-      $('pf-hidden').checked = false;
-      $('pf-longdesc').value = ''; $('pf-link').value = '';
+      $('pf-hidden').checked = false; $('pf-secondary').checked = false; $('pf-preview').value = '';
+      $('pf-longdesc').value = ''; $('pf-link').value = ''; $('pf-embed').checked = false;
       currentSubProjects = [];
       currentAssets = [];
       renderProjectAssets();
@@ -1440,12 +1731,15 @@ body.visual-mode .wrap{ max-width: 1400px; }
       var p = state.projects[index];
       $('project-form-title').textContent = 'Modifier le projet';
       $('pf-title').value = p.title; $('pf-year').value = p.year;
+      $('pf-year-end').value = p.yearEnd || ''; $('pf-current').checked = !!p.current;
       $('pf-ctx').value = p.ctx; $('pf-medium').value = p.medium;
+      refreshGroupOptions(p.group || '');
       $('pf-tags').value = (p.tags||[]).join(', '); $('pf-desc').value = p.desc || '';
       $('pf-featured').checked = !!p.featured;
-      $('pf-hidden').checked = !!p.hidden;
+      $('pf-hidden').checked = !!p.hidden; $('pf-secondary').checked = !!p.secondary; $('pf-preview').value = p.preview || '';
       $('pf-longdesc').value = p.longDesc || '';
       $('pf-link').value = p.link || '';
+      $('pf-embed').checked = !!p.embed;
       currentSubProjects = JSON.parse(JSON.stringify(p.subProjects || []));
       currentAssets = assetsOf(p);
       renderProjectAssets();
@@ -1470,18 +1764,44 @@ body.visual-mode .wrap{ max-width: 1400px; }
       id: editingIndex === -1 ? uniqueId(slugify(title)) : state.projects[editingIndex].id,
       title: title,
       year: parseInt($('pf-year').value, 10) || new Date().getFullYear(),
+      current: $('pf-current').checked,
       ctx: $('pf-ctx').value,
       medium: $('pf-medium').value,
       tags: $('pf-tags').value.split(',').map(function(t){ return t.trim(); }).filter(Boolean),
       desc: $('pf-desc').value.trim(),
       featured: $('pf-featured').checked,
       hidden: $('pf-hidden').checked,
+      secondary: $('pf-secondary').checked,
+      preview: $('pf-preview').value.trim(),
       longDesc: $('pf-longdesc').value.trim(),
       assets: currentAssets,
       link: $('pf-link').value.trim(),
+      embed: $('pf-embed').checked,
       thumb: $('pf-thumb').value,
       subProjects: currentSubProjects
     };
+    if (editingIndex === -1) p.newUntil = newUntilDate();
+    else if (state.projects[editingIndex].newUntil) p.newUntil = state.projects[editingIndex].newUntil;
+    // absent plutot que vide : un projet sans groupe n'a jamais porte ce
+    // champ (voir data.json), et group === '' passerait quand meme le test
+    // groupsOf(site).filter(p => p.group === g.id) pour un id vide accidentel
+    var groupVal = $('pf-group').value;
+    if (groupVal) p.group = groupVal;
+    // le formulaire reconstruit le projet champ par champ : les reseaux se
+    // gerent en vue visuelle, il faut donc les reporter sinon ils sautent
+    if (editingIndex !== -1 && state.projects[editingIndex].socialLinks){
+      p.socialLinks = state.projects[editingIndex].socialLinks;
+    }
+    // cadrage de la miniature (réglé en vue visuelle) : gardé tant que la
+    // miniature ne change pas
+    if (editingIndex !== -1 && state.projects[editingIndex].thumbPos &&
+        state.projects[editingIndex].thumb === p.thumb){
+      p.thumbPos = state.projects[editingIndex].thumbPos;
+    }
+    // idem pour l'annee de fin : seule une periode explicite en porte une,
+    // et "en cours" la calcule a l'affichage plutot que de la figer ici
+    var yearEndVal = parseInt($('pf-year-end').value, 10);
+    if (yearEndVal) p.yearEnd = yearEndVal;
     if (editingIndex === -1) state.projects.push(p);
     else state.projects[editingIndex] = p;
     $('project-form-box').classList.add('hidden');
@@ -1497,19 +1817,69 @@ body.visual-mode .wrap{ max-width: 1400px; }
     renderProjectList();
   }
 
+  // site.sections : un tableau de {id, kicker, title, desc} — cherche par id,
+  // cree l'entree au vol si elle n'existe pas encore (ancien data.json).
+  function section(id){
+    var sections = state.site.sections || (state.site.sections = []);
+    var sec = sections.filter(function(s){ return s.id === id; })[0];
+    if (!sec){ sec = { id: id, kicker: '', title: '', desc: '' }; sections.push(sec); }
+    return sec;
+  }
+
   function fillFormsFromState(){
     var s = state.site;
+    $('f-owner').value = s.owner || '';
+    $('f-kicker').value = s.kicker || '';
     $('f-role-main').value = s.roleMain || '';
     $('f-role-accent').value = s.roleAccent || '';
     $('f-bio').value = s.bio || '';
+    $('f-about-kicker').value = s.aboutKicker || '';
+    $('f-about-title').value = s.aboutTitle || '';
     $('f-about-0').value = (s.aboutParagraphs && s.aboutParagraphs[0]) || '';
     $('f-about-1').value = (s.aboutParagraphs && s.aboutParagraphs[1]) || '';
     $('f-email').value = s.contactEmail || '';
-    $('f-linkedin').value = s.linkedin || '';
-    $('f-instagram').value = s.instagram || '';
+
+    $('f-featured-kicker').value = s.featuredKicker || '';
+    $('f-featured-title').value = s.featuredTitle || '';
+    $('f-featured-sub').value = s.featuredSub || '';
+
+    $('f-parcours-kicker').value = s.parcoursKicker || '';
+    $('f-parcours-title').value = s.parcoursTitle || '';
+    $('f-parcours-sub').value = s.parcoursSub || '';
+
+    var secPerso = section('perso'), secAcad = section('academique');
+    $('f-section-perso-kicker').value = secPerso.kicker || '';
+    $('f-section-perso-title').value = secPerso.title || '';
+    $('f-section-perso-desc').value = secPerso.desc || '';
+    $('f-section-academique-kicker').value = secAcad.kicker || '';
+    $('f-section-academique-title').value = secAcad.title || '';
+    $('f-section-academique-desc').value = secAcad.desc || '';
+
+    var cta = s.stageCta || (s.stageCta = {});
+    $('f-stagecta-enabled').checked = cta.enabled !== false;
+    $('f-stagecta-kicker').value = cta.kicker || '';
+    $('f-stagecta-title').value = cta.title || '';
+    $('f-stagecta-text').value = cta.text || '';
+
     if (!Array.isArray(state.site.timeline)) state.site.timeline = [];
+    if (!Array.isArray(state.site.skills)) state.site.skills = [];
+    if (!Array.isArray(state.site.socialLinks)){
+      // migration depuis l'ancien schema a deux champs fixes (linkedin/instagram)
+      state.site.socialLinks = [];
+      if (s.linkedin) state.site.socialLinks.push({ platform: 'linkedin', url: s.linkedin });
+      if (s.instagram) state.site.socialLinks.push({ platform: 'instagram', url: s.instagram });
+      delete s.linkedin; delete s.instagram;
+    }
+    // idem pour l'email : avant, l'icone de la rangee etait fixe et geree a
+    // part de la liste — desormais c'est une entree comme les autres
+    // (platform:'email'), pour pouvoir la deplacer/supprimer depuis la meme
+    // liste au lieu d'un champ separe.
+    if (s.contactEmail && !state.site.socialLinks.some(function(l){ return l.platform === 'email'; })){
+      state.site.socialLinks.push({ platform: 'email' });
+    }
     remplirTheme();
     renderTimelineList();
+    renderSocialLinksList();
     renderProjectList();
   }
 
@@ -1535,12 +1905,13 @@ body.visual-mode .wrap{ max-width: 1400px; }
   var THEME_DEFAUT = {
     bg: '#080b30', bgSoft: '#0d1454', bgDeep: '#05071f',
     accent: '#4650ff', accentStrong: '#5b63ff', accentSky: '#7fc4ff',
+    text: '#ffffff',
     halo: 'rgba(90,100,255,0.22)',
     bgImage: 'images/bg-hor.webp', bgImageVertical: 'images/bg-vert.webp',
     bgImageOpacity: 0.55,
     starRgb: '255, 255, 255', starsOpacity: 0
   };
-  var CHAMPS_COULEUR = ['bg', 'bgSoft', 'accent', 'accentSky'];
+  var CHAMPS_COULEUR = ['bg', 'bgSoft', 'accent', 'accentSky', 'text'];
 
   function theme(){
     if (!state.site.theme) state.site.theme = Object.assign({}, THEME_DEFAUT);
@@ -1646,14 +2017,47 @@ body.visual-mode .wrap{ max-width: 1400px; }
   });
 
   function collectStateFromForms(){
+    state.site.owner = $('f-owner').value.trim();
+    state.site.kicker = $('f-kicker').value.trim();
     state.site.roleMain = $('f-role-main').value.trim();
     state.site.roleAccent = $('f-role-accent').value.trim();
     state.site.bio = $('f-bio').value;
+    state.site.aboutKicker = $('f-about-kicker').value.trim();
+    state.site.aboutTitle = $('f-about-title').value.trim();
     state.site.aboutParagraphs = [ $('f-about-0').value, $('f-about-1').value ];
     state.site.contactEmail = $('f-email').value.trim();
-    state.site.linkedin = $('f-linkedin').value.trim();
-    state.site.instagram = $('f-instagram').value.trim();
-    state.site.favoriProjectId = $('f-favori').value;
+    // state.site.socialLinks is kept up to date live by the social-links
+    // add/delete/reorder/edit handlers below — nothing to collect here.
+
+    state.site.featuredKicker = $('f-featured-kicker').value.trim();
+    state.site.featuredTitle = $('f-featured-title').value.trim();
+    state.site.featuredSub = $('f-featured-sub').value.trim();
+
+    state.site.parcoursKicker = $('f-parcours-kicker').value.trim();
+    state.site.parcoursTitle = $('f-parcours-title').value.trim();
+    state.site.parcoursSub = $('f-parcours-sub').value.trim();
+
+    var secPerso = section('perso'), secAcad = section('academique');
+    secPerso.kicker = $('f-section-perso-kicker').value.trim();
+    secPerso.title = $('f-section-perso-title').value.trim();
+    secPerso.desc = $('f-section-perso-desc').value.trim();
+    secAcad.kicker = $('f-section-academique-kicker').value.trim();
+    secAcad.title = $('f-section-academique-title').value.trim();
+    secAcad.desc = $('f-section-academique-desc').value.trim();
+
+    var cta = state.site.stageCta || (state.site.stageCta = {});
+    cta.enabled = $('f-stagecta-enabled').checked;
+    cta.kicker = $('f-stagecta-kicker').value.trim();
+    cta.title = $('f-stagecta-title').value.trim();
+    cta.text = $('f-stagecta-text').value.trim();
+    var favVal = $('f-favori').value;
+    if (favVal.indexOf('group:') === 0){
+      state.site.favoriGroupId = favVal.slice(6);
+      delete state.site.favoriProjectId;
+    } else {
+      state.site.favoriProjectId = favVal;
+      delete state.site.favoriGroupId;
+    }
     // state.site.timeline is kept up to date live by the timeline
     // add/edit/delete/reorder handlers below — nothing to collect here.
   }
@@ -1703,6 +2107,87 @@ body.visual-mode .wrap{ max-width: 1400px; }
         var i = +b.dataset.i;
         var arr = state.site.timeline;
         if (i < arr.length - 1){ var tmp = arr[i+1]; arr[i+1] = arr[i]; arr[i] = tmp; renderTimelineList(); }
+      });
+    });
+  }
+
+  var SOCIAL_PLATFORMS = [
+    { value: 'linkedin', label: 'LinkedIn' },
+    { value: 'instagram', label: 'Instagram' },
+    { value: 'tiktok', label: 'TikTok' },
+    { value: 'youtube', label: 'YouTube' },
+    { value: 'x', label: 'X (Twitter)' },
+    { value: 'facebook', label: 'Facebook' },
+    { value: 'github', label: 'GitHub' },
+    { value: 'twitch', label: 'Twitch' },
+    { value: 'discord', label: 'Discord' },
+    { value: 'behance', label: 'Behance' },
+    { value: 'email', label: 'Email' },
+    { value: 'custom', label: 'Autre (lien personnalisé)' }
+  ];
+  function platformLabel(v){
+    var p = SOCIAL_PLATFORMS.filter(function(x){ return x.value === v; })[0];
+    return p ? p.label : v;
+  }
+
+  function renderSocialLinksList(){
+    var items = state.site.socialLinks || (state.site.socialLinks = []);
+    $('social-links-count').textContent = '(' + items.length + ')';
+    var list = $('social-links-list');
+    list.innerHTML = '';
+    items.forEach(function(link, i){
+      var row = document.createElement('div');
+      row.className = 'project-item';
+      var options = SOCIAL_PLATFORMS.map(function(p){
+        return '<option value="' + p.value + '"' + (p.value === link.platform ? ' selected' : '') + '>' + escapeHtml(p.label) + '</option>';
+      }).join('');
+      row.innerHTML =
+        '<div style="flex:1; display:flex; flex-wrap:wrap; gap:8px; align-items:center;">' +
+          '<select data-role="platform" data-i="' + i + '" style="width:auto;">' + options + '</select>' +
+          (link.platform === 'email'
+            ? '<span class="small" style="flex:1;">Utilise l\'email de contact ci-dessus' +
+              (state.site.contactEmail ? ' (' + escapeHtml(state.site.contactEmail) + ')' : ' — à renseigner') + '</span>'
+            : '<input type="url" data-role="url" data-i="' + i + '" placeholder="https://..." value="' + escapeHtml(link.url || '') + '" style="flex:1; min-width:180px;">') +
+          (link.platform === 'custom'
+            ? '<input type="text" data-role="label" data-i="' + i + '" placeholder="Nom (ex : Behance)" value="' + escapeHtml(link.label || '') + '" style="width:160px;">'
+            : '') +
+        '</div>' +
+        '<div class="btns">' +
+          '<button class="ghost" data-action="up" data-i="' + i + '" type="button"' + (i === 0 ? ' disabled' : '') + ' title="Monter">' + ICON.up + '</button>' +
+          '<button class="ghost" data-action="down" data-i="' + i + '" type="button"' + (i === items.length - 1 ? ' disabled' : '') + ' title="Descendre">' + ICON.down + '</button>' +
+          '<button class="danger" data-action="delete" data-i="' + i + '" type="button">Supprimer</button>' +
+        '</div>';
+      list.appendChild(row);
+    });
+    list.querySelectorAll('select[data-role="platform"]').forEach(function(sel){
+      sel.addEventListener('change', function(){
+        items[+sel.dataset.i].platform = sel.value;
+        renderSocialLinksList();
+      });
+    });
+    list.querySelectorAll('input[data-role="url"]').forEach(function(inp){
+      inp.addEventListener('input', function(){ items[+inp.dataset.i].url = inp.value.trim(); });
+    });
+    list.querySelectorAll('input[data-role="label"]').forEach(function(inp){
+      inp.addEventListener('input', function(){ items[+inp.dataset.i].label = inp.value.trim(); });
+    });
+    list.querySelectorAll('button[data-action="delete"]').forEach(function(b){
+      b.addEventListener('click', function(){
+        if (!confirm('Supprimer le lien ' + platformLabel(items[+b.dataset.i].platform) + ' ?')) return;
+        items.splice(+b.dataset.i, 1);
+        renderSocialLinksList();
+      });
+    });
+    list.querySelectorAll('button[data-action="up"]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var i = +b.dataset.i;
+        if (i > 0){ var tmp = items[i-1]; items[i-1] = items[i]; items[i] = tmp; renderSocialLinksList(); }
+      });
+    });
+    list.querySelectorAll('button[data-action="down"]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var i = +b.dataset.i;
+        if (i < items.length - 1){ var tmp = items[i+1]; items[i+1] = items[i]; items[i] = tmp; renderSocialLinksList(); }
       });
     });
   }
@@ -1771,8 +2256,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return loadData().then(function(data){
       state.site = data.site || {};
       state.projects = data.projects || [];
+      rememberSaved();
       fillFormsFromState();
       showEditor();
+      return restoreDraftIfAny();
     }).catch(function(err){
       setStatus(statusEl, err.message || 'Échec de connexion — vérifie le token.', 'err');
     });
@@ -1859,7 +2346,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
 
   $('logout-btn').addEventListener('click', function(){
     // La demonstration partage l'origine du vrai panneau : effacer le jeton
-    // deconnecterait Adam de son propre portfolio.
+    // deconnecterait Name de son propre portfolio.
     if (MODE_DEMO){ location.reload(); return; }
     clearToken();
     showLogin();
@@ -1867,10 +2354,18 @@ body.visual-mode .wrap{ max-width: 1400px; }
   });
 
   $('reload-btn').addEventListener('click', function(){
+    // Plus rien n'est publie tant qu'on ne l'a pas demande : recharger efface
+    // donc des modifications qui n'existent nulle part ailleurs.
+    if (!MODE_DEMO && savedSnapshot !== null &&
+        (Object.keys(stagedFiles).length || snapshotState() !== savedSnapshot) &&
+        !confirm('Recharger efface ton brouillon : tes modifications non enregistrées et les images ajoutées. Continuer ?')) return;
     setStatus($('save-status'), MODE_DEMO ? 'Retour en arrière…' : 'Rechargement…', '');
     loadData().then(function(data){
       state.site = data.site || {};
       state.projects = data.projects || [];
+      stagedFiles = {};
+      rememberSaved();
+      clearDraft();
       fillFormsFromState();
       setStatus($('save-status'), (MODE_DEMO ? 'Revenu au dernier état appliqué.' : 'Recharge depuis GitHub — les modifications non enregistrées ont été perdues.'), 'ok');
     }).catch(function(err){
@@ -1881,8 +2376,9 @@ body.visual-mode .wrap{ max-width: 1400px; }
   $('filter-search').addEventListener('input', renderProjectList);
   $('filter-ctx').addEventListener('change', renderProjectList);
   $('filter-medium').addEventListener('change', renderProjectList);
+  $('filter-status').addEventListener('change', renderProjectList);
   $('filter-reset-btn').addEventListener('click', function(){
-    $('filter-search').value = ''; $('filter-ctx').value = ''; $('filter-medium').value = '';
+    $('filter-search').value = ''; $('filter-ctx').value = ''; $('filter-medium').value = ''; $('filter-status').value = '';
     renderProjectList();
   });
 
@@ -1891,7 +2387,8 @@ body.visual-mode .wrap{ max-width: 1400px; }
   function wireImageUploadInput(inputId, statusId, idHintFn, onUploaded){
     $(inputId).addEventListener('change', function(e){
       var files = Array.prototype.slice.call(e.target.files || []);
-      if (!files.length) return;
+      if (!files.length) { nextUploadIsBeforeAfter = false; nextUploadIsCarousel = false; return; }
+      if (nextUploadIsBeforeAfter && files.length !== 2){ nextUploadIsBeforeAfter = false; e.target.value = ''; alert('Sélectionne exactement deux images : avant puis après.'); return; }
       var statusEl = $(statusId);
       var idHint = idHintFn() || 'projet';
       var input = e.target;
@@ -1916,9 +2413,13 @@ body.visual-mode .wrap{ max-width: 1400px; }
   // Le même sélecteur de fichiers sert aux images séparées et au carrousel :
   // seul ce drapeau, posé juste avant l'ouverture, décide de ce qu'on fabrique.
   var nextUploadIsCarousel = false;
+  var nextUploadIsBeforeAfter = false;
 
   function pushUploaded(arr, paths){
-    if (nextUploadIsCarousel){
+    if (nextUploadIsBeforeAfter){
+      nextUploadIsBeforeAfter = false;
+      arr.push({ type: 'beforeafter', urls: paths, hidden: false, size: 'lg' });
+    } else if (nextUploadIsCarousel){
       nextUploadIsCarousel = false;
       arr.push({ type: 'carousel', urls: paths, hidden: false });
     } else {
@@ -1952,9 +2453,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
   $('pf-thumb').addEventListener('change', renderThumbPreview);
   $('pf-thumb-upload-btn').addEventListener('click', function(){ $('pf-thumb-upload').click(); });
 
-  $('pf-add-image-btn').addEventListener('click', function(){ $('pf-images-upload').click(); });
+  $('pf-add-image-btn').addEventListener('click', function(){ nextUploadIsBeforeAfter = false; nextUploadIsCarousel = false; $('pf-images-upload').click(); });
+  $('pf-add-beforeafter-btn').addEventListener('click', function(){
+    nextUploadIsBeforeAfter = true; nextUploadIsCarousel = false; $('pf-images-upload').click();
+  });
   $('pf-add-carousel-btn').addEventListener('click', function(){
-    nextUploadIsCarousel = true; $('pf-images-upload').click();
+    nextUploadIsBeforeAfter = false; nextUploadIsCarousel = true; $('pf-images-upload').click();
   });
   $('pf-add-text-btn').addEventListener('click', function(){
     currentAssets.push({ type: 'text', text: '', hidden: false, size: 'md' });
@@ -1972,9 +2476,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     promptAsset('doc', currentAssets, function(){ renderProjectAssets(); refreshThumbOptions(); });
   });
 
-  $('spf-add-image-btn').addEventListener('click', function(){ $('spf-images-upload').click(); });
+  $('spf-add-image-btn').addEventListener('click', function(){ nextUploadIsBeforeAfter = false; nextUploadIsCarousel = false; $('spf-images-upload').click(); });
+  $('spf-add-beforeafter-btn').addEventListener('click', function(){
+    nextUploadIsBeforeAfter = true; nextUploadIsCarousel = false; $('spf-images-upload').click();
+  });
   $('spf-add-carousel-btn').addEventListener('click', function(){
-    nextUploadIsCarousel = true; $('spf-images-upload').click();
+    nextUploadIsBeforeAfter = false; nextUploadIsCarousel = true; $('spf-images-upload').click();
   });
   $('spf-add-text-btn').addEventListener('click', function(){
     currentSubAssets.push({ type: 'text', text: '', hidden: false, size: 'md' });
@@ -2076,6 +2583,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
   });
 
   $('add-timeline-btn').addEventListener('click', function(){ openTimelineForm(-1); });
+  $('add-social-btn').addEventListener('click', function(){
+    state.site.socialLinks.push({ platform: 'linkedin', url: '' });
+    renderSocialLinksList();
+  });
   $('tf-save-btn').addEventListener('click', saveTimelineForm);
   $('tf-cancel-btn').addEventListener('click', function(){
     $('timeline-form-box').classList.add('hidden');
@@ -2113,8 +2624,13 @@ body.visual-mode .wrap{ max-width: 1400px; }
     var expected = JSON.stringify(payload, null, 2) + '\n';
     btn.disabled = true;
     setStatus($('save-status'), MODE_DEMO ? 'Application…' : 'Enregistrement sur GitHub…', '');
-    return saveData(payload, 'Mise à jour du contenu depuis /admin.html')
+    var envoi = Object.keys(stagedFiles).length
+      ? saveDataWithStaged(payload, 'Mise à jour du contenu depuis /admin.html')
+      : saveData(payload, 'Mise à jour du contenu depuis /admin.html');
+    return envoi
       .then(function(){
+        rememberSaved();
+        clearDraft();
         // En demonstration il n'y a rien a attendre : waitUntilLive
         // interrogerait le fichier du serveur, qui ne changera jamais, et
         // annoncerait au bout de quatre minutes que « la publication tarde ».
@@ -2140,14 +2656,152 @@ body.visual-mode .wrap{ max-width: 1400px; }
       });
   }
 
-  // Un envoi commite DEJA le fichier sur GitHub. Laisser son affectation en
-  // memoire cree un etat a moitie ecrit : l'image existe dans le depot, rien ne
-  // la designe, et un simple rechargement perd l'affectation sans un mot — c'est
-  // ainsi qu'une miniature a ete refaite trois fois, et que des fichiers sont
-  // restes orphelins. Un envoi enregistre donc dans la foulee.
+  // Un envoi d'image ne part PLUS vers GitHub : il reste dans l'onglet avec le
+  // reste des modifications, et c'est le clic sur « Enregistrer » qui publie
+  // tout d'un coup, dans un seul commit. (Avant, l'envoi commitait seul puis
+  // enregistrait data.json juste apres : deux ecritures coup sur coup sur la
+  // meme branche, d'ou les « ecritures concurrentes » et les echecs.)
   function publishAfterUpload(){
-    setStatus($('save-status'), 'Envoi terminé — enregistrement…', '');
-    return publishState();
+    setStatus($('save-status'), MODE_DEMO
+      ? 'Ajouté — clique « Appliquer les changements » pour voir le résultat.'
+      : 'Ajouté dans cet onglet, pas encore sur GitHub — clique « Enregistrer sur GitHub » quand tu veux publier.', '');
+    return Promise.resolve(false);
+  }
+
+  // Ce qui n'est pas enregistre : le contenu a change depuis le dernier
+  // chargement/enregistrement, ou des fichiers attendent. Sert a prevenir
+  // avant de fermer l'onglet, puisque plus rien ne part tout seul.
+  var savedSnapshot = null;
+  function snapshotState(){
+    try { return JSON.stringify({ s: state.site, p: state.projects }); } catch(e){ return ''; }
+  }
+  function rememberSaved(){ savedSnapshot = snapshotState(); }
+  function dirtyNow(){
+    return savedSnapshot !== null &&
+      (Object.keys(stagedFiles).length > 0 || snapshotState() !== savedSnapshot);
+  }
+
+  // ---- Brouillon (le « purgatoire ») ------------------------------------
+  // Tout ce qui n'est pas encore sur GitHub — textes, ordre, images ajoutees —
+  // est recopie en continu dans le navigateur (IndexedDB, sur cet ordinateur),
+  // sans aucun commit. F5, onglet ferme par erreur ou plantage : au retour, le
+  // brouillon est propose, et ce n'est qu'un clic sur « Enregistrer » qui
+  // publie. Il est efface a l'enregistrement.
+  var DRAFT_DB = 'portfolio-brouillon', DRAFT_STORE = 'brouillons';
+  var DRAFT_HINT_DEFAULT = '';
+  var draftReady = false;      // faux tant qu'on n'a pas decide quoi faire d'un brouillon existant
+  var draftLast = null;        // signature du dernier etat ecrit
+  var draftOk = true;
+  var draftBusy = false;
+
+  function draftKey(){ return REPO_OWNER + '/' + REPO_NAME; }
+  function draftDB(){
+    return new Promise(function(resolve, reject){
+      if (!window.indexedDB){ reject(new Error('IndexedDB indisponible')); return; }
+      var req = indexedDB.open(DRAFT_DB, 1);
+      req.onupgradeneeded = function(){ req.result.createObjectStore(DRAFT_STORE); };
+      req.onsuccess = function(){ resolve(req.result); };
+      req.onerror = function(){ reject(req.error); };
+    });
+  }
+  function draftOp(mode, run){
+    return draftDB().then(function(db){
+      return new Promise(function(resolve, reject){
+        var tx = db.transaction(DRAFT_STORE, mode);
+        var result;
+        var r = run(tx.objectStore(DRAFT_STORE));
+        if (r) r.onsuccess = function(){ result = r.result; };
+        tx.oncomplete = function(){ db.close(); resolve(result); };
+        tx.onerror = tx.onabort = function(){ db.close(); reject(tx.error); };
+      });
+    });
+  }
+  function draftPut(v){ return draftOp('readwrite', function(s){ return s.put(v, draftKey()); }); }
+  function draftGet(){ return draftOp('readonly', function(s){ return s.get(draftKey()); }); }
+  function draftDelete(){ return draftOp('readwrite', function(s){ return s.delete(draftKey()); }); }
+
+  function draftSignature(){
+    return snapshotState() + '|' + Object.keys(stagedFiles).sort().join(',');
+  }
+  function setDraftHint(etat){
+    var h = $('save-hint');
+    if (!h) return;
+    if (DRAFT_HINT_DEFAULT === '') DRAFT_HINT_DEFAULT = h.textContent;
+    h.textContent = etat === true
+      ? 'Brouillon gardé sur cet ordinateur — rien n’est publié tant que tu n’as pas cliqué ici.'
+      : etat === 'err'
+      ? 'Brouillon impossible sur ce navigateur — ne ferme pas l’onglet avant d’enregistrer.'
+      : DRAFT_HINT_DEFAULT;
+  }
+  function draftTick(){
+    if (MODE_DEMO || !draftReady || savedSnapshot === null || draftBusy) return;
+    var sig = draftSignature();
+    if (sig === draftLast) return;
+    if (!dirtyNow()){
+      // revenu a l'etat enregistre : plus rien a garder
+      draftLast = sig;
+      draftDelete().catch(function(){});
+      setDraftHint(false);
+      return;
+    }
+    draftBusy = true; draftOk = false;
+    draftPut({
+      baseSha: state.loadedSha, site: state.site, projects: state.projects,
+      staged: stagedFiles, savedAt: Date.now()
+    }).then(function(){ draftLast = sig; draftOk = true; setDraftHint(true); })
+      .catch(function(){ draftOk = false; setDraftHint('err'); })
+      .then(function(){ draftBusy = false; });
+  }
+  setInterval(draftTick, 1500);
+  // plus de confirmation quand le brouillon est a jour : F5 est sans danger.
+  // On ne previent que s'il est en retard ou impossible a ecrire.
+  window.addEventListener('beforeunload', function(e){
+    if (MODE_DEMO || !dirtyNow()) return;
+    if (draftOk && draftSignature() === draftLast) return;
+    e.preventDefault();
+    e.returnValue = '';
+  });
+
+  function previewFromStaged(rel, b64){
+    var ext = (rel.match(/\.[a-z0-9]+$/i) || [''])[0].toLowerCase();
+    if (ext === '.pdf'){
+      var bin = atob(b64), arr = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([arr], { type: 'application/pdf' }));
+    }
+    var mime = (ext === '.jpg' || ext === '.jpeg') ? 'image/jpeg' : ext === '.png' ? 'image/png' : 'image/webp';
+    return 'data:' + mime + ';base64,' + b64;
+  }
+
+  // A l'ouverture : un brouillon existe-t-il pour ce depot ? Si oui on propose
+  // de le reprendre. S'il date d'avant un changement sur GitHub, on le dit :
+  // le reprendre ecraserait ce changement a l'enregistrement.
+  function restoreDraftIfAny(){
+    if (MODE_DEMO){ draftReady = true; return Promise.resolve(); }
+    return draftGet().then(function(d){
+      if (!d || !d.projects) return;
+      var older = d.baseSha && d.baseSha !== state.loadedSha;
+      var nb = Object.keys(d.staged || {}).length;
+      var msg = 'Brouillon retrouvé (' + new Date(d.savedAt).toLocaleString('fr-BE') +
+        (nb ? ', ' + nb + ' fichier' + (nb > 1 ? 's' : '') + ' ajouté' + (nb > 1 ? 's' : '') : '') + ').\n\n' +
+        (older ? 'Attention : le site a changé sur GitHub depuis ce brouillon ; le reprendre écrasera ces changements à l’enregistrement.\n\n' : '') +
+        'OK = reprendre ce brouillon.\nAnnuler = l’ignorer (il reste gardé jusqu’à ta prochaine modification).';
+      if (!confirm(msg)) return;
+      state.site = d.site || {};
+      state.projects = d.projects || [];
+      stagedFiles = d.staged || {};
+      Object.keys(stagedFiles).forEach(function(rel){
+        freshUploads[rel] = previewFromStaged(rel, stagedFiles[rel].b64);
+      });
+      fillFormsFromState();
+      try { openVisual(visualNav.page, visualNav.projectId); } catch(e){}
+      setStatus($('save-status'), 'Brouillon repris — pas encore publié.', '');
+    }).catch(function(){}).then(function(){ draftReady = true; draftLast = null; });
+  }
+  function clearDraft(){
+    draftLast = null;
+    draftDelete().catch(function(){});
+    setDraftHint(false);
   }
 
   $('save-btn').addEventListener('click', function(){ publishState(); });
@@ -2183,7 +2837,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
     return out.replace(/[ \t]*\n[ \t\n]*/g, '\n').replace(/[ \t]+/g, ' ').trim();
   }
 
-  function buildFrameDoc(html, data, projectId){
+  function buildFrameDoc(html, data, id, page){
     var inject =
       '<script>window.__SITE_DATA__ = ' + JSON.stringify(data).replace(/<\//g, '<\\/') + ';' +
       'window.__EDIT_MODE__ = true;<\/script>' +
@@ -2194,13 +2848,20 @@ body.visual-mode .wrap{ max-width: 1400px; }
         '.card{ cursor:pointer; position:relative; }' +
         '.card:hover{ outline:2px solid var(--accent-sky); outline-offset:2px; }' +
         // hidden things stay visible in the editor, visibly dimmed
-        '[data-project-hidden], [data-asset-hidden]{ opacity:0.42; }' +
+        '[data-project-hidden], [data-project-secondary], [data-group-hidden], [data-asset-hidden], [data-stage-cta-hidden]{ opacity:0.42; }' +
         '.ed-badge{ position:absolute; top:8px; left:8px; z-index:5; font-size:10px; font-weight:700;' +
           'letter-spacing:0.06em; text-transform:uppercase; background:rgba(4,6,26,0.85); color:#fff;' +
           'border:1px solid rgba(255,255,255,0.25); border-radius:999px; padding:2px 8px; }' +
         // floating control clusters injected by the editor
         '.ed-tools{ position:absolute; top:8px; right:8px; z-index:6; display:flex; gap:6px; opacity:0; transition:opacity .15s ease; }' +
         '.ed-host{ position:relative; }' +
+        '.thumb.is-cropping{ cursor:grab; outline:2px dashed var(--accent-sky); outline-offset:-2px; touch-action:none; }' +
+        '.thumb.is-cropping:active{ cursor:grabbing; }' +
+        '.thumb.is-cropping::before{ display:none; }' +
+        '.thumb.is-cropping .thumb-img{ transition:none !important; }' +
+        '.ed-crop-hint{ position:absolute; left:8px; right:8px; bottom:8px; z-index:7; pointer-events:none;' +
+          'font:600 11px/1.4 system-ui,sans-serif; color:#fff; text-align:center;' +
+          'background:rgba(4,6,26,0.82); border:1px solid rgba(255,255,255,0.25); border-radius:8px; padding:6px 8px; }' +
         '.ed-host:hover .ed-tools, .ed-tools:focus-within{ opacity:1; }' +
         '.ed-btn{ width:30px; height:30px; border-radius:50%; border:1px solid rgba(255,255,255,0.28);' +
           'background:rgba(4,6,26,0.88); color:#fff; font-size:13px; line-height:1; cursor:pointer;' +
@@ -2212,6 +2873,8 @@ body.visual-mode .wrap{ max-width: 1400px; }
         '.ed-add{ font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; color:#fff;' +
           'background:rgba(70,80,255,0.22); border:1px dashed rgba(127,196,255,0.7); border-radius:10px; padding:9px 16px; }' +
         '.ed-add:hover{ background:rgba(70,80,255,0.4); border-style:solid; }' +
+        '.ed-draggable{ cursor:grab; }' +
+        '.ed-dragging{ opacity:.35; cursor:grabbing; }' +
         // une légende vide n'a rien à afficher : dans l'éditeur elle doit
         // quand même se voir et s\'attraper, sinon impossible de l\'écrire
         // placement libre : on attrape l'affiche, on la pose ou on veut
@@ -2233,12 +2896,23 @@ body.visual-mode .wrap{ max-width: 1400px; }
         '.asset-caption[data-edit]{ outline:1px dashed rgba(255,255,255,0.22); outline-offset:3px; border-radius:3px; min-height:1em; }' +
         '.asset-caption[data-edit]:focus{ outline:1px solid rgba(120,140,255,0.85); }' +
       '</style>';
-    // the project detail page reads its id from the query string, which an
-    // srcdoc frame doesn't have — so hand it over explicitly instead.
-    if (projectId){
-      inject += '<script>window.__PROJECT_ID__ = ' + JSON.stringify(projectId) + ';<\/script>';
+    // projet.html et groupe.html lisent leur id dans la query string, qu'un
+    // frame srcdoc n'a pas — on le fournit donc directement.
+    if (id && page === 'groupe.html'){
+      inject += '<script>window.__GROUP_ID__ = ' + JSON.stringify(id) + ';<\/script>';
+    } else if (id){
+      inject += '<script>window.__PROJECT_ID__ = ' + JSON.stringify(id) + ';<\/script>';
     }
-    return html.replace('<script src="script.js?v=2"><\/script>', inject + '<script src="script.js?v=2"><\/script>');
+    // Le numero apres `?v=` (casse-cache) change a chaque version, et la page
+    // recuperee peut en porter un plus ancien que ce fichier tant que le cache
+    // de GitHub Pages n'a pas expire : une recherche du texte exact echouait
+    // alors sans bruit, rien n'etait injecte (donnees, id du projet), et
+    // l'editeur affichait « Projet introuvable ». On cherche donc la balise
+    // quel que soit son numero. (fonction : un `$` dans l'injection ne doit
+    // pas etre pris pour une reference de groupe.)
+    var tag = /<script src="script\.js(?:\?v=\d+)?"><\/script>/;
+    if (!tag.test(html)) throw new Error('balise script.js introuvable dans ' + page);
+    return html.replace(tag, function(m){ return inject + m; });
   }
 
   function bindEditable(el, getFn, setFn, multiline){
@@ -2285,29 +2959,95 @@ body.visual-mode .wrap{ max-width: 1400px; }
         }, true);
     });
 
-    doc.querySelectorAll('.contact-email').forEach(function(el){
-      bindEditable(el,
-        function(){ return s.contactEmail || ''; },
-        function(v){ s.contactEmail = v; el.setAttribute('href', 'mailto:' + v); });
+    bindEditable(doc.getElementById('js-owner'),
+      function(){ return s.owner || ''; }, function(v){ s.owner = v; });
+    bindEditable(doc.getElementById('js-kicker'),
+      function(){ return s.kicker || ''; }, function(v){ s.kicker = v; });
+
+    bindEditable(doc.getElementById('js-featured-kicker'),
+      function(){ return s.featuredKicker || ''; }, function(v){ s.featuredKicker = v; });
+    bindEditable(doc.getElementById('js-featured-title'),
+      function(){ return s.featuredTitle || ''; }, function(v){ s.featuredTitle = v; });
+    bindEditable(doc.getElementById('js-featured-sub'),
+      function(){ return s.featuredSub || ''; }, function(v){ s.featuredSub = v; }, true);
+
+    bindEditable(doc.getElementById('js-parcours-kicker'),
+      function(){ return s.parcoursKicker || ''; }, function(v){ s.parcoursKicker = v; });
+    bindEditable(doc.getElementById('js-parcours-title'),
+      function(){ return s.parcoursTitle || ''; }, function(v){ s.parcoursTitle = v; });
+    bindEditable(doc.getElementById('js-parcours-sub'),
+      function(){ return s.parcoursSub || ''; }, function(v){ s.parcoursSub = v; }, true);
+
+    bindEditable(doc.getElementById('js-about-kicker'),
+      function(){ return s.aboutKicker || ''; }, function(v){ s.aboutKicker = v; });
+    bindEditable(doc.getElementById('js-about-title'),
+      function(){ return s.aboutTitle || ''; }, function(v){ s.aboutTitle = v; });
+
+    // 2 cartes de nav (accueil) : meme donnee que les en-tetes des pages de
+    // listing (site.sections), voir wireProjectsPageEditing.
+    doc.querySelectorAll('[data-section-card]').forEach(function(el){
+      var sec = section(el.getAttribute('data-section-card'));
+      bindEditable(el.querySelector('.nc-title'), function(){ return sec.title || ''; }, function(v){ sec.title = v; });
+      bindEditable(el.querySelector('.nc-sub'), function(){ return sec.desc || ''; }, function(v){ sec.desc = v; }, true);
     });
 
-    // the social icons are 42px circles — too small to host a button, so the
-    // icon itself opens the prompt (links are inert in the editor anyway)
-    function bindSocial(sel, label, key){
-      doc.querySelectorAll(sel).forEach(function(el){
+    // Encart "stage recherche" : reste visible (dimme) meme desactive, pour
+    // pouvoir le rallumer — memes conventions qu'un projet/groupe masque.
+    var stageCta = doc.getElementById('js-stage-cta');
+    if (stageCta){
+      var cta = s.stageCta || (s.stageCta = {});
+      bindEditable(stageCta.querySelector('#js-stage-cta-title'),
+        function(){ return cta.title || ''; }, function(v){ cta.title = v; });
+      bindEditable(stageCta.querySelector('#js-stage-cta-text'),
+        function(){ return cta.text || ''; }, function(v){ cta.text = v; }, true);
+      edTools(doc, stageCta, [
+        edButton(doc, cta.enabled === false ? 'eyeOff' : 'eye',
+          cta.enabled === false ? 'Afficher cet encart sur le site' : 'Masquer cet encart du site', false, function(){
+            cta.enabled = cta.enabled === false;
+            applyAndRefresh();
+          })
+      ]);
+    }
+
+    // Reseaux sociaux du site : le rond de 42px est trop petit pour un
+    // contenteditable ou des ed-tools flottants, donc chaque icone s'edite au
+    // clic (meme sequence de prompts que la liste laterale), et un bouton
+    // "+ Lien" sous la rangee en ajoute un nouveau sans repasser par le
+    // formulaire. data-social-index (pose par applySocialLinks) retrouve la
+    // bonne entree meme quand une autre, sans url, a ete sautee au rendu.
+    var socialRow = doc.querySelector('.social-row');
+    if (socialRow){
+      if (!Array.isArray(s.socialLinks)) s.socialLinks = [];
+      doc.querySelectorAll('.social-row [data-social-link]').forEach(function(el){
+        var i = +el.getAttribute('data-social-index');
+        var link = s.socialLinks[i];
+        if (!link) return;
         el.style.cursor = 'pointer';
-        el.title = 'Modifier le lien ' + label;
+        el.title = 'Modifier ce lien';
         el.setAttribute('data-edit', '1');
         el.addEventListener('click', function(e){
           e.preventDefault(); e.stopPropagation();
-          var v = prompt('Lien ' + label + ' :', s[key] || '');
-          if (v === null) return;
-          s[key] = v.trim(); applyAndRefresh();
+          editSocialLink(link);
         });
       });
+      var socialAddBar = doc.createElement('div');
+      socialAddBar.className = 'ed-addbar';
+      socialAddBar.style.justifyContent = 'center';
+      var socialAddBtn = doc.createElement('button');
+      socialAddBtn.type = 'button';
+      socialAddBtn.className = 'ed-add';
+      socialAddBtn.textContent = '+ Lien';
+      socialAddBtn.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        var link = { platform: 'linkedin', url: '' };
+        editSocialLink(link, function(saved){
+          if (saved) s.socialLinks.push(link);
+          applyAndRefresh();
+        });
+      });
+      socialAddBar.appendChild(socialAddBtn);
+      socialRow.parentNode.insertBefore(socialAddBar, socialRow.nextSibling);
     }
-    bindSocial('.js-linkedin-link', 'LinkedIn', 'linkedin');
-    bindSocial('.js-instagram-link', 'Instagram', 'instagram');
 
     var timeline = s.timeline || (s.timeline = []);
     timeline.forEach(function(t, i){
@@ -2361,127 +3101,213 @@ body.visual-mode .wrap{ max-width: 1400px; }
       tlRoot.parentNode.appendChild(tlBar);
     }
 
-    // favourite project block: same fields as its card, bound to that project
+    // Competences ("Coeur de metier" / "Egalement") : groupe libre plutot que
+    // deux blocs figes — modifier le titre d'un groupe renomme d'un coup
+    // toutes les competences qui le partagent.
+    var skills = s.skills || (s.skills = []);
+    doc.querySelectorAll('#js-skills .skill-block').forEach(function(block){
+      var h4 = block.querySelector('h4');
+      if (!h4) return;
+      var groupRef = { name: h4.textContent };
+      bindEditable(h4, function(){ return groupRef.name; }, function(v){
+        skills.forEach(function(sk){ if (sk.group === groupRef.name) sk.group = v; });
+        groupRef.name = v;
+      });
+    });
+    doc.querySelectorAll('#js-skills [data-skill-index]').forEach(function(card){
+      var i = +card.getAttribute('data-skill-index');
+      var sk = skills[i];
+      if (!sk) return;
+      bindEditable(card.querySelector('.name'), function(){ return sk.name || ''; }, function(v){ sk.name = v; });
+      bindEditable(card.querySelector('.detail'), function(){ return sk.detail || ''; }, function(v){ sk.detail = v; }, true);
+      edTools(doc, card, [
+        edButton(doc, 'up', 'Monter', false, function(){
+          if (i === 0) return;
+          var tmp = skills[i-1]; skills[i-1] = skills[i]; skills[i] = tmp; applyAndRefresh();
+        }),
+        edButton(doc, 'down', 'Descendre', false, function(){
+          if (i >= skills.length - 1) return;
+          var tmp = skills[i+1]; skills[i+1] = skills[i]; skills[i] = tmp; applyAndRefresh();
+        }),
+        edButton(doc, 'close', 'Supprimer cette compétence', true, function(){
+          if (!confirm('Supprimer « ' + sk.name + ' » ?')) return;
+          skills.splice(i, 1); applyAndRefresh();
+        })
+      ]);
+    });
+    var skillsRoot = doc.getElementById('js-skills');
+    if (skillsRoot){
+      var skBar = doc.createElement('div');
+      skBar.className = 'ed-addbar';
+      var skAdd = doc.createElement('button');
+      skAdd.type = 'button'; skAdd.className = 'ed-add'; skAdd.textContent = '+ Compétence';
+      skAdd.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        var dernierGroupe = skills.length ? skills[skills.length - 1].group : '';
+        var group = prompt('Groupe (ex : "Cœur de métier") :', dernierGroupe || '');
+        if (group === null) return;
+        var name = prompt('Nom de la compétence :', '');
+        if (!name) return;
+        var detail = prompt('Détail (optionnel) :', '') || '';
+        skills.push({ group: group.trim(), name: name.trim(), detail: detail.trim() });
+        applyAndRefresh();
+      });
+      skBar.appendChild(skAdd);
+      skillsRoot.parentNode.insertBefore(skBar, skillsRoot.nextSibling);
+    }
+
+    // favourite block: un projet OU un groupe entier, meme carte — memes
+    // champs bindes au bon objet selon lequel est actif (voir applyFavori()
+    // dans script.js : un groupe favori prime sur un projet favori).
     var fav = doc.getElementById('js-favori');
     if (fav){
-      var favP = state.projects.filter(function(p){ return p.id === s.favoriProjectId; })[0] || state.projects[0];
-      if (favP){
-        bindEditable(fav.querySelector('h2'), function(){ return favP.title || ''; }, function(v){ favP.title = v; });
-        bindEditable(fav.querySelector('.desc'), function(){ return favP.desc || ''; }, function(v){ favP.desc = v; }, true);
-        edTools(doc, fav, [ edButton(doc, 'heart', 'Choisir un autre projet favori', false, function(){
-          var choice = pickProject('Projet favori affiché en haut de l\'accueil :');
+      var favG = siteGroups().filter(function(g){ return g.id === s.favoriGroupId; })[0];
+      var favObj = favG || state.projects.filter(function(p){ return p.id === s.favoriProjectId; })[0] || state.projects[0];
+      if (favObj){
+        bindEditable(fav.querySelector('h2'), function(){ return favObj.title || ''; }, function(v){ favObj.title = v; });
+        bindEditable(fav.querySelector('.desc'), function(){ return favObj.desc || ''; }, function(v){ favObj.desc = v; }, true);
+        edTools(doc, fav, [ edButton(doc, 'heart', 'Choisir un autre favori', false, function(){
+          var choice = pickFavori('Favori affiché en haut de l\'accueil :');
           if (!choice) return;
-          s.favoriProjectId = choice.id; applyAndRefresh();
+          if (choice.type === 'group'){ s.favoriGroupId = choice.item.id; delete s.favoriProjectId; }
+          else { s.favoriProjectId = choice.item.id; delete s.favoriGroupId; }
+          applyAndRefresh();
         }) ]);
       }
     }
   }
 
+  // Annee/periode d'un projet : plus qu'un simple nombre depuis que le site
+  // affiche une periode ("2025-2026") ou une periode ouverte ("en cours"),
+  // d'ou 3 questions successives plutot qu'un unique prompt pre-remplie.
+  function editProjectPeriod(p){
+    var v = prompt('Année de début :', String(p.year || ''));
+    if (v === null) return;
+    var n = parseInt(v, 10);
+    if (!n) return;
+    p.year = n;
+    p.current = confirm('Ce projet est-il toujours en cours ?\n\nOK = oui · Annuler = non');
+    if (p.current){
+      delete p.yearEnd;
+    } else {
+      var ve = prompt('Année de fin (laisser vide si un an seul) :', p.yearEnd ? String(p.yearEnd) : '');
+      if (ve !== null){
+        var ne = parseInt(ve, 10);
+        if (ne) p.yearEnd = ne; else delete p.yearEnd;
+      }
+    }
+    applyAndRefresh();
+  }
+
+  // Edite (ou, pour un lien existant, supprime) un lien de site.socialLinks —
+  // partage entre le clic sur une icone de la rangee et le bouton "+ Lien".
+  // Sans onDone : lien deja dans le tableau, on rafraichit nous-meme.
+  // Avec onDone(saved) : lien pas encore ajoute, l'appelant decide quoi en
+  // faire (le bouton "+" ne le pousse dans le tableau que s'il est valide).
+  // `owner` : un projet ou un groupe dont les propres reseaux sont edites
+  // (sous sa description) ; absent, ce sont ceux du site. Un email de site n'a
+  // pas d'adresse ici (il lit site.contactEmail) ; sur un projet/groupe, c'est
+  // `url` qui porte l'adresse, donc on la demande.
+  function editSocialLink(link, onDone, owner){
+    var list = (owner || state.site).socialLinks || [];
+    var options = SOCIAL_PLATFORMS.map(function(p, n){ return (n + 1) + '. ' + p.label; }).join('\n');
+    var intro = onDone ? 'Nouveau lien — plateforme :' : 'Modifier ce lien — plateforme (0 pour supprimer) :';
+    var raw = prompt(intro + '\n\n' + options + '\n\nNuméro :', '');
+    if (raw === null) return;
+    var n = parseInt(raw, 10);
+    if (!onDone && n === 0){
+      if (!confirm('Supprimer ce lien ?')) return;
+      var idx = list.indexOf(link);
+      if (idx !== -1) list.splice(idx, 1);
+      applyAndRefresh();
+      return;
+    }
+    var chosen = SOCIAL_PLATFORMS[n - 1];
+    if (chosen) link.platform = chosen.value;
+    var siteEmail = !owner && link.platform === 'email';
+    if (!siteEmail){
+      var v = prompt(link.platform === 'email' ? 'Adresse e-mail :' : 'Adresse du lien :', link.url || '');
+      if (v === null){ if (onDone) onDone(false); return; }
+      link.url = v.trim();
+      if (link.platform === 'custom'){
+        var lbl = prompt('Nom (info-bulle) :', link.label || '');
+        if (lbl !== null) link.label = lbl.trim();
+      }
+    }
+    if (onDone) onDone(siteEmail || !!link.url);
+    else applyAndRefresh();
+  }
+
+  // Reseaux d'un projet ou d'un groupe, sous sa description : clic sur une
+  // icone pour la modifier/supprimer, "+ Reseau" pour en ajouter. Le tableau
+  // `socialLinks` n'est cree qu'au premier ajout valide, pour ne pas ecrire
+  // un champ vide dans data.json a chaque projet simplement ouvert.
+  function wireOwnerSocial(doc, owner){
+    var row = doc.querySelector('[data-owner-social]');
+    if (!row) return;
+    row.querySelectorAll('[data-social-link]').forEach(function(el){
+      var link = (owner.socialLinks || [])[+el.getAttribute('data-social-index')];
+      if (!link) return;
+      el.style.cursor = 'pointer';
+      el.title = 'Modifier ce lien';
+      el.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        editSocialLink(link, null, owner);
+      });
+    });
+    var bar = doc.createElement('div');
+    bar.className = 'ed-addbar';
+    bar.style.justifyContent = 'flex-start';
+    var btn = doc.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ed-add';
+    btn.textContent = '+ Réseau';
+    btn.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var link = { platform: 'instagram', url: '' };
+      editSocialLink(link, function(saved){
+        if (saved){
+          if (!Array.isArray(owner.socialLinks)) owner.socialLinks = [];
+          owner.socialLinks.push(link);
+        }
+        applyAndRefresh();
+      }, owner);
+    });
+    bar.appendChild(btn);
+    row.parentNode.insertBefore(bar, row.nextSibling);
+  }
+
   // small numbered picker — a <select> can't live inside the frame's own
-  // layout without disturbing it, so a prompt list keeps this simple.
-  function pickProject(title){
-    var lines = state.projects.map(function(p, i){ return (i + 1) + '. ' + p.title; }).join('\n');
+  // layout without disturbing it, so a prompt list keeps this simple. Les
+  // groupes d'abord (peu nombreux, faciles a reperer), puis les projets.
+  function pickFavori(title){
+    var options = siteGroups().map(function(g){ return { type: 'group', item: g, label: '[Groupe] ' + g.title }; })
+      .concat(state.projects.map(function(p){ return { type: 'project', item: p, label: p.title }; }));
+    var lines = options.map(function(o, i){ return (i + 1) + '. ' + o.label; }).join('\n');
     var raw = prompt(title + '\n\n' + lines + '\n\nNuméro :', '');
     if (!raw) return null;
     var idx = parseInt(raw, 10) - 1;
-    return state.projects[idx] || null;
+    return options[idx] || null;
   }
 
-  // ---- Sections principales -------------------------------------------------
-  // Elles vivent dans data.json, comme les sections d'un projet, et s'editent de
-  // la meme facon : titre et texte au clic, boutons au survol.
-  function siteSections(){
-    if (!Array.isArray(state.site.sections) || !state.site.sections.length){
-      state.site.sections = [
-        { id: 'perso', page: 'perso', kicker: '01 — Perso', title: 'Projets perso', desc: '' },
-        { id: 'academique', page: 'academique', kicker: '02 — Académique', title: 'Projets académiques', desc: '' },
-        { id: 'stage', page: 'academique', kicker: 'Stage — En Esprit', title: 'Stage de deuxième', desc: '' }
-      ];
-    }
-    return state.site.sections;
-  }
-
-  function wireSectionEditing(doc, page){
-    var all = siteSections();
-    // l'ordre affiche est celui des sections de CETTE page ; deplacer doit agir
-    // sur le tableau complet, d'ou le passage par les index reels
-    var onPage = all.filter(function(s){ return (s.page || 'perso') === page; });
-
-    doc.querySelectorAll('[data-section-id]').forEach(function(node){
-      var id = node.getAttribute('data-section-id');
-      var s = all.filter(function(x){ return x.id === id; })[0];
-      if (!s) return;
-      var rank = onPage.indexOf(s);
-
-      bindEditable(node.querySelector('[data-section-kicker]'),
-        function(){ return s.kicker || ''; }, function(v){ s.kicker = v; });
-      bindEditable(node.querySelector('[data-section-title]'),
-        function(){ return s.title || ''; }, function(v){ s.title = v; });
-      bindEditable(node.querySelector('[data-section-desc]'),
-        function(){ return s.desc || ''; }, function(v){ s.desc = v; }, true);
-
-      function swapWith(other){
-        var i = all.indexOf(s), j = all.indexOf(other);
-        var tmp = all[i]; all[i] = all[j]; all[j] = tmp;
-        applyAndRefresh();
-      }
-
-      var head = node.querySelector('.section-head');
-      edTools(doc, head, [
-        rank > 0 ? edButton(doc, 'up', 'Remonter la section', false, function(){ swapWith(onPage[rank - 1]); }) : null,
-        rank < onPage.length - 1 ? edButton(doc, 'down', 'Descendre la section', false, function(){ swapWith(onPage[rank + 1]); }) : null,
-        edButton(doc, 'close', 'Supprimer la section', true, function(){
-          var orphelins = state.projects.filter(function(p){ return p.ctx === s.id; });
-          var autres = all.filter(function(x){ return x !== s; });
-          if (!autres.length){ alert('C\'est la dernière section — il en faut au moins une.'); return; }
-          // de preference une section de la MEME page : un projet academique
-          // n'a rien a faire dans les projets perso parce qu'ils viennent en
-          // premier dans le tableau
-          var memePage = autres.filter(function(x){ return (x.page || 'perso') === (s.page || 'perso'); });
-          autres = memePage.length ? memePage : autres;
-          // Ne jamais laisser des projets sans section : ils deviendraient
-          // invisibles partout, sans que rien ne le signale.
-          var msg = orphelins.length
-            ? 'Supprimer « ' + s.title + ' » ?\n\n' + orphelins.length + ' projet(s) s\'y trouvent : ils seront déplacés vers « ' + autres[0].title +' ».'
-            : 'Supprimer la section « ' + s.title + ' » ?';
-          if (!confirm(msg)) return;
-          orphelins.forEach(function(p){ p.ctx = autres[0].id; });
-          all.splice(all.indexOf(s), 1);
-          applyAndRefresh();
-        })
-      ]);
+  // En-tete des pages "Projets perso" / "Projets académiques" — vit dans
+  // site.sections, lu par la meme cle que data-projects-page (voir script.js).
+  function wireProjectsPageEditing(doc){
+    doc.querySelectorAll('[data-section-head]').forEach(function(el){
+      var sec = section(el.getAttribute('data-section-head'));
+      bindEditable(el.querySelector('.kicker'), function(){ return sec.kicker || ''; }, function(v){ sec.kicker = v; });
+      bindEditable(el.querySelector('h1'), function(){ return sec.title || ''; }, function(v){ sec.title = v; });
+      bindEditable(el.querySelector('p'), function(){ return sec.desc || ''; }, function(v){ sec.desc = v; }, true);
     });
-
-    // ajouter une section en bas de la page courante
-    var host = doc.querySelector('[data-sections-page]');
-    if (host){
-      var bar = doc.createElement('div');
-      bar.className = 'ed-addbar';
-      bar.style.margin = '0 auto 40px';
-      bar.style.maxWidth = '1120px';
-      bar.style.padding = '0 28px';
-      var b = doc.createElement('button');
-      b.type = 'button';
-      b.className = 'ed-add';
-      b.textContent = '+ Nouvelle section principale';
-      b.addEventListener('click', function(e){
-        e.preventDefault(); e.stopPropagation();
-        var title = prompt('Titre de la nouvelle section :', '');
-        if (!title || !title.trim()) return;
-        title = title.trim();
-        var base = slugify(title) || 'section';
-        var id = base, n = 2;
-        while (all.some(function(x){ return x.id === id; })){ id = base + '-' + (n++); }
-        all.push({ id: id, page: page, kicker: '', title: title, desc: '' });
-        applyAndRefresh();
-      });
-      bar.appendChild(b);
-      host.appendChild(bar);
-    }
   }
 
   function wireCardEditing(doc){
     doc.querySelectorAll('.card').forEach(function(card){
+      // les cartes de groupe (.card-group) ne sont pas des projets — meme si
+      // leur id de groupe coincide parfois avec l'id d'un vrai projet (ex.
+      // "atelier-graphique" existe des deux cotes), c'est wireGroupCardEditing
+      // qui s'en occupe, plus bas.
+      if (card.classList.contains('card-group')) return;
       var href = card.getAttribute('href') || '';
       var m = href.match(/[?&]id=([^&]+)/);
       if (!m) return;
@@ -2491,12 +3317,22 @@ body.visual-mode .wrap{ max-width: 1400px; }
       bindEditable(card.querySelector('h3'), function(){ return p.title || ''; }, function(v){ p.title = v; });
       bindEditable(card.querySelector('.desc'), function(){ return p.desc || ''; }, function(v){ p.desc = v; }, true);
 
-      bindEditable(card.querySelector('.year'), function(){ return String(p.year || ''); },
-        function(v){ p.year = parseInt(v, 10) || p.year; });
+      // plus un simple nombre en texte libre depuis que la pastille peut
+      // afficher une periode : interceptLinks() bloque la navigation du clic
+      // sur .year, le prompt sequentiel (annee/en cours/fin) prend le relais.
+      var yearPill = card.querySelector('.year');
+      if (yearPill) yearPill.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        editProjectPeriod(p);
+      });
 
       edTools(doc, card, [
         edButton(doc, p.hidden ? 'eyeOff' : 'eye', p.hidden ? 'Afficher ce projet sur le site' : 'Masquer ce projet du site', false, function(){
           p.hidden = !p.hidden;
+          applyAndRefresh();
+        }),
+        edButton(doc, 'dim', p.secondary ? 'Remettre ce projet sur l\'accueil et dans son groupe' : 'Rendre secondaire (hors accueil et groupes, visible dans un filtre)', false, function(){
+          p.secondary = !p.secondary;
           applyAndRefresh();
         }),
         edButton(doc, p.featured ? 'starFilled' : 'star', p.featured ? 'Retirer des projets mis en avant' : 'Mettre en avant sur l\'accueil', false, function(){
@@ -2505,12 +3341,17 @@ body.visual-mode .wrap{ max-width: 1400px; }
         }),
         edButton(doc, 'heart', 'Définir comme projet favori', false, function(){
           state.site.favoriProjectId = p.id;
+          // un seul favori actif a la fois
+          delete state.site.favoriGroupId;
           applyAndRefresh();
         }),
         edButton(doc, 'image', 'Changer la miniature (envoyer une image)', false, function(){
           pendingUpload = { owner: p, hint: p.title + '-miniature', thumbOnly: true };
           $('visual-image-upload').click();
         }),
+        card.querySelector('.thumb-img') ? edButton(doc, 'crop', 'Recadrer la miniature (glisser, molette pour zoomer)', false, function(){
+          startThumbCrop(doc, card, p);
+        }) : null,
         edButton(doc, 'close', 'Supprimer ce projet', true, function(){
           if (!confirm('Supprimer définitivement « ' + p.title + ' » ?\n(pour le retirer du site sans le perdre, utilise plutot le bouton oeil)')) return;
           state.projects = state.projects.filter(function(x){ return x.id !== p.id; });
@@ -2518,40 +3359,331 @@ body.visual-mode .wrap{ max-width: 1400px; }
         })
       ]);
       if (p.hidden) edBadge(doc, card, 'masqué');
+      else if (p.secondary) edBadge(doc, card, 'secondaire');
     });
 
-    wireGridAddButtons(doc);
+    wireGroupCardEditing(doc);
+    wireUnifiedAddButton(doc);
+    wireDragReorder(doc);
   }
 
-  var CTX_OF_GROUP = { perso: 'perso', academique: 'academique', stage: 'stage' };
+  // Glisser une carte (projet ou groupe) pour changer son ordre d'affichage
+  // sur projets*.html. Les groupes gardent leur ordre dans site.groups, les
+  // projets libres le leur dans state.projects — reordonnerArraySelonIds ne
+  // touche qu'aux elements presents dans le nouvel ordre donne, sans deranger
+  // le reste (les projets d'une autre categorie, par exemple).
+  function reordonnerArraySelonIds(arr, idsDansNouvelOrdre){
+    var positions = [];
+    arr.forEach(function(item, i){ if (idsDansNouvelOrdre.indexOf(item.id) !== -1) positions.push(i); });
+    var parId = {};
+    arr.forEach(function(item){ parId[item.id] = item; });
+    idsDansNouvelOrdre.forEach(function(id, k){ if (parId[id]) arr[positions[k]] = parId[id]; });
+  }
 
-  // "+ Nouveau projet" under each real category grid (not the featured one,
-  // which is a selection rather than a place a project lives)
-  function wireGridAddButtons(doc){
-    doc.querySelectorAll('.grid[data-group]').forEach(function(grid){
-      var group = grid.dataset.group;
-      var ctx = CTX_OF_GROUP[group];
-      if (!ctx) return;
-      var bar = doc.createElement('div');
-      bar.className = 'ed-addbar';
-      var b = doc.createElement('button');
-      b.type = 'button'; b.className = 'ed-add'; b.textContent = '+ Nouveau projet';
-      b.addEventListener('click', function(e){
-        e.preventDefault(); e.stopPropagation();
-        var title = prompt('Titre du nouveau projet :', '');
-        if (!title) return;
-        var base = slugify(title), id = base, n = 2;
-        while (state.projects.some(function(x){ return x.id === id; })){ id = base + '-' + n; n++; }
-        state.projects.push({
-          id: id, title: title.trim(), year: new Date().getFullYear(), ctx: ctx,
-          medium: 'graphisme', tags: [], desc: '', featured: false, hidden: false,
-          longDesc: '', assets: [], link: '', thumb: '', subProjects: []
-        });
-        applyAndRefresh();
+  function wireDragReorder(doc){
+    var host = doc.querySelector('[data-projects-page]');
+    var grid = host ? host.querySelector('.grid') : null;
+    if (!grid) return;
+
+    function idEtTypeDe(item){
+      var a = item.matches('a.card') ? item : item.querySelector('a.card');
+      if (!a) return null;
+      var href = a.getAttribute('href') || '';
+      var m = href.match(/[?&]id=([^&]+)/);
+      if (!m) return null;
+      return { id: decodeURIComponent(m[1]), type: a.classList.contains('card-group') ? 'group' : 'project' };
+    }
+
+    var dragEl = null;
+    Array.prototype.forEach.call(grid.children, function(item){
+      item.setAttribute('draggable', 'true');
+      item.classList.add('ed-draggable');
+      item.addEventListener('dragstart', function(e){
+        dragEl = item;
+        item.classList.add('ed-dragging');
+        try { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', ''); } catch(err){}
       });
-      bar.appendChild(b);
-      grid.parentNode.insertBefore(bar, grid.nextSibling);
+      // Ne PAS remettre dragEl a null ici : le dragend du conteneur juste en
+      // dessous en a encore besoin, et les ecouteurs sur la cible (cet item)
+      // s'executent avant ceux de ses ancetres — le mettre a null ici ferait
+      // toujours echouer son `if (!dragEl) return`, et l'ordre ne serait
+      // jamais enregistre (bug vecu : le glisser-deposer semblait marcher
+      // visuellement mais ne survivait jamais a l'enregistrement).
+      item.addEventListener('dragend', function(){
+        item.classList.remove('ed-dragging');
+      });
+      item.addEventListener('dragover', function(e){
+        if (!dragEl || dragEl === item) return;
+        e.preventDefault();
+        var rect = item.getBoundingClientRect();
+        var avant = (e.clientX - rect.left) < rect.width / 2;
+        grid.insertBefore(dragEl, avant ? item : item.nextSibling);
+      });
     });
+
+    grid.addEventListener('drop', function(e){ e.preventDefault(); });
+    grid.addEventListener('dragover', function(e){ e.preventDefault(); });
+    grid.addEventListener('dragend', function(){
+      if (!dragEl) return;
+      var groupIds = [], projectIds = [];
+      Array.prototype.forEach.call(grid.children, function(item){
+        var it = idEtTypeDe(item);
+        if (!it) return;
+        (it.type === 'group' ? groupIds : projectIds).push(it.id);
+      });
+      reordonnerArraySelonIds(siteGroups(), groupIds);
+      reordonnerArraySelonIds(state.projects, projectIds);
+      dragEl = null;
+      applyAndRefresh();
+    });
+  }
+
+  // Une carte de groupe (.card-group) affiche g.title/g.desc — jamais un
+  // projet, meme quand son id de groupe coincide par hasard avec l'id d'un
+  // vrai projet (ex. "atelier-graphique" existe des deux cotes). Titre/
+  // description au clic, miniature et suppression au survol, comme sur la
+  // page du groupe (wireGroupDetailEditing) — pas d'oeil/etoile/coeur, ca ne
+  // s'applique qu'a un projet.
+  function wireGroupCardEditing(doc){
+    var groups = siteGroups();
+    doc.querySelectorAll('.card-group').forEach(function(card){
+      var href = card.getAttribute('href') || '';
+      var m = href.match(/[?&]id=([^&]+)/);
+      if (!m) return;
+      var id = decodeURIComponent(m[1]);
+      var g = groups.filter(function(x){ return x.id === id; })[0];
+      if (!g) return;
+
+      bindEditable(card.querySelector('h3'), function(){ return g.title || ''; }, function(v){ g.title = v; });
+      bindEditable(card.querySelector('.desc'), function(){ return g.desc || ''; }, function(v){ g.desc = v; }, true);
+
+      edTools(doc, card, [
+        edButton(doc, g.hidden ? 'eyeOff' : 'eye', g.hidden ? 'Afficher ce groupe sur le site' : 'Masquer ce groupe et ses projets du site', false, function(){
+          g.hidden = !g.hidden;
+          applyAndRefresh();
+        }),
+        edButton(doc, g.featured ? 'starFilled' : 'star', g.featured ? 'Retirer des projets mis en avant' : 'Mettre ce groupe en avant sur l\'accueil', false, function(){
+          g.featured = !g.featured;
+          applyAndRefresh();
+        }),
+        edButton(doc, 'heart', 'Définir ce groupe comme favori', false, function(){
+          state.site.favoriGroupId = g.id;
+          // un seul favori actif a la fois
+          delete state.site.favoriProjectId;
+          applyAndRefresh();
+        }),
+        edButton(doc, 'image', 'Changer la miniature du groupe (envoyer une image)', false, function(){
+          pendingUpload = { owner: g, hint: g.title + '-miniature', thumbOnly: true };
+          $('visual-image-upload').click();
+        }),
+        card.querySelector('.thumb-img') ? edButton(doc, 'crop', 'Recadrer la miniature (glisser, molette pour zoomer)', false, function(){
+          startThumbCrop(doc, card, g.thumb ? g : (groupFirstProject(g) || g));
+        }) : null,
+        edButton(doc, 'folder', 'Changer le groupe parent', false, function(){ editGroupParent(g); }),
+        edButton(doc, 'close', 'Supprimer ce groupe', true, function(){
+          deleteGroup(g);
+        })
+      ]);
+      if (g.hidden) edBadge(doc, card, 'masqué');
+    });
+  }
+
+  // Supprime un groupe : ses projets redeviennent independants (jamais
+  // supprimes). afterDelete() s'execute avant le rafraichissement — utilise
+  // pour quitter la page du groupe qui vient de disparaitre.
+  function deleteGroup(g, afterDelete){
+    var groups = siteGroups();
+    var membres = state.projects.filter(function(p){ return p.group === g.id; });
+    var enfants = groups.filter(function(x){ return x.parent === g.id; });
+    var msg = membres.length
+      ? 'Supprimer le groupe « ' + g.title + ' » ?\n\n' + membres.length + ' projet(s) redeviendront indépendants (retirés du groupe, pas supprimés).'
+      : 'Supprimer le groupe « ' + g.title + ' » ?';
+    if (enfants.length) msg += '\n' + enfants.length + ' sous-groupe(s) seront conservés et remontés au niveau supérieur.';
+    if (!confirm(msg)) return;
+    enfants.forEach(function(child){ if (g.parent) child.parent = g.parent; else delete child.parent; });
+    membres.forEach(function(p){ delete p.group; });
+    groups.splice(groups.indexOf(g), 1);
+    if (afterDelete) afterDelete();
+    applyAndRefresh();
+  }
+
+  // "+ Nouveau projet" sous la grille de projets.html — le seul endroit ou un
+  // projet "vit" desormais (categorie = simple etiquette, plus une page).
+  function wireUnifiedAddButton(doc){
+    var host = doc.querySelector('[data-projects-page]');
+    if (!host) return;
+    // un nouveau projet ajoute depuis projets-perso.html/projets-academiques.html
+    // nait deja dans la bonne categorie ; depuis projets.html (aucun perimetre), perso par defaut
+    var scope = host.getAttribute('data-projects-page') || 'perso';
+    var bar = doc.createElement('div');
+    bar.className = 'ed-addbar';
+
+    var bProjet = doc.createElement('button');
+    bProjet.type = 'button'; bProjet.className = 'ed-add'; bProjet.textContent = '+ Nouveau projet';
+    bProjet.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var title = prompt('Titre du nouveau projet :', '');
+      if (!title) return;
+      var base = slugify(title), id = base, n = 2;
+      while (state.projects.some(function(x){ return x.id === id; })){ id = base + '-' + n; n++; }
+      state.projects.push({
+        id: id, title: title.trim(), year: new Date().getFullYear(), ctx: scope,
+        medium: 'graphisme', tags: [], desc: '', featured: false, hidden: false, secondary: false,
+        longDesc: '', assets: [], link: '', thumb: '', subProjects: [], newUntil: newUntilDate()
+      });
+      applyAndRefresh();
+    });
+
+    var bGroupe = doc.createElement('button');
+    bGroupe.type = 'button'; bGroupe.className = 'ed-add'; bGroupe.textContent = '+ Nouveau groupe';
+    bGroupe.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var title = prompt('Titre du nouveau groupe :', '');
+      if (!title || !title.trim()) return;
+      title = title.trim();
+      var groups = siteGroups();
+      var base = slugify(title) || 'groupe', id = base, n = 2;
+      while (groups.some(function(g){ return g.id === id; })){ id = base + '-' + (n++); }
+      groups.push({ id: id, kicker: '', title: title, desc: '', thumb: '', newUntil: newUntilDate() });
+      applyAndRefresh();
+    });
+
+    bar.appendChild(bProjet);
+    bar.appendChild(bGroupe);
+    host.appendChild(bar);
+  }
+
+  // ---- Groupe (page groupe.html) — titre/description au clic, suppression
+  // au survol, comme une section principale ; les projets qu'il contient
+  // restent editables via wireCardEditing.
+  function wireGroupDetailEditing(doc, groupId){
+    var groups = siteGroups();
+    var g = groups.filter(function(x){ return x.id === groupId; })[0];
+    if (!g) return;
+
+    bindEditable(doc.querySelector('[data-group-kicker]'),
+      function(){ return g.kicker || ''; }, function(v){ g.kicker = v; });
+    bindEditable(doc.querySelector('[data-group-title]'),
+      function(){ return g.title || ''; }, function(v){ g.title = v; });
+    bindEditable(doc.querySelector('[data-group-desc]'),
+      function(){ return g.pageDesc || g.desc || ''; }, function(v){ g.pageDesc = v; }, true);
+    bindEditable(doc.querySelector('[data-group-long-desc]'),
+      function(){ return g.longDesc || ''; }, function(v){ g.longDesc = v; }, true);
+    wireOwnerSocial(doc, g);
+
+    var bar = doc.createElement('div');
+    bar.className = 'ed-addbar';
+    var add = doc.createElement('button');
+    add.type = 'button'; add.className = 'ed-add'; add.textContent = '+ Sous-groupe';
+    add.addEventListener('click', function(e){
+      e.preventDefault();
+      var title = prompt('Titre du sous-groupe :', '');
+      if (!title || !title.trim()) return;
+      title = title.trim();
+      var base = slugify(title) || 'groupe', id = base, n = 2;
+      while (groups.some(function(x){ return x.id === id; })) id = base + '-' + n++;
+      groups.push({ id: id, parent: g.id, kicker: '', title: title, desc: '', thumb: '', newUntil: newUntilDate() });
+      applyAndRefresh();
+    });
+    bar.appendChild(add);
+    doc.querySelector('#js-group-detail .wrap').appendChild(bar);
+
+    var head = doc.querySelector('.section-head');
+    edTools(doc, head, [
+      edButton(doc, 'folder', 'Changer le groupe parent', false, function(){ editGroupParent(g); }),
+      edButton(doc, 'close', 'Supprimer ce groupe', true, function(){
+        deleteGroup(g, function(){ visualNav = { page: 'projets.html', projectId: null }; });
+      })
+    ]);
+  }
+
+  // ---- recadrage d'une miniature ----
+  // Mode actif sur une carte : glisser l'image la déplace dans son cadre, la
+  // molette zoome (1× à 3×), double-clic recentre ; Entrée / Échap / clic
+  // hors de la carte termine. Enregistre owner.thumbPos = { x, y, z } (voir
+  // thumbStyle dans script.js), supprimé quand il revient au réglage par défaut.
+  function groupFirstProject(g){
+    var list = state.projects.filter(function(x){ return x.group === g.id && !x.hidden; });
+    return list.filter(function(x){ return x.thumb || (x.assets || []).some(function(a){ return a.type === 'image'; }); })[0] || list[0] || null;
+  }
+  function startThumbCrop(doc, card, owner){
+    var thumb = card.querySelector('.thumb');
+    var img = thumb && thumb.querySelector('.thumb-img');
+    if (!img || thumb.classList.contains('is-cropping')) return;
+    var isWeb = thumb.classList.contains('web-frame');
+    var pos = owner.thumbPos || {};
+    var x = isFinite(pos.x) ? +pos.x : 50, y = isFinite(pos.y) ? +pos.y : 50, z = isFinite(pos.z) ? +pos.z : 1;
+    var win = doc.defaultView;
+
+    var hint = doc.createElement('div');
+    hint.className = 'ed-crop-hint';
+    hint.innerHTML = 'Glisse pour recadrer · molette : zoom · double-clic : recentrer<br><b>Entrée</b> ou clic dehors pour valider';
+    thumb.appendChild(hint);
+    thumb.classList.add('is-cropping');
+
+    function apply(){
+      img.style.objectPosition = x + '% ' + y + '%';
+      img.style.transformOrigin = x + '% ' + y + '%';
+      if (!isWeb) img.style.transform = 'scale(' + (1.15 * z).toFixed(3) + ')';
+    }
+    apply();
+
+    var drag = null;
+    function down(e){
+      if (e.button) return;
+      e.preventDefault(); e.stopPropagation();
+      drag = { sx: e.clientX, sy: e.clientY, x: x, y: y };
+      thumb.setPointerCapture && thumb.setPointerCapture(e.pointerId);
+    }
+    function move(e){
+      if (!drag) return;
+      var r = thumb.getBoundingClientRect();
+      // l'image suit le doigt : la tirer vers le bas montre le haut (y diminue).
+      // Facteur : l'ampleur dépend du débord de l'image, ~1,6 donne une
+      // sensation « collée » sur les photos usuelles.
+      x = Math.max(0, Math.min(100, drag.x - (e.clientX - drag.sx) / r.width * 160 / z));
+      y = Math.max(0, Math.min(100, drag.y - (e.clientY - drag.sy) / r.height * 160 / z));
+      apply();
+    }
+    function up(){ drag = null; }
+    function wheel(e){
+      e.preventDefault(); e.stopPropagation();
+      z = Math.max(1, Math.min(3, z * (e.deltaY < 0 ? 1.06 : 1 / 1.06)));
+      apply();
+    }
+    function dbl(e){ e.preventDefault(); e.stopPropagation(); x = 50; y = 50; z = 1; apply(); }
+    function stopClick(e){ e.preventDefault(); e.stopPropagation(); }
+    function key(e){ if (e.key === 'Enter' || e.key === 'Escape'){ e.preventDefault(); finish(); } }
+    function outside(e){ if (!card.contains(e.target)) finish(); }
+
+    thumb.addEventListener('pointerdown', down);
+    thumb.addEventListener('pointermove', move);
+    thumb.addEventListener('pointerup', up);
+    thumb.addEventListener('pointercancel', up);
+    thumb.addEventListener('wheel', wheel, { passive: false });
+    thumb.addEventListener('dblclick', dbl);
+    thumb.addEventListener('click', stopClick, true);
+    doc.addEventListener('keydown', key);
+    setTimeout(function(){ doc.addEventListener('pointerdown', outside, true); }, 0);
+
+    function finish(){
+      thumb.removeEventListener('pointerdown', down);
+      thumb.removeEventListener('pointermove', move);
+      thumb.removeEventListener('pointerup', up);
+      thumb.removeEventListener('pointercancel', up);
+      thumb.removeEventListener('wheel', wheel);
+      thumb.removeEventListener('dblclick', dbl);
+      thumb.removeEventListener('click', stopClick, true);
+      doc.removeEventListener('keydown', key);
+      doc.removeEventListener('pointerdown', outside, true);
+      thumb.classList.remove('is-cropping');
+      hint.remove();
+      var r1 = function(v){ return Math.round(v * 10) / 10; };
+      var before = JSON.stringify(owner.thumbPos || null);
+      if (r1(x) === 50 && r1(y) === 50 && Math.abs(z - 1) < 0.005) delete owner.thumbPos;
+      else owner.thumbPos = { x: r1(x), y: r1(y), z: Math.round(z * 100) / 100 };
+      if (JSON.stringify(owner.thumbPos || null) !== before) applyAndRefresh();
+    }
   }
 
   // ---- floating controls injected over the rendered site ----
@@ -2807,6 +3939,30 @@ body.visual-mode .wrap{ max-width: 1400px; }
           a.hidden = !a.hidden;
           applyAndRefresh();
         }),
+        // Plan : quand des contenus placés à la main se chevauchent, choisir
+        // lequel passe devant (champ `z`, lu par packWall dans script.js)
+        (a.pos ? edTextButton(doc, '▲', 'Passer devant les autres', function(){
+          var max = 0; assets.forEach(function(x){ if (isFinite(x.z) && x.z > max) max = x.z; });
+          a.z = max + 1; applyAndRefresh();
+        }) : null),
+        (a.pos ? edTextButton(doc, '▼', 'Passer derrière les autres', function(){
+          var min = 0; assets.forEach(function(x){ if (isFinite(x.z) && x.z < min) min = x.z; });
+          a.z = min - 1; applyAndRefresh();
+        }) : null),
+        // Pile façon post-it : les images qui portent le même nom de pile se
+        // regroupent et se chevauchent sur le site (images seulement).
+        (a.type === 'image' ? edTextButton(doc, a.pile ? 'P·' + String(a.pile).slice(0, 6) : 'P',
+          a.pile ? 'Pile « ' + a.pile + ' » (cliquer pour changer)' : 'Regrouper avec d\'autres images (pile)', function(){
+          var names = [];
+          assets.forEach(function(x){ if (x.pile && names.indexOf(x.pile) === -1) names.push(x.pile); });
+          var v = prompt('Nom de la pile — les images avec le même nom se regroupent.\n' +
+            (names.length ? 'Piles de ce projet : ' + names.join(', ') + '\n' : '') +
+            'Laisser vide pour que l\'image reste seule.', a.pile || '');
+          if (v === null) return;
+          v = v.trim();
+          if (v) a.pile = v; else delete a.pile;
+          applyAndRefresh();
+        }) : null),
         // rendre au rangement automatique ce qu'on a place a la main
         (a.pos ? edButton(doc, 'sliders', 'Replacer automatiquement (annule le placement à la main)', false, function(){
           delete a.pos;
@@ -2814,7 +3970,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
         }) : null),
         // un carrousel porte des `urls`, pas une `url` : ses photos se gèrent
         // par ses propres boutons, pas par cette adresse unique
-        (a.type === 'carousel' || a.type === 'text' ? null : edButton(doc, 'link', 'Changer l\'adresse du contenu', false, function(){
+        (a.type === 'carousel' || a.type === 'beforeafter' || a.type === 'text' ? null : edButton(doc, 'link', 'Changer l\'adresse du contenu', false, function(){
           if (editAssetUrl(a)) applyAndRefresh();
         })),
         edButton(doc, 'close', 'Retirer ce contenu', true, function(){
@@ -2833,6 +3989,14 @@ body.visual-mode .wrap{ max-width: 1400px; }
       // donc sur celle qui est AFFICHÉE. Son rang se lit dans le compteur du
       // lecteur (« 3 / 7 »), seul endroit où l'éditeur peut savoir où en est la
       // lecture — l'index vit dans une closure de script.js.
+      if (a.type === 'text'){
+        btns.unshift(edTextButton(doc, textAlignLabel(a.align), 'Alignement du texte : ' + textAlignLabel(a.align), function(){
+          a.align = nextTextAlign(a.align); applyAndRefresh();
+        }));
+      }
+      if (a.type === 'beforeafter'){
+        btns.unshift(edTextButton(doc, '↔', 'Inverser avant et après', function(){ a.urls.reverse(); applyAndRefresh(); }));
+      }
       if (a.type === 'carousel'){
         var shownIndex = function(){
           var c = node.querySelector('.doc-count');
@@ -2886,7 +4050,14 @@ body.visual-mode .wrap{ max-width: 1400px; }
       ['+ Site web', function(){
         var url = prompt('Adresse du site à intégrer (https://…) :', '');
         if (!url) return;
-        ensureAssets(owner).push({ type: 'web', url: url.trim(), hidden: false });
+        url = url.trim();
+        ensureAssets(owner).push({ type: 'web', url: url, hidden: false });
+        // le bouton "Visiter le site" (en haut de la page detail) vient de ce
+        // meme champ, et l'aperçu en direct ne se declenche que pour un projet
+        // medium "web" (script.js) — remplir `link` ici seulement dans ce cas,
+        // sinon un simple embed (InDesign, Behance...) heriterait a tort d'un
+        // bouton "Visiter le site" vers une adresse d'integration technique.
+        if (!owner.link && owner.medium === 'web') owner.link = url;
         applyAndRefresh();
       }],
       // No confirm() before opening the picker: a modal dialog ends the user
@@ -2910,6 +4081,10 @@ body.visual-mode .wrap{ max-width: 1400px; }
         applyAndRefresh();
       }],
       // plusieurs photos envoyées d'un coup deviennent UN contenu, pas N
+      ['+ Avant / après', function(){
+        pendingUpload = { owner: owner, hint: hint, beforeafter: true };
+        $('visual-image-upload').click();
+      }],
       ['+ Carrousel', function(){
         pendingUpload = { owner: owner, hint: hint, carousel: true };
         $('visual-image-upload').click();
@@ -2930,10 +4105,15 @@ body.visual-mode .wrap{ max-width: 1400px; }
     var p = state.projects.filter(function(x){ return x.id === projectId; })[0];
     if (!p) return;
     bindEditable(doc.querySelector('.detail-title'), function(){ return p.title || ''; }, function(v){ p.title = v; });
+    // phrase courte sous le titre ; description longue dans le corps, apres les visuels
     var mainDesc = doc.querySelector('.detail-wrap > .detail-desc');
     bindEditable(mainDesc,
-      function(){ return p.longDesc || p.desc || ''; },
+      function(){ return p.desc || ''; },
+      function(v){ p.desc = v; }, true);
+    bindEditable(doc.querySelector('.detail-wrap > .detail-body .detail-long'),
+      function(){ return p.longDesc || ''; },
       function(v){ p.longDesc = v; }, true);
+    wireOwnerSocial(doc, p);
 
     var wrap = doc.querySelector('.detail-wrap');
     var subsRoot = doc.querySelector('.detail-subprojects');
@@ -2969,27 +4149,39 @@ body.visual-mode .wrap{ max-width: 1400px; }
           var k = keys[parseInt(raw, 10) - 1];
           if (k){ p.medium = k; applyAndRefresh(); }
         }),
-        // la liste vient des sections, qui sont desormais modifiables : la figer
-        // ici rendrait toute section creee inatteignable
-        edButton(doc, 'folder', 'Déplacer vers une autre section', false, function(){
-          var secs = siteSections();
-          var lines = secs.map(function(s, n){ return (n + 1) + '. ' + s.title; }).join('\n');
-          var raw = prompt('Section du projet :\n\n' + lines + '\n\nNuméro :', '');
-          if (!raw) return;
-          var s = secs[parseInt(raw, 10) - 1];
-          if (s){ p.ctx = s.id; applyAndRefresh(); }
+        // la liste vient des groupes, qui sont desormais modifiables depuis
+        // le formulaire du projet : la figer ici rendrait tout groupe cree
+        // inatteignable
+        edButton(doc, 'folder', 'Changer de groupe', false, function(){
+          var groups = siteGroups();
+          var lines = '0. Aucun (projet indépendant)\n' +
+            groups.map(function(g, n){ return (n + 1) + '. ' + g.title; }).join('\n');
+          var raw = prompt('Groupe du projet :\n\n' + lines + '\n\nNuméro :', '');
+          if (raw === null) return;
+          var n = parseInt(raw, 10);
+          if (n === 0){ delete p.group; applyAndRefresh(); return; }
+          var g = groups[n - 1];
+          if (g){ p.group = g.id; applyAndRefresh(); }
         }),
         edButton(doc, 'link', 'Lien externe (site à visiter)', false, function(){
           var v = prompt('Lien externe du projet (laisse vide pour retirer) :', p.link || '');
           if (v === null) return;
-          p.link = v.trim(); applyAndRefresh();
+          p.link = v.trim();
+          // demande seulement si un lien reste : pas de question utile a
+          // poser pour un lien qu'on vient de retirer
+          if (p.link){
+            p.embed = confirm(
+              'Afficher aussi un aperçu intégré (iframe) de ce lien sur la page détail ?\n\n' +
+              'À n\'accepter que si le site visé l\'autorise — beaucoup de réseaux ' +
+              'sociaux (Instagram, TikTok…) bloquent l\'intégration, et rien ne ' +
+              'validera le lien ici.'
+            );
+          } else {
+            delete p.embed;
+          }
+          applyAndRefresh();
         }),
-        edButton(doc, 'calendar', 'Changer l\'année', false, function(){
-          var v = prompt('Année du projet :', String(p.year || ''));
-          if (v === null) return;
-          var n = parseInt(v, 10);
-          if (n){ p.year = n; applyAndRefresh(); }
-        })
+        edButton(doc, 'calendar', 'Changer l\'année / la période', false, function(){ editProjectPeriod(p); })
       ]);
     }
 
@@ -3089,6 +4281,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
       // clicking an editable text inside a link (the favourite-project card is
       // itself a link) must start editing, not navigate
       if (e.target.closest('[contenteditable]')){ e.preventDefault(); return; }
+      // la pastille annee/periode d'une carte-PROJET porte son propre listener
+      // (editProjectPeriod) — meme logique que le contenteditable ci-dessus.
+      // Les cartes de groupe et la carte favori n'ont pas ce listener : leur
+      // pastille (nb de projets / annee derivee) doit rester un simple clic
+      // de navigation, d'ou l'exclusion explicite de .card-group.
+      if (e.target.closest('.card:not(.card-group) .year')){ e.preventDefault(); return; }
       var a = e.target.closest('a');
       if (!a) return;
       var href = a.getAttribute('href') || '';
@@ -3098,9 +4296,18 @@ body.visual-mode .wrap{ max-width: 1400px; }
         if (m) openVisual('projet.html', decodeURIComponent(m[1]));
         return;
       }
+      if (href.indexOf('groupe.html') === 0){
+        e.preventDefault();
+        var mg = href.match(/[?&]id=([^&]+)/);
+        if (mg) openVisual('groupe.html', decodeURIComponent(mg[1]));
+        return;
+      }
       if (href.indexOf('projets-perso.html') === 0){ e.preventDefault(); openVisual('projets-perso.html'); return; }
       if (href.indexOf('projets-academiques.html') === 0){ e.preventDefault(); openVisual('projets-academiques.html'); return; }
-      if (href.indexOf('index.html') === 0){ e.preventDefault(); openVisual('index.html'); return; }
+      if (href.indexOf('projets.html') === 0){ e.preventDefault(); openVisual('projets.html'); return; }
+      // liens vers l'accueil : "index.html..." (ancien format) ou "/" / "/#..."
+      // (format actuel des pages, qui evite d'afficher index.html dans l'url)
+      if (href.indexOf('index.html') === 0 || href === '/' || href.indexOf('/#') === 0){ e.preventDefault(); openVisual('index.html'); return; }
       if (href.charAt(0) === '#') return; // in-page anchors are fine
       e.preventDefault(); // external links / CV / admin: inert while editing
     }, true);
@@ -3109,20 +4316,23 @@ body.visual-mode .wrap{ max-width: 1400px; }
   var PAGE_LABEL = {
     'index.html': 'Accueil',
     'projets-perso.html': 'Projets perso',
-    'projets-academiques.html': 'Projets académiques'
+    'projets-academiques.html': 'Projets académiques',
+    'projets.html': 'Projets (tous)'
   };
 
-  function openVisual(page, projectId){
-    visualNav = { page: page, projectId: projectId || null };
+  function openVisual(page, id){
+    visualNav = { page: page, projectId: id || null };
     var frame = $('visual-frame');
     var label = page === 'projet.html'
-      ? 'Projet — ' + ((state.projects.filter(function(p){ return p.id === projectId; })[0] || {}).title || projectId)
+      ? 'Projet — ' + ((state.projects.filter(function(p){ return p.id === id; })[0] || {}).title || id)
+      : page === 'groupe.html'
+      ? 'Groupe — ' + ((siteGroups().filter(function(g){ return g.id === id; })[0] || {}).title || id)
       : (PAGE_LABEL[page] || page);
     $('visual-location').textContent = label;
     $('visual-back-btn').disabled = (page === 'index.html');
 
     fetchPage(page).then(function(html){
-      frame.srcdoc = buildFrameDoc(html, { site: state.site, projects: state.projects }, projectId);
+      frame.srcdoc = buildFrameDoc(html, { site: state.site, projects: state.projects }, id, page);
       frame.onload = function(){
         var doc = frame.contentDocument;
         // script.js renders from a resolved promise, so the content may not
@@ -3135,11 +4345,11 @@ body.visual-mode .wrap{ max-width: 1400px; }
           if (!ready && tries++ < 60){ setTimeout(waitForRender, 50); return; }
           applyFreshPreviews(doc);
           interceptLinks(doc);
-          if (page === 'projet.html') wireDetailEditing(doc, projectId);
+          if (page === 'projet.html') wireDetailEditing(doc, id);
           else {
             if (page === 'index.html') wireHomeEditing(doc);
-            var sectionsHost = doc.querySelector('[data-sections-page]');
-            if (sectionsHost) wireSectionEditing(doc, sectionsHost.getAttribute('data-sections-page'));
+            if (page === 'groupe.html') wireGroupDetailEditing(doc, id);
+            wireProjectsPageEditing(doc);
             wireCardEditing(doc);
           }
           // rendre le defilement apres le placement, sinon la page n'est pas
@@ -3175,6 +4385,7 @@ body.visual-mode .wrap{ max-width: 1400px; }
     pendingUpload = null;
     e.target.value = '';
     if (!files.length || !target) return;
+    if (target.beforeafter && files.length !== 2){ alert('Sélectionne exactement deux images : avant puis après.'); return; }
 
     uploadImagesBatch(files, target.hint || 'projet', function(done, total, step){
       $('visual-location').textContent = step === 'commit'
@@ -3183,9 +4394,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     }).then(function(paths){
       if (target.thumbOnly){
         target.owner.thumb = paths[0];
+        delete target.owner.thumbPos;   // nouvelle image : cadrage remis au centre
       } else if (target.addTo){
         // photos ajoutées à un carrousel existant
         target.addTo.urls = (target.addTo.urls || []).concat(paths);
+      } else if (target.beforeafter){
+        ensureAssets(target.owner).push({ type: 'beforeafter', urls: paths, hidden: false, size: 'lg' });
       } else if (target.carousel){
         // l'envoi entier fait UN contenu, pas un par photo
         ensureAssets(target.owner).push({ type: 'carousel', urls: paths, hidden: false });
@@ -3207,13 +4421,19 @@ body.visual-mode .wrap{ max-width: 1400px; }
     showView('visual');
   });
   $('visual-home-btn').addEventListener('click', function(){ openVisual('index.html'); });
+  // meme regle que pageForCtx()/linkForProject() dans script.js
+  function pageForCtx(ctx){
+    return (ctx === 'academique' || ctx === 'stage') ? 'projets-academiques.html' : 'projets-perso.html';
+  }
+
   $('visual-back-btn').addEventListener('click', function(){
     if (visualNav.page === 'projet.html'){
+      // le groupe du projet s'il en a un, sinon la page de sa categorie
       var p = state.projects.filter(function(x){ return x.id === visualNav.projectId; })[0];
-      var back = p && p.ctx === 'perso' ? 'projets-perso.html'
-               : p && (p.ctx === 'academique' || p.ctx === 'stage') ? 'projets-academiques.html'
-               : 'index.html';
-      openVisual(back);
+      if (p && p.group) openVisual('groupe.html', p.group);
+      else openVisual(pageForCtx(p && p.ctx));
+    } else if (visualNav.page === 'groupe.html'){
+      openVisual('projets.html');
     } else {
       openVisual('index.html');
     }
@@ -3229,6 +4449,9 @@ body.visual-mode .wrap{ max-width: 1400px; }
   function demarreDemo(){
     MODE_DEMO = true;
     var publie = null;      // le data.json du bac a sable, en texte
+    var publieSha = 'demo'; // suit `publie` : saveData() compare les sha, un
+                             // sha fige aurait fait echouer son controle d'ecart
+                             // des le deuxieme enregistrement de la session
     var n = 0;
     var sha = function(prefixe){ return prefixe + '-' + (++n); };
 
@@ -3243,19 +4466,31 @@ body.visual-mode .wrap{ max-width: 1400px; }
           ? Promise.resolve(publie)
           : fetch('data.json', { cache: 'no-cache' }).then(function(r){ return r.text(); })
               .then(function(txt){ publie = txt; return txt; });
-        return source.then(function(txt){ return { content: utf8ToB64(txt), sha: 'demo' }; });
+        return source.then(function(txt){ return { content: utf8ToB64(txt), sha: publieSha }; });
+      }
+
+      if (methode === 'PUT' && chemin === '/contents/' + DATA_PATH){
+        if (corps.sha && corps.sha !== publieSha)
+          return Promise.reject(new Error('Erreur GitHub (409) : conflit de version'));
+        publie = b64ToUtf8(corps.content);
+        publieSha = sha('blob');
+        return Promise.resolve({
+          content: { sha: publieSha },
+          commit: { sha: sha('commit') }
+        });
       }
 
       // Le contenu de data.json passe par la creation de blob avant d'etre
       // commite : c'est la qu'on le retient. Les images, elles, sont du binaire
       // que le decodage rejette — d'ou le try.
       if (methode === 'POST' && chemin === '/git/blobs'){
+        var shaBlob = sha('blob');
         try {
           var texte = corps.encoding === 'base64' ? b64ToUtf8(corps.content) : corps.content;
           var objet = JSON.parse(texte);
-          if (objet && objet.projects && objet.site) publie = texte;
+          if (objet && objet.projects && objet.site){ publie = texte; publieSha = shaBlob; }
         } catch(e){}
-        return Promise.resolve({ sha: sha('blob') });
+        return Promise.resolve({ sha: shaBlob });
       }
 
       if (methode === 'GET' && chemin.indexOf('/git/ref/') === 0)
@@ -3280,12 +4515,12 @@ body.visual-mode .wrap{ max-width: 1400px; }
     $('save-btn').textContent = 'Appliquer les changements';
     $('reload-btn').textContent = 'Annuler mes changements';
     $('repo-label').parentNode.innerHTML = 'Panneau de démonstration — aucune connexion, aucune publication';
-    document.title = 'Bac à sable — un portfolio Nocturnz';
+    document.title = 'Bac à sable — Nocturnz Portfolio';
     // « Voir le site » ouvrirait le fichier du serveur, donc la demonstration
     // d'origine, sans les changements du visiteur — ceux-ci ne vivent que dans
     // cet onglet. L'apercu visuel du panneau est deja le site : le bouton n'a
     // rien a ajouter, il n'aurait qu'a decevoir.
-    var voirLeSite = document.querySelector('.topbar .actions a[href*="github.io"]');
+    var voirLeSite = document.querySelector('.topbar .actions a');
     if (voirLeSite) voirLeSite.remove();
 
     // On n'appelle pas connectAndLoad : il ecrirait un jeton dans le stockage
@@ -3309,8 +4544,14 @@ body.visual-mode .wrap{ max-width: 1400px; }
         if (cfg.repo) REPO_NAME = cfg.repo;
         if (cfg.branch) BRANCH = cfg.branch;
         if (cfg.oauthWorker) OAUTH_WORKER_URL = cfg.oauthWorker;
+        if (cfg.basePath !== undefined){ BASE_PATH = cfg.basePath; DATA_PATH = BASE_PATH + 'data.json'; }
       }
       if (cfg && cfg.demo){ demarreDemo(); return; }
+      if (!REPO_OWNER || !REPO_NAME){
+        $('repo-label').textContent = 'Dépôt à configurer dans config.json';
+        return;
+      }
+      TOKEN_KEY = 'portfolio_admin_pat_' + REPO_OWNER + '/' + REPO_NAME;
       $('repo-label').textContent = REPO_OWNER + '/' + REPO_NAME;
       // auto-connect if a token from a previous OAuth login is still stored
       var existing = getToken();

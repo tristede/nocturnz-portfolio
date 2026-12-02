@@ -30,14 +30,31 @@ que chacun remplit lui-même, sans abonnement ni code (`portfolio/index.html`).
 Le premier portfolio construit avec ce moteur — celui d'Adam — a son propre
 dépôt depuis septembre 2026, sur [`adam.nocturnz.xyz`](https://adam.nocturnz.xyz/)
 ([`tristede/adam`](https://github.com/tristede/adam)). C'est là que vivent le
-code du moteur à jour, son modèle de données et sa documentation — ce dépôt-ci
-n'en garde qu'une copie figée dans `/tools` pour fabriquer de nouveaux
-portfolios.
+code du moteur à jour, son modèle de données et sa documentation. Une copie
+neutre à jour est embarquée dans `tools/template/` pour fabriquer de nouveaux
+portfolios, sans copier son identité, ses projets ou ses documents personnels.
 
 ## `/demo` — bac à sable
 
 Un admin + un portfolio-jouet entièrement autonomes : tout s'y modifie, rien
 n'est publié (voir `demo/admin.html`).
+
+Le sandbox reprend le moteur actuel : catalogue avec filtres et thématiques,
+sélections défilantes, collections, groupes imbriqués, visionneuse du CV,
+et les deux modes d’édition. L’identité reste **Name**. Les images, le CV et
+les projets sont explicitement des exemples. `demo/config.json` garde
+`demo: true`, sans dépôt ni authentification ; les changements vivent dans l’onglet.
+
+Pour synchroniser depuis la dernière version **locale** du portfolio :
+
+```
+python3 tools/sync_portfolio.py --source ../adam-portfolio
+```
+
+La source est uniquement lue. Le script actualise le moteur du sandbox et du
+template, conserve `demo/data.json` et neutralise les textes, liens et contenus
+propres au portfolio source. `tools/build_demo_cv.py` régénère les documents
+Name de démonstration (ReportLab, PyMuPDF et Pillow).
 
 ## `/tools` — fabriquer un nouveau portfolio
 
@@ -45,8 +62,13 @@ n'est publié (voir `demo/admin.html`).
 python3 tools/nouveau-portfolio.py ../portfolio-neuf --github pseudo --repo mon-portfolio
 ```
 
-Copie le moteur depuis un clone local de `tristede/adam` (les pages,
-`script.js`, `style.css`, `admin.html`, `ciel.css`, les décors) sans le
-contenu : le nouveau `data.json` est un squelette vide, prêt à être rempli
-depuis `/admin.html`. Check-list complète (domaine, Worker OAuth, transfert
+Copie le template neutre embarqué (pages, `script.js`, `style.css`, `admin.html`,
+`ciel.css`, décors et CV d’exemple). Aucun autre clone n’est requis. Le nouveau
+`data.json` est vide, avec le nom **Name** par défaut (`--owner` pour le changer),
+prêt à être rempli depuis `/admin.html`. La configuration GitHub est celle des
+arguments de la commande et le mode démonstration est désactivé. L’option
+`--source` accepte un autre template neutre déjà préparé.
+Check-list complète (domaine, Worker OAuth, transfert
 du dépôt au client) dans [`CONTEXTE.md`](CONTEXTE.md).
+
+Vérifications locales : `python3 -m unittest discover -s tools -p 'test_*.py'`.
