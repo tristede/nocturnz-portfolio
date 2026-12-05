@@ -162,3 +162,9 @@
 @media(max-width:560px){.landing-page .principle{display:block}.landing-page .principle .eyebrow{padding-top:0}}
 .landing-page .product-rail{cursor:default}
 .landing-page .product-card{cursor:pointer}
+
+/* Products that are still in development remain visible without navigation. */
+.landing-page .product-card.is-unavailable,.landing-page .product-card.is-unavailable:hover{cursor:default;background:#fff}
+.landing-page .product-card[data-product="review"] .product-shot{background:#0b0b0b}
+.landing-page .product-card[data-product="review"] .product-screenshot{object-fit:contain}
+.landing-page .product-unavailable{opacity:.5;cursor:default}
